@@ -4,6 +4,40 @@
 
 Google Play에 심사 요청하거나 배포한 버전의 변경사항을 최신순으로 기록하며, 각 버전의 제공 상태를 구분합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 0.1.95 — 독립 엔진과 새 키패드 배치
+
+WIPI-X가 독립 엔진으로 전환했습니다. 이번 비공개 테스트는 정확한 게임 판본 6종을 대상으로 합니다. 구판에서 플레이하던 분은 업데이트 전에 가지고 있는 판본을 확인하고 게임별 저장을 백업해 주세요. [1차 대상과 실기에서 확인한 플레이 범위](https://wipix.valiostudio.com/ko/#first-release)
+
+- Google Play 비공개 테스트 Alpha · 대한민국
+- 앱 버전 0.1.95 · 빌드 95
+- 2026년 12월 4일 (한국 시간) 심사 요청 완료 · 테스터 제공 대기
+
+### 화면과 조작
+
+- 레트로 픽셀, 메탈 슬라이더, 파스텔 폴더의 세 테마에서 두 가지 색상씩 고를 수 있습니다. 여섯 가지 스타일에 맞는 키패드 스킨을 제공합니다.
+- 세로에서는 다섯 가지 키패드 배치 중에서 고를 수 있습니다. 기본 배치에서는 게임 화면이 가로 폭을 채우고 하단 내비게이션 바가 자동으로 숨겨집니다. 가로에서는 전체 화면으로 플레이하며 키를 양옆에 두거나 게임 화면에 겹쳐 놓을 수 있습니다.
+- 화면 키를 하나씩 움직이고 크기를 60~180%로 조절하거나 숨길 수 있습니다. 물리 버튼만 쓰려면 오버레이 불투명도를 0%로 설정하세요. 화면의 키가 사라지고 해당 터치 입력도 꺼집니다.
+- WIPI 키 21개와 일시정지 단축키를 물리 버튼에 연결할 수 있습니다. 원하는 조합을 프리셋으로 저장하고 공통으로 쓰거나 게임별로 선택하세요.
+- 키를 누를 때의 진동은 약함·보통·강함 중에서 고를 수 있습니다. 게임 자체의 진동은 별도로 켜거나 끌 수 있습니다.
+
+### 구판에서 업데이트할 때
+
+구판에서 지원하던 파일 중에는 새 엔진으로 아직 실행할 수 없는 판본이 있습니다. 같은 제목이라도 판본에 따라 결과가 달라집니다. 기존 앱에서 게임 안의 저장을 마치고 정상 종료한 뒤, 라이브러리에서 게임 카드를 길게 눌러 **저장 파일 내보내기**를 선택하세요. 백업과 원래 게임 파일을 함께 보관하고, 새 버전이 Google Play에 표시되면 기존 앱을 삭제하지 않고 업데이트하세요. [테스트 참여 안내](https://github.com/hun99999/wipi-x-releases/blob/main/docs/TESTING.md)
+
+### English
+
+WIPI-X now uses an independent engine. This closed test covers six specific game editions. If you play on the previous version, check your edition and back up each game's save before updating. [First-wave editions and gameplay tested on hardware](https://wipix.valiostudio.com/en/#first-release)
+
+- Google Play closed testing (Alpha) · South Korea
+- App version 0.1.95 · build 95
+- Submitted for review on December 4, 2026 (KST) · Awaiting availability for testers
+
+Choose from six retro styles with matching keypad skins. Retro Pixel, Metallic Slider and Pastel Folder each come in two colors. In portrait, choose one of five keypad layouts. The default layout uses the full screen width for the game and hides the navigation bar. Landscape runs full screen with controls on either side or over the game.
+
+Move, resize (60–180%) or hide individual keys. With overlay opacity at 0%, the on-screen keys and their touch input are both disabled for physical-controller play. Map all 21 WIPI keys and the pause shortcut to physical buttons, then save presets to use across games or select per game. Choose light, medium or strong keypad feedback and turn in-game vibration on or off independently.
+
+Some editions that worked on the previous engine are still unsupported. Before updating, save in the game and exit normally. In the old app, long-press the game in your library and export its save. Keep the backup with the matching game file. When Google Play offers the update, install it over the existing app. [Testing instructions](https://github.com/hun99999/wipi-x-releases/blob/main/docs/TESTING.md#english)
+
 ## WIPI-X 0.1.35 — 미니게임천국 2·이노티아 2 지원 목록 반영
 
 미니게임천국 2(KTF)와 이노티아 연대기 2(KTF)의 검증 결과를 앱 지원 목록에 반영했습니다. 확인을 마친 정확한 게임 파일은 라이브러리에서 ‘지원됨’으로 표시합니다.

@@ -2,6 +2,22 @@
 
 [프로젝트 홈](../README.md) · [테스트 참여 안내](TESTING.md) · [앱 출시 안내](https://wipix.valiostudio.com/ko/download/)
 
+## 독립 엔진 0.1.95
+
+1. 구판을 쓰고 있다면 업데이트 전에 게임 안에서 저장하고 정상 종료하세요. 라이브러리에서 게임 카드를 길게 눌러 **저장 파일 내보내기**를 선택하고 원래 게임 파일과 백업을 보관하세요.
+2. 1차 목록에서 게임의 판본을 확인하세요. Google Play에 0.1.95가 표시되면 기존 앱을 삭제하지 않고 업데이트하세요. 처음 사용하는 분은 Android 8.0 이상 기기와 이용 권한이 있는 게임 파일이 필요합니다. [1차 판본 목록](https://wipix.valiostudio.com/ko/#first-release) · [비공개 테스트 참여](TESTING.md)
+3. **게임함 → 추가 → 파일 선택**에서 게임 한 개가 들어 있는 ZIP을 그대로 선택하세요. 라이브러리에서 게임을 열고 **게임 시작**을 누르세요.
+4. 화면 키패드 배치를 고르고 필요에 따라 키를 옮기거나 크기를 조절하세요. 물리 버튼으로만 플레이하려면 오버레이 불투명도를 0%로 설정하세요. 이 상태에서는 화면 키 터치가 꺼집니다.
+
+### Getting started with 0.1.95
+
+If you use the old app, save in the game, exit normally and export the save by long-pressing the game in your library. Keep the original game file with its backup. Check that you have a first-wave edition. When 0.1.95 appears in Google Play, install it over your existing app. [First-wave editions](https://wipix.valiostudio.com/en/#first-release) · [Closed testing](TESTING.md#english)
+
+On Android 8.0 or later, open **Games → Add → Choose file** and select the ZIP for one game you have the right to use. Keep the ZIP intact. Select it in your library and choose **Play game**. Pick a keypad layout and move or resize individual keys as needed. If you play entirely with physical controls, set overlay opacity to 0% to hide the keys and disable their touch input.
+
+<details>
+<summary>구판 0.1.35 사용 안내 · Instructions for the previous version</summary>
+
 이 문서는 0.1.35 테스트 앱의 사용 흐름을 설명합니다. **0.1.35 (Alpha)**는 심사 요청을 완료했으며 Play 제공을 기다리고 있습니다. 현재 제공이 확인된 버전은 **0.1.33**입니다. Android 8.0 이상이 필요하며, 앱 설치와 업데이트는 Google Play에서 제공합니다. [테스트 참여 안내](TESTING.md)에 따라 그룹 가입과 Play 테스트 참여를 마친 뒤 설치하세요.
 
 ## 게임 가져오기
@@ -85,3 +101,5 @@ Under More, Play history shows overall and per-game totals and daily bars for th
 An in-app update notice may precede Play availability. Check again later if Play does not yet offer the update.
 
 Save inside the game and exit normally before exporting a backup from the game card's long-press menu. Restoring replaces that game's existing save. Keep the matching game file with the backup; backups are not automatically migrated between different game-file contents. There is no automatic cloud backup.
+
+</details>

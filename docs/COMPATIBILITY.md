@@ -2,6 +2,15 @@
 
 [프로젝트 홈](../README.md) · [전체 게임 카탈로그](https://wipix.valiostudio.com/ko/games/)
 
+## 독립 엔진 0.1.95
+
+이번 비공개 Alpha의 1차 대상은 정확한 게임 판본 6종입니다. 홈페이지에서 보유한 파일의 판본과 실기에서 확인한 플레이 구간을 대조하세요. 구판 0.1.35에서 지원됨으로 표시한 14개 파일에는 새 엔진이 아직 실행할 수 없는 판본도 있습니다. [1차 대상 6종과 검증 범위](https://wipix.valiostudio.com/ko/#first-release)
+
+The independent engine in 0.1.95 targets six specific editions in this closed Alpha. Check the edition you own and the gameplay tested for it. Some of the fourteen files marked Supported on the previous engine are still unsupported in this version. [First-wave editions and tested gameplay](https://wipix.valiostudio.com/en/#first-release)
+
+<details>
+<summary>구판 0.1.35의 호환성 기록 · Compatibility on the previous engine (September 2026)</summary>
+
 갱신: 2026-09-16
 
 1차 대상은 **31개(KTF 18개 · LGT 13개)**입니다. 기존 28개에 **리듬스타(KTF), 2010프로야구(LGT), 템페스트(LGT)**를 포함했습니다. 아래 목록은 초기 선정 기록입니다. **0.1.35는 정확히 검증한 2010슈퍼사커(LGT)·2010프로야구(LGT)·메이플스토리 도적편(KTF)·레전드오브마스터(LGT)·붕어빵타이쿤3(KTF)·이노티아 연대기(KTF)·검은방2(LGT)·오셔너스(LGT)·와일드프론티어1(LGT)·테일즈위버 이스핀편(LGT)·막시민편(LGT)·루시안칼츠편(LGT)·미니게임천국 2(KTF)·이노티아 연대기 2(KTF) 14개 파일을 지원됨으로 표시합니다.** 그 밖의 최종 판정은 대기 중입니다. 대표 플레이·주요 기능·정상 저장과 재실행을 확인했으며, 모든 Android 기기·전체 진행·엔딩을 확인한 결과는 아닙니다. [0.1.35 릴리즈 노트](UPDATES.md)의 범위와 알려진 문제를 확인하세요. **0.1.35 (Alpha)**는 심사 요청을 완료했으며 Play 제공을 기다리고 있습니다. 현재 제공이 확인된 버전은 **0.1.33**입니다.
@@ -57,3 +66,5 @@ The initial test roster contains **31 entries: 18 KTF and 13 LGT**. Rhythm Star 
 Compatibility depends on the exact game file, carrier edition, and WIPI-X version. The website's broader game catalog is a reference archive and does not imply that all listed titles are supported.
 
 More games will be added as verification progresses. A compatibility filename suffix or a download link does not by itself confirm support.
+
+</details>
