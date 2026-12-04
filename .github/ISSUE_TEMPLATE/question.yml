@@ -4,7 +4,7 @@ title: "[Question] "
 body:
   - type: markdown
     attributes:
-      value: "앱은 Google Play에서만 배포하며 현재 첫 출시 준비 중입니다. 이슈는 공개되므로 개인정보와 게임·저장 파일은 첨부하지 마세요. / App distribution is Google Play only; the first release is in preparation. Issues are public."
+      value: "앱은 Google Play 전용으로 배포하며 현재 0.1.95 비공개 테스트(Alpha)가 진행 중입니다. 이슈는 공개되므로 개인정보와 게임·저장 파일은 첨부하지 마세요. / App distribution is Google Play only (0.1.95 closed Alpha active). Issues are public."
   - type: textarea
     id: question
     attributes:

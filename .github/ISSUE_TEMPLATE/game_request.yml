@@ -1,0 +1,43 @@
+name: 호환 게임 요청 (2차·3차 투표) / Game compatibility request
+description: 다음 호환성 검증에서 지원하길 원하는 WIPI 게임을 요청하거나 👍로 투표해 주세요.
+title: "[Game Request] "
+labels: ["game-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        - **먼저 기존 이슈를 검색해 주세요!** 이미 요청된 게임이 있다면 새 이슈를 만들지 말고 해당 이슈에 **👍 반응**을 눌러 주세요. 수요가 많은 게임부터 우선 검토합니다.
+        - **주의:** 이슈는 공개됩니다. 게임 원본 ZIP, JAR, 저장 파일이나 다운로드 링크는 절대 올리지 마세요.
+        - **Search existing requests first** and add a **👍 reaction** to vote. Never attach game ROMs, ZIPs, saves, or download links.
+  - type: input
+    id: game-title
+    attributes:
+      label: 게임 제목 / Game title
+      placeholder: "예: 영웅서기 3 / 미니게임천국 2 / 메이플스토리 도적편"
+    validations:
+      required: true
+  - type: dropdown
+    id: carrier
+    attributes:
+      label: 통신사 판본 / Carrier edition
+      options:
+        - KTF
+        - LGT
+        - SKT (현재 미지원 · 추후 검토)
+        - 모름 / Unknown
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 알고 있는 판본 버전 (선택) / Known edition version (optional)
+      placeholder: "예: 1.0.2 (모르면 비워 두세요)"
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: 현재 증상 또는 기대하는 점 / Current behavior or notes
+      description: 0.1.95에서 직접 실행해 보셨다면 어느 화면까지 진입했는지 적어 주세요. (원본 파일·다운로드 링크 첨부 금지)
+    validations:
+      required: false

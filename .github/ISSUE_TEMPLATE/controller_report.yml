@@ -1,0 +1,39 @@
+name: 핸드헬드 · 컨트롤러 리포트 / Handheld & controller report
+description: 레트로 핸드헬드 기기나 블루투스/USB 게임패드의 키매핑·화면 호환성 정보를 공유해 주세요.
+title: "[Handheld] "
+labels: ["handheld"]
+body:
+  - type: markdown
+    attributes:
+      value: "RG Rotate, Retroid Pocket, Odin, 블루투스/USB 게임패드 등의 화면 비율, 6버튼(C/Z) 인식, 키매핑 관련 제보에 사용해 주세요. 게임 원본이나 개인정보는 첨부하지 마세요."
+  - type: input
+    id: device
+    attributes:
+      label: 기기 및 컨트롤러 모델 / Device & controller model
+      placeholder: "예: RG Rotate / Retroid Pocket Classic / Xbox Wireless Controller"
+    validations:
+      required: true
+  - type: input
+    id: android-version
+    attributes:
+      label: Android 버전 및 WIPI-X 버전 / Android & WIPI-X version
+      placeholder: "예: Android 13 / WIPI-X 0.1.95"
+    validations:
+      required: true
+  - type: dropdown
+    id: report-type
+    attributes:
+      label: 리포트 종류 / Report type
+      options:
+        - 버튼 인식·매핑 오류 / Button mapping issue
+        - 화면 비율·레이아웃 문제 / Screen aspect or layout issue
+        - 정상 동작 공유 · 권장 프리셋 / Working report or preset tip
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 상세 내용 / Details
+      description: 어떤 버튼을 눌렀을 때 어떤 동작이 일어나는지 구체적으로 적어 주세요.
+    validations:
+      required: true
