@@ -10,7 +10,8 @@ WIPI-X가 독립 엔진으로 전환했습니다. 이번 비공개 테스트는 
 
 - Google Play 비공개 테스트 Alpha · 대한민국
 - 앱 버전 0.1.95 · 빌드 95
-- 2026년 12월 4일 (한국 시간) 심사 요청 완료 · 테스터 제공 대기
+- 2026년 12월 4일 (한국 시간) 심사 요청 완료
+- 같은 날 오후 1시 3분 (한국 시간) Play Console에서 대한민국 비공개 Alpha의 선택한 테스터에게 제공 중임을 확인했습니다.
 
 ### 화면과 조작
 
@@ -30,7 +31,8 @@ WIPI-X now uses an independent engine. This closed test covers six specific game
 
 - Google Play closed testing (Alpha) · South Korea
 - App version 0.1.95 · build 95
-- Submitted for review on December 4, 2026 (KST) · Awaiting availability for testers
+- Submitted for review on December 4, 2026 (KST)
+- At 13:03 KST that day, Play Console showed the build was available to selected closed Alpha testers in South Korea.
 
 Choose from six retro styles with matching keypad skins. Retro Pixel, Metallic Slider and Pastel Folder each come in two colors. In portrait, choose one of five keypad layouts. The default layout uses the full screen width for the game and hides the navigation bar. Landscape runs full screen with controls on either side or over the game.
 

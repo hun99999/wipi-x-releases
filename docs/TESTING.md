@@ -4,7 +4,7 @@
 
 **WIPI-X 0.1.95 (빌드 95) · 비공개 테스트 Alpha**
 
-12월 4일(한국 시간)에 빌드 95를 대한민국 비공개 테스트 심사에 제출했습니다. 테스터 제공을 기다리고 있습니다. 참여 계정에 새 버전이 표시되면 Google Play에서 설치하거나 기존 앱을 업데이트하세요.
+12월 4일(한국 시간)에 빌드 95를 대한민국 비공개 테스트 심사에 제출했습니다. 같은 날 오후 1시 3분, Play Console에서 선택한 테스터에게 제공 중임을 확인했습니다. 참여 계정에 새 버전이 표시되면 Google Play에서 설치하거나 기존 앱을 업데이트하세요.
 
 ## 참여 순서
 
@@ -28,7 +28,7 @@
 
 **WIPI-X 0.1.95 (build 95) · Closed Alpha test**
 
-The build was submitted for closed testing in South Korea on December 4, 2026 (KST) and is awaiting availability for testers. When your tester account shows the new version, use Google Play to install or update it.
+The build was submitted for closed testing in South Korea on December 4, 2026. At 13:03 KST that day, Play Console showed it was available to selected testers. When your tester account shows the new version, use Google Play to install or update it.
 
 This closed test is for users aged 18 or older in South Korea.
 

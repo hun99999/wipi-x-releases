@@ -12,7 +12,7 @@ WIPI-X는 KTF·LGT WIPI 게임 파일을 Android에서 실행하는 오프라인
 
 **WIPI-X 0.1.95 · 비공개 테스트 Alpha**
 
-12월 4일(한국 시간)에 빌드 95를 대한민국 비공개 테스트 심사에 제출했습니다. 테스터 제공을 기다리고 있습니다. [WIPI-X 0.1.95 — 독립 엔진과 새 키패드 배치](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.95)
+12월 4일(한국 시간)에 빌드 95를 대한민국 비공개 테스트 심사에 제출했습니다. 같은 날 오후 1시 3분, Play Console에서 선택한 테스터에게 제공 중임을 확인했습니다. [WIPI-X 0.1.95 — 독립 엔진과 새 키패드 배치](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.95)
 
 ## 업데이트 전 확인할 점
 
@@ -72,6 +72,6 @@ WIPI-X는 KTF·LGT WIPI 게임 파일을 Android에서 실행하는 오프라인
 
 WIPI-X is an independent-engine emulator for WIPI feature phone games on Android 8.0 or later. Import files you have the right to use. The app and its updates are distributed through Google Play.
 
-Version 0.1.95 (build 95) is the closed Alpha test build. The build was submitted for closed testing in South Korea on December 4, 2026 (KST) and is awaiting availability for testers. The first wave covers six specific editions. Before updating, check your edition, save in the game, exit normally and export its save from the old app. Keep that backup with its matching game file. [First-wave editions and tested gameplay](https://wipix.valiostudio.com/en/#first-release) · [Testing instructions](docs/TESTING.md#english)
+Version 0.1.95 (build 95) is the closed Alpha test build. The build was submitted for closed testing in South Korea on December 4, 2026. At 13:03 KST that day, Play Console showed it was available to selected testers. The first wave covers six specific editions. Before updating, check your edition, save in the game, exit normally and export its save from the old app. Keep that backup with its matching game file. [First-wave editions and tested gameplay](https://wipix.valiostudio.com/en/#first-release) · [Testing instructions](docs/TESTING.md#english)
 
 The new version includes six retro styles with matching keypad skins, five portrait and two landscape layouts, individually editable keys, gamepad presets for all 21 WIPI keys and pause, and separate keypad and in-game vibration controls. The images above show earlier test versions. [Release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.95) · [Report a problem](https://github.com/hun99999/wipi-x-releases/issues/new/choose)
