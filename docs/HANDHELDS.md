@@ -2,15 +2,15 @@
 
 [프로젝트 홈](../README.md) · [WIPI-X 소개](https://wipix.valiostudio.com/ko/about/) · [컨트롤러 리포트 남기기](https://github.com/hun99999/wipi-x-releases/issues/new?template=controller_report.yml)
 
-WIPI-X 0.1.95는 스마트폰 터치 키패드뿐 아니라 Android 레트로 핸드헬드(RG Rotate, Retroid Pocket, AYN Odin 등)와 블루투스/USB 게임패드 플레이를 염두에 두고 설계했습니다.
+WIPI-X 0.1.97는 스마트폰 터치 키패드뿐 아니라 Android 레트로 핸드헬드(RG Rotate, Retroid Pocket, AYN Odin 등)와 블루투스/USB 게임패드 플레이를 염두에 두고 설계했습니다.
 
-## 1. 물리 버튼 전용 `0%` 오버레이 모드
+## 1. 화면 키를 숨기는 `0%` 오버레이
 
-핸드헬드나 외장 게임패드만 사용할 때는 화면 위 가상 키패드를 완전히 끌 수 있습니다.
+키패드가 게임 화면을 가릴 때는 키를 숨겨도 같은 위치를 터치해 조작할 수 있습니다.
 
 1. **설정 → 키패드 / 오버레이** 또는 일시정지 메뉴의 **키패드 편집**으로 이동합니다.
 2. **오버레이 불투명도**를 **`0%`**로 설정합니다.
-3. `0%` 상태에서는 가상 키패드가 화면에서 완전히 숨겨지며, **화면 터치에 의한 키 오입력도 함께 비활성화**됩니다.
+3. 0.1.97에서 `0%`는 가상 키를 숨깁니다. **화면 키 입력은 계속 동작**하므로 터치와 물리 버튼을 함께 사용할 수 있습니다. 0.1.95에서는 같은 설정이 화면 키 입력도 끕니다.
 4. 가로 모드에서는 상단 상태 바와 하단 내비게이션 바가 자동으로 숨겨져 전체 화면으로 몰입할 수 있습니다.
 
 ## 2. WIPI 21키 + 일시정지 키매핑
@@ -38,9 +38,9 @@ WIPI-X 0.1.95는 스마트폰 터치 키패드뿐 아니라 Android 레트로 �
 
 # Handheld & Physical Controller Guide
 
-WIPI-X 0.1.95 is designed for both touchscreen phones and dedicated Android gaming handhelds (such as RG Rotate, Retroid Pocket, AYN Odin, and Bluetooth/USB controllers).
+WIPI-X 0.1.97 is designed for both touchscreen phones and dedicated Android gaming handhelds (such as RG Rotate, Retroid Pocket, AYN Odin, and Bluetooth/USB controllers).
 
-1. **0% Overlay Mode**: Set overlay opacity to `0%` in keypad settings or the in-game layout studio. On-screen keys become invisible and touch input on those keys is disabled to prevent accidental taps while using physical controls. Landscape mode automatically hides both status and navigation bars.
+1. **0% Overlay Mode**: Set overlay opacity to `0%` in keypad settings or the in-game layout studio. In 0.1.97, on-screen keys become invisible and still accept touch alongside physical controls. In 0.1.95, the same setting also disables touch on those keys. Landscape mode automatically hides both status and navigation bars.
 2. **Full 21-Key + Pause Mapping**: Open **Settings → Gamepad mapping** to bind any of the 21 WIPI keys and the Pause menu shortcut. Save a global default or customize per-game presets for rhythm, RPG, and sports games.
 3. **6-Button & 1:1 Square Handhelds**: Dedicated 6-button (`A/B/X/Y/C/Z`) face layouts and 1:1 square displays are supported cleanly without unintended fallback navigation.
 4. **Share Your Setup or Issues**: Report controller quirks or device-specific findings via the [Handheld & controller report template](https://github.com/hun99999/wipi-x-releases/issues/new?template=controller_report.yml).

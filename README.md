@@ -12,11 +12,13 @@ WIPI-X는 KTF·LGT WIPI 피처폰 게임 파일을 Android에서 실행하는 �
 
 ---
 
-## 현재 상태 · WIPI-X 0.1.95 (빌드 95)
+## 현재 상태 · WIPI-X 0.1.97 (빌드 97)
+
+- **첫 정식 출시 · 2026년 12월 6일 오전 7시 16분 (한국 시간) 심사 요청 완료 · Google Play 검토 중 · 스토어 제공 대기**. 대상은 Google Play가 제공하는 모든 국가와 지역입니다. [0.1.97 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.97)
 
 - **Google Play 비공개 테스트 Alpha 제공 중** — 2026년 12월 4일(한국 시간) 빌드 95를 대한민국 비공개 테스트 심사에 제출했으며, 같은 날 **오후 1시 3분** Play Console에서 선택한 테스터에게 제공 중임을 확인했습니다. ([WIPI-X 0.1.95 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.95) · [테스트 참여 안내](docs/TESTING.md) · [홈페이지 출시 안내](https://wipix.valiostudio.com/ko/download/))
 - 공식 설치 및 업데이트는 **Google Play 전용**입니다.
-- 독립 엔진의 **1차 지원 대상은 검증된 6종**입니다. 구판에서 지원하던 일부 판본은 새 엔진에서 순차적으로 재검증하고 있습니다. [1차 지원 목록과 검증 범위](https://wipix.valiostudio.com/ko/#first-release) · [구판 호환성 기록](docs/COMPATIBILITY.md)
+- 0.1.97은 기존 6종과 새로 확인한 7종을 합쳐 **총 13개 판본**을 지원합니다. [추가 7종과 실기 확인 범위](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.97) 구판에서 지원하던 일부 판본은 새 엔진에서 순차적으로 재검증하고 있습니다. [1차 지원 목록과 검증 범위](https://wipix.valiostudio.com/ko/#first-release) · [구판 호환성 기록](docs/COMPATIBILITY.md)
 
 > **구판 테스트 앱을 사용 중이셨다면**
 > 업데이트 전에 게임 안에서 저장을 마치고 정상 종료한 뒤, 라이브러리에서 게임 카드를 길게 눌러 **저장 파일 내보내기**로 백업해 두세요. 새 버전이 Google Play에 표시되면 기존 앱을 삭제하지 않고 덮어써 업데이트하세요. [처음 사용하기](docs/GETTING_STARTED.md) · [기존 테스터 안내](docs/TESTING.md)
@@ -56,7 +58,7 @@ WIPI-X는 KTF·LGT WIPI 피처폰 게임 파일을 Android에서 실행하는 �
 
 - **3종 하드웨어 테마 · 6가지 컬러**: 레트로 픽셀, 메탈 슬라이더, 파스텔 폴더 테마마다 라이트·다크 컬러와 전용 키패드 스킨을 제공합니다.
 - **세로 5종 · 가로 2종 키패드 & 개별 편집**: 키마다 위치·크기(60~180%)·표시 여부를 조절하고, 자동 숨김 전체화면으로 쾌적하게 플레이합니다.
-- **오버레이 0% 모드 & 6버튼 핸드헬드 매핑**: 물리 버튼만 사용할 때 오버레이 불투명도를 `0%`로 설정하면 화면 키가 완전히 사라지고 터치 입력도 꺼집니다. WIPI 21키 + 일시정지를 공통 또는 게임별 프리셋으로 저장합니다. ([핸드헬드 설정 가이드](docs/HANDHELDS.md))
+- **오버레이 0% 모드 & 6버튼 핸드헬드 매핑**: 0.1.97에서는 오버레이 불투명도를 `0%`로 설정해도 키가 있던 위치를 눌러 입력할 수 있습니다. WIPI 21키 + 일시정지를 공통 또는 게임별 프리셋으로 저장합니다. ([핸드헬드 설정 가이드](docs/HANDHELDS.md))
 - **독립 진동 설정**: 키패드 터치 진동(약함·보통·강함)과 원작 게임 자체의 진동을 따로 제어합니다.
 - **100% 오프라인 · 무광고 · 무계정**: 앱에는 상용 게임 파일이 포함되지 않으며, 적법하게 보유한 개별 게임 ZIP을 기기 안에서만 실행합니다.
 
@@ -83,8 +85,9 @@ WIPI-X는 KTF·LGT WIPI 피처폰 게임 파일을 Android에서 실행하는 �
 
 WIPI-X is an independent-engine, offline WIPI feature-phone game emulator developed by Valio Studio for Android 8.0+ (`arm64-v8a`, `armeabi-v7a`, `x86_64`). No commercial game files are bundled—import single-game ZIP packages you lawfully possess. Official installs and updates are distributed exclusively through Google Play.
 
-- **Current status**: Version **0.1.95 (build 95)** was submitted for closed Alpha testing in South Korea on December 4, 2026, and Play Console confirmed availability for selected testers at **13:03 KST** the same day. The first-wave compatibility lineup covers six verified editions. ([About WIPI-X](https://wipix.valiostudio.com/en/about/) · [Testing instructions](docs/TESTING.md#english) · [Release status](https://wipix.valiostudio.com/en/download/) · [First-wave editions](https://wipix.valiostudio.com/en/#first-release))
-- **Highlights**: Three hardware themes (six color styles with matching keypad skins), five portrait and two landscape layouts, per-key position/scale editing (60–180%), `0%` overlay mode with touch disabled, full 21-key + pause gamepad/6-button handheld presets, and separate keypad vs. in-game vibration controls.
+- **First production release · Submitted for production review on December 6, 2026 at 07:16 KST · Under Google Play review · Awaiting store availability**. Version 0.1.97 (build 97) targets all countries and regions available on Google Play. It supports 13 editions, including seven additions. [0.1.97 release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.97)
+- **Closed Alpha**: Version **0.1.95 (build 95)** was submitted for closed Alpha testing in South Korea on December 4, 2026, and Play Console confirmed availability for selected testers at **13:03 KST** the same day. The first-wave compatibility lineup covers six verified editions. ([About WIPI-X](https://wipix.valiostudio.com/en/about/) · [Testing instructions](docs/TESTING.md#english) · [Release status](https://wipix.valiostudio.com/en/download/) · [First-wave editions](https://wipix.valiostudio.com/en/#first-release))
+- **Highlights**: Three hardware themes (six color styles with matching keypad skins), five portrait and two landscape layouts, per-key position/scale editing (60–180%), an invisible keypad that still accepts touch at `0%` opacity in 0.1.97, full 21-key + pause gamepad/6-button handheld presets, and separate keypad vs. in-game vibration controls.
 - **How this repository is used**:
   1. **In-app update feed** via [GitHub Releases](https://github.com/hun99999/wipi-x-releases/releases) (release notes & tags only—no APK/AAB attachments).
   2. **Next-wave game compatibility requests & 👍 voting** via [Issues](https://github.com/hun99999/wipi-x-releases/issues/new?template=game_request.yml).

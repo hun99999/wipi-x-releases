@@ -2,18 +2,18 @@
 
 [프로젝트 홈](../README.md) · [테스트 참여 안내](TESTING.md) · [앱 출시 안내](https://wipix.valiostudio.com/ko/download/)
 
-## 독립 엔진 0.1.95
+## 독립 엔진 0.1.97
 
 1. 구판을 쓰고 있다면 업데이트 전에 게임 안에서 저장하고 정상 종료하세요. 라이브러리에서 게임 카드를 길게 눌러 **저장 파일 내보내기**를 선택하고 원래 게임 파일과 백업을 보관하세요.
-2. 1차 목록에서 게임의 판본을 확인하세요. Google Play에 0.1.95가 표시되면 기존 앱을 삭제하지 않고 업데이트하세요. 처음 사용하는 분은 Android 8.0 이상 기기와 이용 권한이 있는 게임 파일이 필요합니다. [1차 판본 목록](https://wipix.valiostudio.com/ko/#first-release) · [비공개 테스트 참여](TESTING.md)
+2. 지원 목록에서 보유한 게임의 통신사와 판본을 확인하세요. Google Play에 0.1.97이 표시되면 기존 앱을 삭제하지 않고 업데이트하세요. 처음 사용하는 분은 Android 8.0 이상 기기와 이용 권한이 있는 게임 파일이 필요합니다. [13개 지원 판본](COMPATIBILITY.md) · [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
 3. **게임함 → 추가 → 파일 선택**에서 게임 한 개가 들어 있는 ZIP을 그대로 선택하세요. 라이브러리에서 게임을 열고 **게임 시작**을 누르세요.
-4. 화면 키패드 배치를 고르고 필요에 따라 키를 옮기거나 크기를 조절하세요. 물리 버튼으로만 플레이하려면 오버레이 불투명도를 0%로 설정하세요. 이 상태에서는 화면 키 터치가 꺼집니다.
+4. 화면 키패드 배치를 고르고 필요에 따라 키를 옮기거나 크기를 조절하세요. 0.1.97에서 오버레이 불투명도를 0%로 낮추면 키가 보이지 않아도 그 위치를 눌러 입력할 수 있습니다.
 
-### Getting started with 0.1.95
+### Getting started with 0.1.97
 
-If you use the old app, save in the game, exit normally and export the save by long-pressing the game in your library. Keep the original game file with its backup. Check that you have a first-wave edition. When 0.1.95 appears in Google Play, install it over your existing app. [First-wave editions](https://wipix.valiostudio.com/en/#first-release) · [Closed testing](TESTING.md#english)
+If you use the old app, save in the game, exit normally and export the save by long-pressing the game in your library. Keep the original game file with its backup. Check the carrier and version of your game against the 13 supported editions. When Google Play offers 0.1.97, install it over your existing app. [Supported editions](COMPATIBILITY.md) · [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
 
-On Android 8.0 or later, open **Games → Add → Choose file** and select the ZIP for one game you have the right to use. Keep the ZIP intact. Select it in your library and choose **Play game**. Pick a keypad layout and move or resize individual keys as needed. If you play entirely with physical controls, set overlay opacity to 0% to hide the keys and disable their touch input.
+On Android 8.0 or later, open **Games → Add → Choose file** and select the ZIP for one game you have the right to use. Keep the ZIP intact. Select it in your library and choose **Play game**. Pick a keypad layout and move or resize individual keys as needed. In 0.1.97, setting overlay opacity to 0% hides the keys. Tapping a hidden key still sends its input.
 
 <details>
 <summary>구판 0.1.35 사용 안내 · Instructions for the previous version</summary>

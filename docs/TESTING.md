@@ -2,6 +2,8 @@
 
 [프로젝트 홈](../README.md) · [릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases) · [처음 사용하기](GETTING_STARTED.md)
 
+첫 정식 버전 0.1.97은 Google Play의 모든 제공 국가·지역을 대상으로 합니다. **2026년 12월 6일 오전 7시 16분 (한국 시간) 심사 요청 완료 · Google Play 검토 중 · 스토어 제공 대기**. 아래 가입 절차는 대한민국 비공개 Alpha용입니다. 정식 버전이 제공되면 스토어에서 바로 설치할 수 있습니다. [0.1.97 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.97) · [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
 **WIPI-X 0.1.95 (빌드 95) · 비공개 테스트 Alpha**
 
 12월 4일(한국 시간)에 빌드 95를 대한민국 비공개 테스트 심사에 제출했습니다. 같은 날 오후 1시 3분, Play Console에서 선택한 테스터에게 제공 중임을 확인했습니다. 참여 계정에 새 버전이 표시되면 Google Play에서 설치하거나 기존 앱을 업데이트하세요.
@@ -25,6 +27,8 @@
 문제가 있으면 기기 모델·Android 버전·앱 버전·게임과 통신사·재현 순서를 적어 [GitHub Issues](https://github.com/hun99999/wipi-x-releases/issues/new/choose) 또는 [지원 이메일](mailto:wipix@valiostudio.com)로 알려 주세요. 공개 제보에는 게임 원본과 저장 파일을 첨부하지 말고, 스크린샷의 게임 내용과 개인정보를 가려 주세요.
 
 ## English
+
+The first production version, 0.1.97, targets all countries and regions available on Google Play. **Submitted for production review on December 6, 2026 at 07:16 KST · Under Google Play review · Awaiting store availability**. The group and opt-in steps below apply to the South Korean closed Alpha. Once the production version is available, install it directly from the store. [0.1.97 release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.97) · [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
 
 **WIPI-X 0.1.95 (build 95) · Closed Alpha test**
 

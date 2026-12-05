@@ -4,6 +4,74 @@
 
 Google Play에 심사 요청하거나 배포한 버전의 변경사항을 최신순으로 기록하며, 각 버전의 제공 상태를 구분합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 0.1.97 — 지원 게임 7종 추가 (총 13종)
+
+실기에서 플레이와 저장·재실행 복원을 확인한 게임 7종을 추가해, 총 13개 판본을 지원합니다. 아래에 새 판본의 검증 범위를 정리했습니다. [기존 1차 6종](https://wipix.valiostudio.com/ko/#first-release)
+
+- 첫 정식 출시 · Google Play 프로덕션 · 177개 국가·지역과 Google Play의 기타 제공 지역
+- 앱 버전 / 빌드 번호: 0.1.97 / 97
+- 2026년 12월 6일 오전 7시 16분 (한국 시간) 심사 요청 완료 · Google Play 검토 중 · 스토어 제공 대기
+
+### 새로 지원하는 게임 (7종)
+
+- 검은방 2 (LGT · 1.0.2): 초반 탐색·대사·조사와 저장·재실행 확인 (전체 챕터·엔딩 미확인)
+- 붕어빵타이쿤 3 (KTF · 1.0.1): 조리·판매 플레이와 저장·재실행 확인 (전체 스테이지·엔딩 미확인)
+- 미니게임천국 1 (KTF · 2.0.3): 미니게임 플레이, 최고 점수 기록 및 저장·재실행 복원 확인
+- 미니게임천국 2 (KTF · 1.0.1): 미니게임 플레이, 최고 점수 기록 및 저장·재실행 복원 확인
+- 액션퍼즐패밀리 3 (LGT · 1.0.2): 퍼즐 플레이, 해금·별 획득 및 저장·재실행 복원 확인
+- 놈 ZERO (LGT · 1.0.1): 스테이지 1 플레이와 이어하기 저장·재실행 복원 확인 (전체 스테이지·엔딩 미확인)
+- 테일즈위버 이스핀편 (LGT · 1.0.2): 초반 이동·대사·플레이와 저장·재실행 확인
+
+### 개선 및 수정
+
+- 키패드 오버레이 투명도를 0%로 설정해도 터치 입력이 그대로 동작하도록 개선했습니다. (기존 0.1.95의 0% 터치 비활성화 동작 변경)
+- 새 앱 아이콘과 한·영 스토어 표시 이름을 적용했습니다.
+- 놈 ZERO(LGT): 스테이지 1 진입 시 중단되던 명령(`Thumb CMN`) 실행을 지원하도록 수정했습니다.
+
+### 알려진 문제
+
+- 테일즈위버 이스핀편(LGT): 바이오리듬 화면의 날짜 표기가 원작 게임의 날짜 처리 방식 영향으로 다르게 보일 수 있습니다.
+
+### 업데이트 안내
+
+- 업데이트 전 게임 안의 저장을 마치고 정상 종료한 뒤, 라이브러리에서 게임 카드를 길게 눌러 **저장 파일 내보내기**로 백업해 주세요.
+- 같은 제목이라도 통신사와 판본에 따라 실행 여부가 달라집니다. 기존 1차 6종은 [홈페이지 1차 목록](https://wipix.valiostudio.com/ko/#first-release)에서, 추가 7종은 위 목록에서 확인하세요.
+- [Google Play 스토어](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [문제 제보](https://github.com/hun99999/wipi-x-releases/issues)
+
+### English
+
+Added 7 hardware-verified game editions, bringing the supported lineup to 13 editions. The seven additions and their tested gameplay are listed below. [Original six editions](https://wipix.valiostudio.com/en/#first-release)
+
+- First production release · Google Play · 177 countries and regions plus all other Google Play territories
+- App version / build number: 0.1.97 / 97
+- Submitted for production review on December 6, 2026 at 07:16 KST · Under Google Play review · Awaiting store availability
+
+### Newly supported editions (7)
+
+- Black Room 2 (LGT · 1.0.2): Early exploration, dialogue, inspection, saving, and relaunch verified (full chapters/endings unverified)
+- Bungeoppang Tycoon 3 (KTF · 1.0.1): Cooking/serving gameplay, saving, and relaunch verified (full stages/endings unverified)
+- Mini Game Paradise 1 (KTF · 2.0.3): Minigame play, high-score recording, saving, and relaunch recovery verified
+- Mini Game Paradise 2 (KTF · 1.0.1): Minigame play, high-score recording, saving, and relaunch recovery verified
+- Action Puzzle Family 3 (LGT · 1.0.2): Puzzle play, unlocks, star rewards, saving, and relaunch recovery verified
+- Nom ZERO (LGT · 1.0.1): Stage 1 gameplay, continue-save recording, and relaunch recovery verified (full stages/endings unverified)
+- TalesWeaver Ispin (LGT · 1.0.2): Early movement, dialogue, gameplay, saving, and relaunch verified
+
+### Improvements & fixes
+
+- Keypad touch input now remains active when overlay opacity is set to 0%.
+- Applied the refreshed app icon and localized Korean/English store titles.
+- Nom ZERO (LGT): Added `Thumb CMN` instruction support fixing the Stage 1 halt.
+
+### Known issues
+
+- TalesWeaver Ispin (LGT): The biorhythm screen date display may look abnormal due to the original game's date formatting.
+
+### Update notes
+
+- Before updating, save inside each game, exit cleanly, and back up your save via long-press → export in the library.
+- Compatibility depends on the exact carrier and edition. See the [first-wave list](https://wipix.valiostudio.com/en/#first-release) for the original six editions and the list above for the seven additions.
+- [Google Play store](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [Report an issue](https://github.com/hun99999/wipi-x-releases/issues)
+
 ## WIPI-X 0.1.95 — 독립 엔진과 새 키패드 배치
 
 WIPI-X가 독립 엔진으로 전환했습니다. 이번 비공개 테스트는 정확한 게임 판본 6종을 대상으로 합니다. 구판에서 플레이하던 분은 업데이트 전에 가지고 있는 판본을 확인하고 게임별 저장을 백업해 주세요. [1차 대상과 실기에서 확인한 플레이 범위](https://wipix.valiostudio.com/ko/#first-release)

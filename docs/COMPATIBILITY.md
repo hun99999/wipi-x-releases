@@ -1,6 +1,12 @@
-# 호환성과 1차 테스트 대상
+# WIPI-X 판본별 호환성
 
 [프로젝트 홈](../README.md) · [전체 게임 카탈로그](https://wipix.valiostudio.com/ko/games/)
+
+## 독립 엔진 0.1.97
+
+첫 정식 버전은 기존 1차 6종과 추가 7종, 총 13개 판본을 지원합니다. 같은 제목이라도 통신사와 버전이 다르면 검증 범위가 달라집니다. [기존 6종](https://wipix.valiostudio.com/ko/#first-release) · [추가 7종의 버전과 확인한 플레이 구간](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.97)
+
+The first production version supports 13 editions, including the six first-wave editions and seven additions. Check the carrier and version to match your game with its tested gameplay. [Original six editions](https://wipix.valiostudio.com/en/#first-release) · [Seven additions and their tested scope](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.97)
 
 ## 독립 엔진 0.1.95
 
