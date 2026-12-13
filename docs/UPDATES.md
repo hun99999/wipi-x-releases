@@ -4,6 +4,83 @@
 
 Google Play에 심사 요청하거나 배포한 버전의 변경사항을 최신순으로 기록하며, 각 버전의 제공 상태를 구분합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 0.1.99 — 지원 게임 58종 추가(총 71종), 도트 UI 리뉴얼 및 전면 성능 최적화
+
+실기에서 기동·조작·사운드와 재실행을 확인한 게임 58종을 추가해 총 71개 판본을 지원하며, 독자 도트 UI/UX 리뉴얼과 전 게임 GPU 화면 출력 및 엔진 성능 최적화를 적용했습니다. [전체 지원 목록](https://wipix.valiostudio.com/ko/#first-release)
+
+- 정식 출시 업데이트 · Google Play 프로덕션 · 전 세계 제공 지역
+- 앱 버전 / 빌드 번호: 0.1.99 / 99
+- 2026년 12월 14일 오전 1시 33분 (한국 시간) 심사 요청 완료 · Google Play 검토 중 · 스토어 제공 대기 (현재 스토어 제공 중인 정식 버전은 0.1.97입니다.)
+
+### 새로운 기능 및 UI/UX
+
+- **독자 도트 UI/UX 전면 리뉴얼**: 3D 도트 게임 카트리지, 입체 방향키·숫자 키패드, 휴대용 게임기 스타일 크롬 및 촉감 애니메이션(시스템 애니메이션 축소 설정 존중)을 적용했습니다.
+- **1:1 정사각형 핸드헬드 대응 및 일시정지 퀵메뉴**: `720×720` 정사각형 화면에서 겹침 없는 좌우 윙 키패드와 일시정지 퀵메뉴(`배속 / 음량 / 키 매핑`)를 제공합니다.
+- **독자 AOT Java(Jlet) 런타임 및 GC**: KTF·LGT Jlet 25종 지원 및 O(N) Mark-Sweep GC로 장시간 플레이 안정성을 확보했습니다.
+
+### 새로 지원하는 게임 (+58종, 총 71종)
+
+**KTF Native Clet (+16종)**
+- 액션퍼즐 패밀리 1, 크로노스 윙, 던전앤파이터, 던전앤파이터 거너편, 영웅서기 3, 영웅서기 4, 미니게임천국 4, 질주쾌감 스케쳐 1, 질주쾌감 스케쳐 2, 메이플스토리 도적편, 이노티아 연대기 1, 크로이센, 짜요짜요타이쿤 3, 데몬헌터, 마스터오브소드 3, 짜요짜요타이쿤 4
+
+**LGT Native Clet (+17종)**
+- 액션퍼즐 패밀리 4, 하이브리드 1, 하이브리드 2, 슈퍼액션히어로 3, 템페스트, 오셔너스, 테일즈위버 막시민편, 테일즈위버 루시안 칼츠편 작업본, 테라: 영원의 혼돈, 와일드프론티어 2, 라테일 2, 창세기전 3 ep1, 라테일, 검은방 3, 메이플스토리 해적편, 블레이드마스터 3, 와일드프론티어
+
+**KTF · LGT AOT Java (Jlet) (+25종)**
+- KTF (22종): 던전앤파이터 격투가편, 놈투, 놈3, 영웅서기 1, 영웅서기 2, 영웅서기 Zero, 짜요짜요타이쿤, 짜요짜요타이쿤 2, 창세기전: 크로우 2, 어스토니시아 Ep1, 어스토니시아 3, 마스터오브소드 2, 블레이드마스터 2, 메이플스토리 마법사편, 메이플스토리 전사편, 메이플스토리 궁수편, 간호사 타이쿤, 냐옹타이쿤, 그랜드체이스, 어스토니시아 Ep2, 영웅전설 3, 영웅전설 4
+- LGT (3종): 슈퍼액션히어로 1, 레전드오브마스터, 간호사타이쿤 2
+
+*(전체 챕터·엔딩 및 모든 서브 모드는 미확인이며, 판본·통신사가 정확히 일치하는 원본 ZIP만 지원합니다.)*
+
+### 개선 및 수정
+
+- **전 게임 GPU `LcdSurface` 확장 (Android 10 / API 29+)**: 하드웨어 가속 `SurfaceView` 출력을 전 게임으로 확대하고, 주사율은 기기·OS 정책(60/90/120/144Hz·LTPO·ARR)을 그대로 존중하도록 분리해 고주사율 실기에서 프레임 드랍(Jank)을 대폭 줄였습니다.
+- **엔진·JNI·오디오 전면 최적화**: Zero-copy JNI 프레임 업로드, KTF Thumb 단기 슬라이스 지연 컴파일, ARM64 Go Dynarmic Thumb 분기/다중 전송 가속, SMAF 오디오 원자적 롤백, 라이브러리 뷰 재활용 및 Android 15 `GridView` 복원 크래시 수정, 무할당 비트마스크 방향키를 적용했습니다.
+- **문자 입력(천지인/CP949) 보강**: 게임 내 CP949·글리프·폰트 폴백과 LGT `507:304` 천지인 타자 입력을 경화했습니다.
+- **와일드프론티어 1 (`PT_DYNAMIC` ELF) 지원**: 동적 ELF 로더와 `507:226` 리페인트 큐·ARM64 Go 패리티를 추가해 정상 실행을 지원합니다.
+- **테라: 영원의 혼돈 / 와일드프론티어 2**: 테라는 원작 고객정보 활용동의 화면에서 `2.거부` 선택 시 메인 메뉴로 진행하며, 와일드프론티어 2는 첫 실행 설정 저장 후 재실행하면 타이틀로 진입합니다.
+
+### 알려진 제한
+
+- 이노티아 연대기 2(KTF · 1.0.1)는 원작 가입자 인증서 확인(`3001`)이 필요해 오프라인 실행을 지원하지 않으며, 라이브러리에는 `지원 준비 중`으로 표시되고 기존 저장 백업 기능은 유지됩니다.
+- 영웅서기 1(KTF)은 원작 `Thread.sleep` 대기로 초기 `NOW LOADING`이 약 30초 소요됩니다.
+- 크로노스 윙(KTF)은 초·중반 구간을 통과했으나 극후반 미구현 호스트 서비스(`selector 323`)가 남아 있습니다.
+- 테일즈위버 이스핀편(LGT) 바이오리듬 화면의 날짜 표기가 원작 처리 영향으로 다르게 보일 수 있습니다.
+
+### 업데이트 안내
+
+- 업데이트 전 게임 안의 저장을 마치고 정상 종료한 뒤, 라이브러리에서 게임 카드를 길게 눌러 **저장 파일 내보내기**로 백업해 주세요.
+- [Google Play 스토어](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [문제 제보](https://github.com/hun99999/wipi-x-releases/issues)
+
+### English
+
+Added 58 hardware-verified game editions (bringing the playable lineup to 71 editions), a bespoke pixel UI/UX overhaul with tactile animations, and engine/GPU rendering optimizations across all titles. [Full supported lineup](https://wipix.valiostudio.com/en/#first-release)
+
+- Production release update · Google Play · All available regions
+- App version / build number: 0.1.99 / 99
+- Submitted for production review on December 14, 2026 at 01:33 KST · Under Google Play review · Awaiting store availability (0.1.97 is currently live on Google Play.)
+
+### Highlights
+
+- **+58 hardware-verified game editions (71 playable total)**:
+  - **+16 KTF Native Clet**: Action Puzzle Family 1, Chronos Wing, Dungeon & Fighter, Dungeon & Fighter: Gunner, Heroes Lore 3, Heroes Lore 4, Mini Game Paradise 4, Sketcher 1, Sketcher 2, MapleStory: Thief, Inotia 1, Kroisen, Jjayo Jjayo Tycoon 3, Demon Hunter, Master of Sword 3, Jjayo Jjayo Tycoon 4.
+  - **+17 LGT Native Clet**: Action Puzzle Family 4, Hybrid 1, Hybrid 2, Super Action Hero 3, Tempest, Oceanus, TalesWeaver: Maximin, TalesWeaver: Lucian Kaltz (work build), TERA: Eternal Chaos, Wild Frontier 2, LaTale 2, War of Genesis 3 Ep1, LaTale, Black Room 3, MapleStory: Pirate, Blade Master 3, Wild Frontier 1 (`PT_DYNAMIC` ELF support added).
+  - **+25 KTF/LGT AOT Java (Jlet)**: Dungeon & Fighter: Fighter, Nom 2, Nom 3, Heroes Lore 1, Heroes Lore 2, Heroes Lore Zero, Jjayo Jjayo Tycoon 1 & 2, War of Genesis: Crow 2, Astonishia Ep1/Ep2/3, Master of Sword 2, Blade Master 2, MapleStory Mage/Warrior/Archer, Nurse Tycoon 1 & 2, Nyaong Tycoon, Grand Chase, The Legend of Heroes 3 & 4, Super Action Hero 1, Legend of Master.
+- **Bespoke pixel UI/UX & tactile animations**: Custom 3D pixel game cartridges, tactile handheld controls (respecting system reduced-motion settings), non-overlapping 1:1 square handheld wings, and an in-game pause quick-menu (speed, volume, key mapping).
+- **All-title GPU `LcdSurface` & engine/JNI performance**: Expanded Android 10+ (API 29+) hardware-accelerated `SurfaceView` LCD rendering to every title while delegating refresh-rate selection cleanly to Android/OEM display policy across 60/90/120/144 Hz panels; added zero-copy JNI frame upload, KTF/Go Dynarmic CPU & SMAF audio optimizations, library view recycling, Android 15 `GridView` restore crash fix, and hardened CP949/Cheonjiin text entry.
+
+### Known limitations
+
+- Full chapters, endings, and every side mode have not been verified; only exact matching carrier/edition ZIPs are supported.
+- **Inotia 2 (KTF · 1.0.1)** requires an original subscriber certificate (`3001`) and cannot launch offline (marked unavailable; existing save backup remains accessible).
+- **Heroes Lore 1 (KTF)** spends ~30 seconds on initial `NOW LOADING` due to the original game's `Thread.sleep` pacing; **Chronos Wing (KTF)** still has an unimplemented late-game service (`selector 323`).
+- **TERA: Eternal Chaos**: select in-game option `2` (decline) on the original consent screen. **Wild Frontier 2**: relaunch after saving its first-launch setup.
+
+### Update notes
+
+- Before updating, save inside each game, exit cleanly, and back up your save via long-press → export in the library.
+- [Google Play store](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [Report an issue](https://github.com/hun99999/wipi-x-releases/issues)
+
 ## WIPI-X 0.1.97 — 지원 게임 7종 추가 (총 13종)
 
 실기에서 플레이와 저장·재실행 복원을 확인한 게임 7종을 추가해, 총 13개 판본을 지원합니다. 아래에 새 판본의 검증 범위를 정리했습니다. [기존 1차 6종](https://wipix.valiostudio.com/ko/#first-release)
