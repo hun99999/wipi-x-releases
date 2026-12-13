@@ -10,7 +10,7 @@ Google Play에 심사 요청하거나 배포한 버전의 변경사항을 최신
 
 - 정식 출시 업데이트 · Google Play 프로덕션 · 전 세계 제공 지역
 - 앱 버전 / 빌드 번호: 0.1.99 / 99
-- 2026년 12월 14일 오전 1시 33분 (한국 시간) 심사 요청 완료 · Google Play 검토 중 · 스토어 제공 대기 (현재 스토어 제공 중인 정식 버전은 0.1.97입니다.)
+- 2026년 12월 14일 오전 1시 33분 (한국 시간) 심사 요청 · 같은 날 Google Play 프로덕션 정식 출시 완료 (스토어 제공 확인)
 
 ### 새로운 기능 및 UI/UX
 
@@ -58,7 +58,7 @@ Added 58 hardware-verified game editions (bringing the playable lineup to 71 edi
 
 - Production release update · Google Play · All available regions
 - App version / build number: 0.1.99 / 99
-- Submitted for production review on December 14, 2026 at 01:33 KST · Under Google Play review · Awaiting store availability (0.1.97 is currently live on Google Play.)
+- Submitted on December 14, 2026 at 01:33 KST · Live on Google Play production (verified December 14, 2026 KST)
 
 ### Highlights
 

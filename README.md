@@ -14,8 +14,7 @@ WIPI-X는 KTF·LGT WIPI 피처폰 게임 파일을 Android에서 실행하는 �
 
 ## 현재 상태 · WIPI-X 0.1.99 (빌드 99)
 
-- **정식 출시 업데이트 · 2026년 12월 14일 오전 1시 33분 (한국 시간) 심사 요청 완료 · Google Play 검토 중 · 스토어 제공 대기**. 대상은 Google Play가 제공하는 모든 국가와 지역입니다. [0.1.99 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.99)
-- **현재 Google Play 스토어 제공 중**: **WIPI-X 0.1.97 (빌드 97)** 정식 버전이 제공 중입니다. ([0.1.97 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.97) · [Google Play 스토어](https://play.google.com/store/apps/details?id=com.valiostudio.wipix))
+- **Google Play 프로덕션 정식 출시 완료 (2026년 12월 14일 · 스토어 제공 중)**: Google Play가 제공하는 모든 국가와 지역에서 **WIPI-X 0.1.99 (빌드 99)** 정식 버전을 설치·업데이트할 수 있습니다. ([Google Play 스토어](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [0.1.99 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.99))
 - 공식 설치 및 업데이트는 **Google Play 전용**입니다.
 - 0.1.99는 실기 확인을 마친 **총 71개 판본**(기존 0.1.97 13종 + 신규 58종)과 독자 도트 UI/UX 리뉴얼, 전 게임 GPU 화면 출력 및 엔진 성능 최적화를 포함합니다. [전체 지원 목록](https://wipix.valiostudio.com/ko/#first-release) · [구판 호환성 기록](docs/COMPATIBILITY.md)
 
@@ -84,8 +83,7 @@ WIPI-X는 KTF·LGT WIPI 피처폰 게임 파일을 Android에서 실행하는 �
 
 WIPI-X is an independent-engine, offline WIPI feature-phone game emulator developed by Valio Studio for Android 8.0+ (`arm64-v8a`, `armeabi-v7a`, `x86_64`). No commercial game files are bundled—import single-game ZIP packages you lawfully possess. Official installs and updates are distributed exclusively through Google Play.
 
-- **Production release update · Submitted for production review on December 14, 2026 at 01:33 KST · Under Google Play review · Awaiting store availability**. Version 0.1.99 (build 99) targets all countries and regions available on Google Play, expanding hardware-verified support to 71 editions (+58 over 0.1.97) with a pixel UI overhaul and all-title GPU/engine performance optimizations. [0.1.99 release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.99)
-- **Currently live on Google Play**: Version **0.1.97 (build 97)** is live in production. ([0.1.97 release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.97) · [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix))
+- **Live on Google Play production (December 14, 2026)**: Version **0.1.99 (build 99)** is live across all countries and regions available on Google Play, expanding hardware-verified support to 71 editions (+58 over 0.1.97) with a pixel UI overhaul and all-title GPU/engine performance optimizations. ([Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [0.1.99 release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.99))
 - **Highlights**: Three hardware themes (six color styles with matching keypad skins), five portrait and two landscape layouts, per-key position/scale editing (60–180%), an invisible keypad that still accepts touch at `0%` opacity in 0.1.97, full 21-key + pause gamepad/6-button handheld presets, and separate keypad vs. in-game vibration controls.
 - **How this repository is used**:
   1. **In-app update feed** via [GitHub Releases](https://github.com/hun99999/wipi-x-releases/releases) (release notes & tags only—no APK/AAB attachments).
