@@ -4,6 +4,80 @@
 
 Google Play에 심사 요청하거나 배포한 버전의 변경사항을 최신순으로 기록하며, 각 버전의 제공 상태를 구분합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 0.1.100 — 지원 게임 17종 추가(총 88종), 0.05배 배속·라이브러리 정리 및 6버튼·QWERTY 지원
+
+실기에서 기동·조작·사운드와 재실행을 확인한 게임 17종을 추가해 총 88개 판본을 지원하며, 사용자 문의를 통해 요청된 미세 배속, 라이브러리 게임 제거, 6버튼 레트로 게임기 및 물리 QWERTY 키보드 입력 지원을 반영했습니다. [전체 지원 목록](https://wipix.valiostudio.com/ko/#first-release)
+
+- 정식 출시 업데이트 · Google Play 프로덕션 · 전 세계 제공 지역
+- 앱 버전 / 빌드 번호: 0.1.100 / 100
+- 2026년 12월 14일 오후 6시 25분 (한국 시간) 심사 요청 완료 · Google Play 검토 중 · 스토어 제공 대기
+
+### 새로운 기능
+
+- **0.05배 미세 배속 조절**: `1.00배~1.50배` 구간을 `0.05배` 단위로 세밀하게 조절할 수 있으며, 일시정지 퀵메뉴에서도 현재 배속을 바로 확인·변경할 수 있습니다.
+- **안전한 라이브러리 게임 제거**: 게임 상세 화면에서 원하지 않는 게임을 라이브러리에서 제거할 수 있습니다. 기본값으로 저장 파일은 보존되며, 필요할 때만 저장 파일 함께 삭제를 선택할 수 있습니다.
+- **6버튼 레트로 게임기 & 물리 QWERTY 키보드 지원**: Retroid Pocket Classic 등 6버튼 기기의 `C`/`Z` 버튼 및 비표준 스캔코드 캡처·프리셋과 BlackBerry KEY2 등 물리 QWERTY 키보드용 `WASD` 프리셋을 추가하고, 키 해제 누락(이동 고착) 방지를 강화했습니다.
+
+### 새로 지원하는 게임 (+17종, 총 88종)
+
+**KTF AOT Java (Jlet) (+9종)**
+- 하베스트 타이쿤, 서울타이쿤2, 박정석-영웅탄생, 드래곤나이트 EX, 2006프로야구, 부루마불2007, 보글보글-프리미엄, 보글보글2, 스노우브라더스2
+
+**KTF Native Clet (+4종)**
+- 드래곤로드, KBO프로야구2009, 테트리스2006, 테트리스2008
+
+**LGT Native Clet · AOT Java (+4종)**
+- 블레이드마스터4, SEED, SEED2, 부루마불2009
+
+*(전체 챕터·엔딩 및 모든 서브 모드는 미확인이며, 판본·통신사가 정확히 일치하는 원본 ZIP만 지원합니다.)*
+
+### 개선 및 수정
+
+- **천지인 문자 입력 및 KTF 호환성 보강**: 서울타이쿤2 등의 이름 입력 화면에서 천지인 조합·삭제 복원과 `InputStreamReader` CP949 읽기를 지원하도록 개선했습니다.
+- **KTF Jlet 표시 순서 및 오디오 안정화**: 멀티 워커 `showNotify`/`pushCard` 표시 순서를 정렬하고, 2006프로야구·보글보글2·테트리스2008의 실제 플레이 진입 및 SMAF 오디오 처리를 보강했습니다.
+- **부루마불2009 / 블레이드마스터4 / SEED 1·2**: LGT 오프라인 실행 흐름과 동의·안내 화면 진입을 정리했습니다.
+
+### 알려진 제한
+
+- 바람의나라(LGT)는 원작 온라인 정식사용자 인증이 필수여서 오프라인 실행을 지원하지 않습니다.
+- 이노티아 연대기 2(KTF · 1.0.1)는 원작 가입자 인증서(`3001`) 확인이 필요해 기존과 동일하게 `지원 준비 중`으로 표시되며 저장 백업 기능은 유지됩니다.
+
+### 업데이트 안내
+
+- 업데이트 전 게임 안의 저장을 마치고 정상 종료한 뒤, 라이브러리에서 게임 카드를 길게 눌러 **저장 파일 내보내기**로 백업해 주세요.
+- [Google Play 스토어](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [문제 제보](https://github.com/hun99999/wipi-x-releases/issues)
+
+### English
+
+Added 17 hardware-verified game editions (bringing the playable lineup to 88 editions) along with four user-requested upgrades: fine 0.05x speed control, safe library game removal, 6-button retro console mapping, and physical QWERTY keyboard presets. [Full supported lineup](https://wipix.valiostudio.com/en/#first-release)
+
+- Production release update · Google Play · All available regions
+- App version / build number: 0.1.100 / 100
+- Submitted to Google Play production on December 14, 2026 at 18:25 KST · Under Google Play review · Pending store availability
+
+### What's New
+
+- **Fine 0.05x Speed Control**: Adjust gameplay speed in `0.05x` steps across `1.00x–1.50x` with drift-free audio resampling and live pause-menu speed indicator.
+- **Safe Library Game Removal**: Remove games cleanly from the library detail view; saves are kept by default unless you explicitly opt in to delete them.
+- **6-Button Retro Console & Physical QWERTY Support**: Added `C`/`Z` and raw scan-code capture/presets for 6-button consoles (such as Retroid Pocket Classic) plus a `WASD` preset and hardened key-release tracking for physical QWERTY keyboards (such as BlackBerry KEY2).
+
+### Newly Supported Games (+17 editions, 88 playable total)
+
+- **KTF AOT Java (Jlet, +9)**: Harvest Tycoon, Seoul Tycoon 2, Hero Park, Dragon Knight EX, Baseball 2006, Blue Marble 2007, Bubble Bobble Premium, Bubble Bobble 2, Snow Bros 2.
+- **KTF Native Clet (+4)**: Dragon Lord, KBO Baseball 2009, Tetris 2006, Tetris 2008.
+- **LGT Native Clet & Jlet (+4)**: Blade Master 4, SEED, SEED 2, Blue Marble 2009.
+
+### Improvements & Known Limitations
+
+- Hardened CP949 `InputStreamReader`, Cheonjiin text composition/backspace restoration, multi-worker KTF Jlet `showNotify` ordering, and SMAF playback compatibility across the newly added titles.
+- Full chapters, endings, and every side mode have not been verified; only exact matching carrier/edition ZIPs are supported.
+- **Kingdom of the Winds (LGT)** requires mandatory original online subscriber authentication and cannot launch offline. **Inotia 2 (KTF · 1.0.1)** remains marked unavailable due to certificate check (`3001`) while preserving save backup.
+
+### Update Notes
+
+- Before updating, save inside each game, exit cleanly, and back up your save via long-press → export in the library.
+- [Google Play store](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [Report an issue](https://github.com/hun99999/wipi-x-releases/issues)
+
 ## WIPI-X 0.1.99 — 지원 게임 58종 추가(총 71종), 도트 UI 리뉴얼 및 전면 성능 최적화
 
 실기에서 기동·조작·사운드와 재실행을 확인한 게임 58종을 추가해 총 71개 판본을 지원하며, 독자 도트 UI/UX 리뉴얼과 전 게임 GPU 화면 출력 및 엔진 성능 최적화를 적용했습니다. [전체 지원 목록](https://wipix.valiostudio.com/ko/#first-release)
