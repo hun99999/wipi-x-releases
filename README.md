@@ -12,10 +12,10 @@ WIPI-X는 KTF·LGT WIPI 피처폰 게임 파일을 Android에서 실행하는 �
 
 ---
 
-## 현재 상태 · WIPI-X 0.1.99 제공 중 · 0.1.100 심사 요청 완료
+## WIPI-X 0.1.100 제공 중 · 0.1.101 심사 중
 
-- **Google Play 프로덕션 정식 출시 제공 중 (`0.1.99 / 빌드 99`)**: Google Play가 제공하는 모든 국가와 지역에서 정식 버전을 설치·업데이트할 수 있습니다. ([Google Play 스토어](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [0.1.99 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.99))
-- **최신 업데이트 심사 중 (`0.1.100 / 빌드 100` · 2026년 12월 14일 18:25 KST 제출 · 스토어 제공 대기)**: 실기 확인을 마친 지원 게임 17종 추가(총 **88개 판본**), 0.05배 미세 배속(1.00~1.50배), 세이브를 보존하는 안전한 라이브러리 제거, 6버튼 레트로 게임기(C/Z) 및 물리 QWERTY(WASD) 프리셋을 포함합니다. ([0.1.100 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.100) · [전체 지원 목록](https://wipix.valiostudio.com/ko/#first-release) · [구판 호환성 기록](docs/COMPATIBILITY.md))
+- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 **0.1.100 (빌드 100)**을 설치하거나 업데이트할 수 있습니다. [0.1.100 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.100) · [전체 지원 목록](https://wipix.valiostudio.com/ko/#first-release) · [구판 호환성 기록](docs/COMPATIBILITY.md)
+- **0.1.101 (빌드 101)**은 2026년 12월 15일 08:22 (한국 시간)에 심사를 요청했습니다. 미니게임천국 2·4와 액션퍼즐패밀리의 구판 저장 오류를 고치고, 게임함에 격자 보기를 추가했습니다. [0.1.101 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.101)
 - 공식 설치 및 업데이트는 **Google Play 전용**입니다.
 
 > **구판 테스트 앱을 사용 중이셨다면**
@@ -83,7 +83,7 @@ WIPI-X는 KTF·LGT WIPI 피처폰 게임 파일을 Android에서 실행하는 �
 
 WIPI-X is an independent-engine, offline WIPI feature-phone game emulator developed by Valio Studio for Android 8.0+ (`arm64-v8a`, `armeabi-v7a`, `x86_64`). No commercial game files are bundled—import single-game ZIP packages you lawfully possess. Official installs and updates are distributed exclusively through Google Play.
 
-- **Live on Google Play production (`0.1.99 / build 99`) · `0.1.100 / build 100` under review (submitted December 14, 2026 at 18:25 KST)**: Version **0.1.99** is live across all countries and regions available on Google Play, and **0.1.100** (expanding verified support to **88 editions (+17)** plus 0.05x speed control, safe library removal, and 6-button/QWERTY mapping) has been submitted for production review. ([Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [0.1.100 release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.100) · [0.1.99 release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.99))
+- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) offers [0.1.100 (build 100)](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.100). We submitted [0.1.101 (build 101)](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.101) for review on December 15, 2026 at 08:22 KST. It fixes a problem with older saves in MiniGame Paradise 2, MiniGame Paradise 4 and Action Puzzle Family, and adds a grid view to the library.
 - **Highlights**: Three hardware themes (six color styles with matching keypad skins), five portrait and two landscape layouts, per-key position/scale editing (60–180%), an invisible keypad that still accepts touch at `0%` opacity in 0.1.97, full 21-key + pause gamepad/6-button handheld presets, and separate keypad vs. in-game vibration controls.
 - **How this repository is used**:
   1. **In-app update feed** via [GitHub Releases](https://github.com/hun99999/wipi-x-releases/releases) (release notes & tags only—no APK/AAB attachments).

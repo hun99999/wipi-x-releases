@@ -4,13 +4,85 @@
 
 Google Play에 심사 요청하거나 배포한 버전의 변경사항을 최신순으로 기록하며, 각 버전의 제공 상태를 구분합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 0.1.101 — 구판 저장 복원과 새 키패드
+
+- Google Play 정식 업데이트 · 앱 버전 0.1.101 · 빌드 101
+- 2026년 12월 15일 08:22 (한국 시간) 심사 요청 완료 · 스토어 제공 대기
+
+업데이트 뒤에 게임이 열리지 않았다면 게임함에서 다시 실행해 보세요. 미니게임천국 2·4와 액션퍼즐패밀리에서 일부 KTF 저장을 읽다가 멈추던 문제를 고쳤습니다. 백업을 불러온 직후에도 바로 이어서 할 수 있습니다. 게임을 지우거나 다시 추가할 필요가 없습니다.
+
+### 게임함과 조작
+
+- 게임함에서 격자나 목록을 고르고 한 줄에 보일 게임 수를 조절하세요. 게임을 길게 누르면 즐겨찾기에 추가할 수 있습니다.
+- 아이콘에 빨간 느낌표가 보이면 게임을 길게 눌러 이유를 확인하세요. WIPI-X에서 확인한 판본과 파일이 다르면 ‘미검증 버전’, 원작 인증서가 필요하면 ‘인증 필요’로 표시합니다.
+- ‘게임 배속’에서 자주 쓰는 속도를 고르고, 1배부터 1.5배까지는 0.05배씩 조절할 수 있습니다.
+- 키 피드백은 ‘약함’, 게임 진동은 ‘켬’이 기본입니다. 직접 고른 설정은 유지됩니다.
+- 게임함의 바다 풍경을 누르면 시계와 달력이 나옵니다. ‘키 눌러 보기’에서는 방향키로 비행기를 움직여 보세요.
+- 키패드 디자인을 바꾸고 게임 화면에 겹치는 키패드의 기본 불투명도를 35%로 낮췄습니다.
+- 일시정지 버튼은 작아졌습니다. 왼쪽 위에 공간이 있으면 세로 화면에도 게임함 버튼이 보입니다. 버튼이 없을 때는 일시정지 메뉴에서 ‘게임함으로 (실행 유지)’를 선택하세요.
+
+### 저장과 진단
+
+- 백업과 진단 파일 이름에 게임명, 통신사와 날짜를 넣었습니다.
+- 백업을 게임별 폴더에 모으면 선택한 위치의 `WIPI-X/Backups` 아래에 게임마다 폴더가 생깁니다. 진단 파일은 `WIPI-X/Reports`에 모을 수 있습니다.
+- 구판 백업을 복원하기 전에 현재 진행 기록을 먼저 내보내면 두 기록을 모두 보관할 수 있습니다.
+
+### 통신과 인증
+
+- ‘오프라인 통신 모의’는 기본으로 꺼져 있습니다. 이 기능을 켠 뒤 접속 대기가 길어지면 게임을 종료하세요. 게임함에서 해당 게임을 길게 누르고 ‘이번만 통신 모의 끄고 실행’을 선택하면 다른 게임의 설정은 바뀌지 않습니다.
+- 게임은 외부 서버에 접속하지 않습니다. 서버 인증, 구매, 서버에만 남아 있는 저장 데이터 복구는 지원하지 않습니다.
+
+### 알려진 문제
+
+- 액션퍼즐패밀리 4의 시작 오류를 고쳤습니다. 원작 인증서가 없으면 타이틀 이후 진행이 막힐 수 있습니다.
+- 이노티아 연대기 2(KTF)는 원작 인증서가 없으면 시작할 수 없습니다.
+- 슈퍼액션히어로 3(LGT)은 튜토리얼 3에서 적이 나타날 때 화면이 1~2초씩 끊길 수 있습니다.
+
+[Google Play에서 업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [문제 제보](https://github.com/hun99999/wipi-x-releases/issues/new/choose)
+
+### English
+
+- Google Play production update · Version 0.1.101 · Build 101
+- Submitted for review on December 15, 2026 at 08:22 KST · Awaiting store availability
+
+We fixed a problem with older KTF saves in MiniGame Paradise 2, MiniGame Paradise 4 and Action Puzzle Family. If a game stopped opening after an update, launch it again from your library. You do not need to remove or reimport it. You can also play immediately after restoring a backup.
+
+### Library and controls
+
+- Choose a grid or a list in Games. Set the number of games per row. Press and hold a game to add it to Favorites or find out why it has a red alert.
+- “Unverified version” means the file differs from a version we checked. “Activation required” means the game needs its original certificate.
+- In Game speed, choose a preset or fine-tune the speed in 0.05× steps between 1× and 1.5×.
+- Light key feedback and game vibration are on by default. We keep your existing preferences.
+- Tap the seaside scene to see the clock and calendar. In Test keys, use the D-pad to steer the plane.
+- We redesigned the keypad and lowered the default opacity of overlay keys to 35%. Your own setting is preserved.
+- The pause button is smaller. In portrait, a library shortcut appears when there is room at the top left. You can also return to the library from the pause menu and keep the game open.
+
+### Saves and reports
+
+- Backup and report filenames now include the game, carrier and date.
+- Group backups by game under `WIPI-X/Backups` and collect diagnostic reports under `WIPI-X/Reports` in the folder you choose.
+- Export your current progress first if you want to keep it alongside an older backup.
+
+### Offline connections
+
+- “Simulate a network connection” is off by default. If a game stalls after you turn it on, close the game. Press and hold it in Games and choose “Start once without simulation” to leave the setting unchanged for other games.
+- Games stay offline. Carrier authentication, purchases, and recovery of server-only saves are unavailable.
+
+### Known issues
+
+- Fixed a startup error in Action Puzzle Family 4. The game may still require an original certificate to proceed past the title screen.
+- Inotia 2 (KTF) requires the original certificate to start.
+- In Super Action Hero 3 (LGT), the screen may freeze for one or two seconds when enemies appear in the third tutorial.
+
+[Update on Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [Report an issue](https://github.com/hun99999/wipi-x-releases/issues/new/choose)
+
 ## WIPI-X 0.1.100 — 지원 게임 17종 추가(총 88종), 0.05배 배속·라이브러리 정리 및 6버튼·QWERTY 지원
 
 실기에서 기동·조작·사운드와 재실행을 확인한 게임 17종을 추가해 총 88개 판본을 지원하며, 사용자 문의를 통해 요청된 미세 배속, 라이브러리 게임 제거, 6버튼 레트로 게임기 및 물리 QWERTY 키보드 입력 지원을 반영했습니다. [전체 지원 목록](https://wipix.valiostudio.com/ko/#first-release)
 
 - 정식 출시 업데이트 · Google Play 프로덕션 · 전 세계 제공 지역
 - 앱 버전 / 빌드 번호: 0.1.100 / 100
-- 2026년 12월 14일 오후 6시 25분 (한국 시간) 심사 요청 완료 · Google Play 검토 중 · 스토어 제공 대기
+- 2026년 12월 14일 18:25 심사 요청 · 같은 날 20:29 한국 Google Play에서 제공 확인 (한국 시간)
 
 ### 새로운 기능
 
@@ -53,7 +125,7 @@ Added 17 hardware-verified game editions (bringing the playable lineup to 88 edi
 
 - Production release update · Google Play · All available regions
 - App version / build number: 0.1.100 / 100
-- Submitted to Google Play production on December 14, 2026 at 18:25 KST · Under Google Play review · Pending store availability
+- Submitted for production review on December 14, 2026 at 18:25 KST · Availability confirmed on Google Play in South Korea at 20:29 KST that day
 
 ### What's New
 
