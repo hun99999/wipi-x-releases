@@ -4,6 +4,50 @@
 
 Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 0.1.103 — 게임 찾기와 이름 입력 개선, 놈 3 LGT판 추가
+
+- Google Play 정식 업데이트 · 앱 버전 0.1.103 · 빌드 103
+- 2026년 12월 18일 오전 6시 29분(한국 시각)에 심사를 요청했습니다.
+- 2026년 12월 18일(한국 시각)에 Google Play 정식 제공을 확인했습니다.
+
+### 첫 게임을 추가할 때
+
+빈 게임함에서 **파일 넣기**를 누르면 **파일 선택**과 **폴더 선택**이 나타납니다. 기기에 있는 `.zip` 또는 `.wipix` 파일을 추가하세요. **게임 찾으러 가기**를 누르면 [WIPI-X 게임 찾기](https://wipix.valiostudio.com/ko/games/)가 열립니다. 게임을 추가한 뒤에는 **설정 → 피처폰 게임 찾으러 가기**에서 같은 목록을 볼 수 있습니다.
+
+게임 제목으로 검색한 뒤 통신사와 버전을 확인해 주세요. WIPI-X와 홈페이지에는 게임 파일이 들어 있지 않습니다.
+
+### 이름 입력과 취소
+
+- 액션퍼즐패밀리 1 KTF·LGT판에서 최고 기록을 저장할 때 이름을 바꾸거나 취소 키를 누르면 멈추던 문제를 고쳤습니다. 두 판본에서 한글 이름을 저장하고 순위표를 닫을 수 있습니다.
+- 미니게임천국 2 KTF판의 이름 바꾸기와 이노티아 연대기 KTF판의 캐릭터 이름 입력에서도 한글을 입력하거나 편집을 취소할 수 있습니다.
+
+### 놈 3 LGT판 추가
+
+[놈 3 LGT 1.0.1](https://wipix.valiostudio.com/ko/games/?release=103)에서 벽을 뛰다가 멈추던 문제를 고쳤습니다. 연습과 벽 뛰기 미션을 진행한 뒤 다시 실행해 최고 점수를 확인했습니다. 이번 버전에서 지원하는 게임은 290종, 통신사와 버전을 구분한 판본은 313개입니다.
+
+### English
+
+- Google Play production update · Version 0.1.103 · Build 103
+- Submitted for review on December 18, 2026 at 06:29 KST.
+- Public availability on Google Play confirmed on December 18, 2026 (KST).
+
+### Add your first game
+
+Choose **Add a file** in an empty library. Select a `.zip` or `.wipix` file on your device or choose a folder containing your files. **Find games** opens the [WIPI-X game list](https://wipix.valiostudio.com/en/games/). Once you've added a game, you can still open the list from **Settings → Find feature phone games**.
+
+Search by title and check the carrier and version against your file. Neither the app nor the website includes game files.
+
+### Edit a name or cancel
+
+- Fixed a freeze when changing a high-score name or pressing Cancel in Action Puzzle Family 1 on KTF and LGT. You can save a name in Korean and close the rankings screen on both editions.
+- You can enter a Korean name or cancel the edit in Mini Game Paradise 2 and on the character name screen in Inotia, both on KTF.
+
+### NOM 3 on LGT
+
+We've added [NOM 3 for LGT, version 1.0.1](https://wipix.valiostudio.com/en/games/?release=103). We fixed a freeze during wall jumps, played the practice and wall-jump stages, and checked the high score after reopening the game. WIPI-X now supports 313 editions across 290 games.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [문제 제보 / Report an issue](https://github.com/hun99999/wipi-x-releases/issues/new/choose)
+
 ## WIPI-X 0.1.102 — 224개 판본 추가와 제노니아·데몬헌터 멈춤 수정
 
 - Google Play 정식 업데이트 · 앱 버전 0.1.102 · 빌드 102
