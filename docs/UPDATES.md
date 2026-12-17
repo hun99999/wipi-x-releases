@@ -4,6 +4,81 @@
 
 Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 0.1.102 — 224개 판본 추가와 제노니아·데몬헌터 멈춤 수정
+
+- Google Play 정식 업데이트 · 앱 버전 0.1.102 · 빌드 102
+- 2026년 12월 17일 23시 51분(한국 시각)에 심사를 요청했습니다.
+- 2026년 12월 18일(한국 시각)에 Google Play 정식 제공을 확인했습니다.
+
+제노니아에서 리브라 오아시스 북쪽 출구를 지나면 멈추던 문제를 고쳤습니다. 데몬헌터에서는 저장한 게임을 불러온 뒤 메뉴를 열고 닫거나 새 게임에서 첫 전투를 진행할 수 있습니다.
+
+박정석 영웅탄생에서 첫 경기 해설이 끝날 때 멈추던 문제를 고쳤습니다. 와일드 프론티어는 저장 칸을 고르기 전에, 와일드 프론티어 2는 새 게임을 불러올 때 멈추던 문제를 고쳤습니다.
+
+슈퍼액션히어로 1(LGT)에서 버튼을 연달아 누르면 게임이 멈추던 문제를 고쳤습니다. 3편은 전투 중 적이 나타날 때 화면이 덜 끊깁니다. 미니게임천국 4, 테일즈위버 루시안 칼츠편, 하이브리드 2도 첫 화면이 더 빨리 뜹니다.
+
+### 215개 게임의 224개 판본 추가
+
+영웅서기 3 LGT판, 슈퍼액션히어로 1 KTF판 등 KTF 186개, LGT 38개 판본을 새로 열 수 있습니다. [홈페이지의 판본별 테스트 결과](https://wipix.valiostudio.com/ko/games/?release=102)에서 통신사, 버전, 화면 크기를 확인하세요. 첫 화면까지 확인한 게임도 있고 저장 후 다시 불러오기까지 확인한 게임도 있습니다.
+
+게임함에 게임이 많을 때 검색과 정렬이 빨라졌습니다. 같은 제목이라도 통신사나 파일에 따라 실행 결과가 다를 수 있습니다. 빨간 느낌표가 보이면 게임을 길게 누른 뒤 **게임 정보**에서 이유를 확인하세요.
+
+WIPI-X에는 게임 파일이 들어 있지 않습니다. 직접 보유한 파일을 게임함에 추가해 주세요.
+
+### 게임패드 버튼 확인하기
+
+**설정 → 키 매핑 → 키 테스트**에서 버튼을 누르면 왼쪽에 실제 버튼, 오른쪽에 게임으로 보낼 키가 표시됩니다. 예를 들어 기본 게임패드에서 A를 누르면 ‘확인(OK)’이 켜집니다. 방향키와 버튼을 함께 눌러 볼 수도 있습니다.
+
+연결을 바꾸려면 키 테스트를 닫고 바꿀 키를 고르세요. 버튼을 눌렀다 놓고 기존 연결을 확인한 뒤 **저장**을 누르세요. 게임 중에도 화면 키패드에서 누른 키가 켜집니다.
+
+### Google Play에 후기 남기기
+
+**설정 → Google Play에서 앱 평가하기**를 누르면 스토어가 열립니다. 업데이트 후 앱을 화면에 띄워 둔 시간이 누적 10분이 되면 게임함에서 한 번만 안내합니다. 게임을 플레이하는 중에는 뜨지 않습니다. 닫은 뒤에도 설정에서 언제든 후기를 남길 수 있습니다.
+
+### 실행할 때 참고하세요
+
+- 리얼비트는 첫 음표가 움직인 뒤에 숫자 키를 눌러 주세요. 너무 일찍 누르면 게임이 멈출 수 있습니다.
+- 오셔너스와 와일드 프론티어 2에서 첫 실행 후 다시 시작하라는 안내가 나오면 확인을 누른 뒤 게임함에서 한 번 더 실행해 보세요.
+- 와일드 프론티어 2에서 소리가 나지 않으면 게임 안에서 배경음과 효과음이 0으로 설정돼 있는지 확인하고 두 음량을 올려 보세요.
+- 이노티아 연대기 2 KTF판은 시작할 때, 액션퍼즐패밀리 4는 타이틀 다음에 원작 인증서가 필요합니다. WIPI-X에서 새 인증서를 발급할 수 없습니다.
+
+### English
+
+- Google Play production update · Version 0.1.102 · Build 102
+- Submitted for review on December 17, 2026 at 23:51 KST.
+- Public availability on Google Play confirmed on December 18, 2026 (KST).
+
+You can now leave Libra Oasis to the north in Zenonia, open the menu after loading a Demon Hunter save and play through the first battle in a new game.
+
+We also fixed freezes at the end of the first match commentary in 박정석 영웅탄생, before the save slot selection in Wild Frontier and while loading a new game in Wild Frontier 2.
+
+We fixed a freeze when pressing buttons in quick succession in Super Action Hero 1 (LGT). Battles in Super Action Hero 3 now stutter less when enemies appear. MiniGame Paradise 4, TalesWeaver (Lucian Kaltz) and Hybrid 2 reach the first screen sooner.
+
+### 224 more editions across 215 games
+
+WIPI-X can now open another 186 KTF and 38 LGT editions, including Heroes Lore 3 on LGT and Super Action Hero 1 on KTF. [Check the test results](https://wipix.valiostudio.com/en/games/?release=102) for the exact carrier, version and display size. Some checks cover only the opening screen. Others include saving and resuming a game.
+
+Searching and sorting large libraries is faster. If you see a red exclamation mark, press and hold the game and choose **Game details**. Game files are not included.
+
+### Test your controls
+
+Go to **Settings → Key mapping → Test keys**. Press a button to see the physical control on the left and its WIPI key on the right. In the standard gamepad preset, for example, A maps to OK. Try holding a direction and a button together.
+
+To change a binding, close the test and select a WIPI key. Press and release a button, check its current assignment and choose **Save**. The on-screen keypad also lights up as you play.
+
+### Rate WIPI-X on Google Play
+
+Open **Settings → Rate WIPI-X on Google Play** to visit the store. Once you have used the updated app in the foreground for ten minutes, the library will invite you to leave a review once. The invitation will not interrupt gameplay. You can close it and return to Settings at any time.
+
+### Before you play
+
+In Real Beat, wait for the first note to move before pressing a number key. Pressing too soon can stop the game.
+
+If Oceanus or Wild Frontier 2 asks you to restart on first launch, confirm the prompt and open the game again from your library. If Wild Frontier 2 is silent, check the music and sound effects sliders in the game and turn them up if they are at zero.
+
+Inotia 2 on KTF requires an original certificate before launch and Action Puzzle Family 4 requires one after the title screen. WIPI-X cannot issue these certificates.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [문제 제보 / Report an issue](https://github.com/hun99999/wipi-x-releases/issues/new/choose)
+
 ## WIPI-X 0.1.101 — 구판 저장 복원과 새 키패드
 
 - Google Play 정식 업데이트 · 앱 버전 0.1.101 · 빌드 101
