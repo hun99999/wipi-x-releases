@@ -12,10 +12,10 @@ WIPI-X는 KTF·LGT WIPI 피처폰 게임 파일을 Android에서 실행하는 �
 
 ---
 
-## WIPI-X 0.1.100 제공 중 · 0.1.101 심사 중
+## WIPI-X 0.1.101 제공 중
 
-- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 **0.1.100 (빌드 100)**을 설치하거나 업데이트할 수 있습니다. [0.1.100 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.100) · [전체 지원 목록](https://wipix.valiostudio.com/ko/#first-release) · [구판 호환성 기록](docs/COMPATIBILITY.md)
-- **0.1.101 (빌드 101)**은 2026년 12월 15일 08:22 (한국 시간)에 심사를 요청했습니다. 미니게임천국 2·4와 액션퍼즐패밀리의 구판 저장 오류를 고치고, 게임함에 격자 보기를 추가했습니다. [0.1.101 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.101)
+- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 **0.1.101 (빌드 101)**을 설치하거나 업데이트할 수 있습니다. [0.1.101 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.101) · [전체 지원 목록](https://wipix.valiostudio.com/ko/#first-release) · [구판 호환성 기록](docs/COMPATIBILITY.md)
+- 미니게임천국 2·4와 액션퍼즐패밀리의 구판 저장 오류를 고치고, 게임함에 격자 보기를 추가했습니다.
 - 공식 설치 및 업데이트는 **Google Play 전용**입니다.
 
 > **구판 테스트 앱을 사용 중이셨다면**
@@ -83,7 +83,7 @@ WIPI-X는 KTF·LGT WIPI 피처폰 게임 파일을 Android에서 실행하는 �
 
 WIPI-X is an independent-engine, offline WIPI feature-phone game emulator developed by Valio Studio for Android 8.0+ (`arm64-v8a`, `armeabi-v7a`, `x86_64`). No commercial game files are bundled—import single-game ZIP packages you lawfully possess. Official installs and updates are distributed exclusively through Google Play.
 
-- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) offers [0.1.100 (build 100)](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.100). We submitted [0.1.101 (build 101)](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.101) for review on December 15, 2026 at 08:22 KST. It fixes a problem with older saves in MiniGame Paradise 2, MiniGame Paradise 4 and Action Puzzle Family, and adds a grid view to the library.
+- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) offers [0.1.101 (build 101)](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.101). It fixes a problem with older saves in MiniGame Paradise 2, MiniGame Paradise 4 and Action Puzzle Family, and adds a grid view to the library.
 - **Highlights**: Three hardware themes (six color styles with matching keypad skins), five portrait and two landscape layouts, per-key position/scale editing (60–180%), an invisible keypad that still accepts touch at `0%` opacity in 0.1.97, full 21-key + pause gamepad/6-button handheld presets, and separate keypad vs. in-game vibration controls.
 - **How this repository is used**:
   1. **In-app update feed** via [GitHub Releases](https://github.com/hun99999/wipi-x-releases/releases) (release notes & tags only—no APK/AAB attachments).

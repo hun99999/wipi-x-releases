@@ -2,12 +2,13 @@
 
 [프로젝트 홈](../README.md) · [테스트 참여 안내](TESTING.md) · [버전별 GitHub 릴리즈](https://github.com/hun99999/wipi-x-releases/releases)
 
-Google Play에 심사 요청하거나 배포한 버전의 변경사항을 최신순으로 기록하며, 각 버전의 제공 상태를 구분합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
+Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
 ## WIPI-X 0.1.101 — 구판 저장 복원과 새 키패드
 
 - Google Play 정식 업데이트 · 앱 버전 0.1.101 · 빌드 101
-- 2026년 12월 15일 08:22 (한국 시간) 심사 요청 완료 · 스토어 제공 대기
+- 2026년 12월 15일 08:22 (한국 시간) 심사 요청
+- 2026년 12월 17일 (한국 시간) Google Play 정식 제공 확인
 
 업데이트 뒤에 게임이 열리지 않았다면 게임함에서 다시 실행해 보세요. 미니게임천국 2·4와 액션퍼즐패밀리에서 일부 KTF 저장을 읽다가 멈추던 문제를 고쳤습니다. 백업을 불러온 직후에도 바로 이어서 할 수 있습니다. 게임을 지우거나 다시 추가할 필요가 없습니다.
 
@@ -43,7 +44,8 @@ Google Play에 심사 요청하거나 배포한 버전의 변경사항을 최신
 ### English
 
 - Google Play production update · Version 0.1.101 · Build 101
-- Submitted for review on December 15, 2026 at 08:22 KST · Awaiting store availability
+- Submitted for review on December 15, 2026 at 08:22 KST
+- Confirmed available on Google Play on December 17, 2026 (KST)
 
 We fixed a problem with older KTF saves in MiniGame Paradise 2, MiniGame Paradise 4 and Action Puzzle Family. If a game stopped opening after an update, launch it again from your library. You do not need to remove or reimport it. You can also play immediately after restoring a backup.
 
