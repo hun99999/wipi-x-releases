@@ -1,5 +1,5 @@
-name: 호환 게임 요청 (2차·3차 투표) / Game compatibility request
-description: 다음 호환성 검증에서 지원하길 원하는 WIPI 게임을 요청하거나 👍로 투표해 주세요.
+name: 호환 게임 요청 / Game compatibility request
+description: 호환성 확인이나 개선이 필요한 피처폰·J2ME 게임을 요청하거나 👍로 투표해 주세요.
 title: "[Game Request] "
 labels: ["game-request"]
 body:
@@ -19,11 +19,13 @@ body:
   - type: dropdown
     id: carrier
     attributes:
-      label: 통신사 판본 / Carrier edition
+      label: 플랫폼 / 통신사 판본 / Platform or carrier edition
       options:
         - KTF
         - LGT
-        - SKT (현재 미지원 · 추후 검토)
+        - SKT
+        - J2ME (MIDP)
+        - 자바 WIPI / Java WIPI
         - 모름 / Unknown
     validations:
       required: true
@@ -38,6 +40,6 @@ body:
     id: notes
     attributes:
       label: 현재 증상 또는 기대하는 점 / Current behavior or notes
-      description: 0.1.95에서 직접 실행해 보셨다면 어느 화면까지 진입했는지 적어 주세요. (원본 파일·다운로드 링크 첨부 금지)
+      description: 현재 WIPI-X에서 직접 실행해 보셨다면 어느 화면까지 진입했는지 적어 주세요. (원본 파일·다운로드 링크 첨부 금지)
     validations:
       required: false

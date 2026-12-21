@@ -17,7 +17,7 @@ body:
     id: android-version
     attributes:
       label: Android 버전 및 WIPI-X 버전 / Android & WIPI-X version
-      placeholder: "예: Android 13 / WIPI-X 0.1.95"
+      placeholder: "예: Android 14 / WIPI-X 0.1.104"
     validations:
       required: true
   - type: dropdown

@@ -28,11 +28,13 @@ body:
   - type: dropdown
     id: carrier
     attributes:
-      label: 통신사 판본 / Carrier edition
+      label: 플랫폼 / 통신사 판본 / Platform or carrier edition
       options:
         - KTF
         - LGT
         - SKT
+        - J2ME (MIDP)
+        - 자바 WIPI / Java WIPI
         - 모름 / Unknown
         - 해당 없음 / Not applicable
     validations:

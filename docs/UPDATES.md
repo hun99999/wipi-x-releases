@@ -4,6 +4,46 @@
 
 Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 0.1.104 — SKT·J2ME·범용 파일 지원과 테라 중단 수정
+
+- Google Play 정식 업데이트 · 앱 버전 0.1.104 · 빌드 104
+- 2026년 12월 21일 오후 12시 07분(한국 시각)에 심사를 요청했습니다.
+- 2026년 12월 21일 오후 12시 31분(한국 시각)에 Google Play 정식 제공을 확인했습니다.
+
+### 목록에 없는 표준 게임 파일 실행
+
+표준 규격의 KTF·LGT WIPI `.zip`과 단독 `.jar` 파일은 실기 확인 목록에 없는 판본이라도 게임함에 넣어 실행하고 진행 기록을 백업할 수 있습니다. 지원되지 않는 압축 형식과 DRM 암호화 파일 안내도 정리했습니다.
+
+### SKT·J2ME·자바 WIPI 지원
+
+SKT(SKVM), 자바(J2ME MIDP), 자바 기반 WIPI 게임을 새로 지원합니다. 게임함 상단에 플랫폼별 필터(`전체 / KTF / LGT / SKT / J2ME / WIPI`)와 배지를 추가했고, 게임 파일 안의 아이콘을 자동으로 불러와 표시합니다.
+
+### LGT 그래픽 안정화
+
+- **테라: 영원의 혼돈 (LGT)**: 초반 보스 컷신에서 화면 페이드 전환 중 반투명 이미지를 그릴 때 중단되던 문제를 고쳤습니다.
+- 오프스크린 버퍼, GIF·BMP 불투명도 처리, 호 채우기, 다중 행 픽셀 읽기·쓰기 등 관련 LGT 그래픽 처리의 중단 요인을 함께 정리했습니다.
+
+### English
+
+- Google Play production update · Version 0.1.104 · Build 104
+- Submitted for review on December 21, 2026 at 12:07 KST.
+- Public availability on Google Play confirmed on December 21, 2026 at 12:31 KST.
+
+### Broader standard file support
+
+Standard KTF and LGT WIPI `.zip` archives and standalone `.jar` files can now be imported, played, and backed up even when a copy is not on the tested list. Clearer messages now separate unsupported archive formats and DRM-encrypted files.
+
+### SKT, J2ME, and Java WIPI support
+
+Added support for SKT (SKVM), J2ME (MIDP), and Java-based WIPI games. The library now includes platform filter tabs (`All / KTF / LGT / SKT / J2ME / WIPI`), platform badges, and automatic icon extraction from game packages.
+
+### LGT graphics fixes
+
+- **Tera: Eternal Chaos (LGT)**: Fixed a mid-game stop when drawing translucent images during the opening boss cutscene fade transition.
+- Hardened related LGT graphics paths including offscreen buffers, GIF/BMP opacity, arc fills, and multi-row pixel reads and writes.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [문제 제보 / Report an issue](https://github.com/hun99999/wipi-x-releases/issues/new/choose)
+
 ## WIPI-X 0.1.103 — 게임 찾기와 이름 입력 개선, 놈 3 LGT판 추가
 
 - Google Play 정식 업데이트 · 앱 버전 0.1.103 · 빌드 103

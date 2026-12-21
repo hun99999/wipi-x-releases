@@ -4,62 +4,35 @@
 
 # WIPI-X
 
-**그 시절 피처폰 게임을, 오늘의 Android에서.**
+**그 시절 피처폰 게임을, 오늘의 안드로이드에서.**
 
-WIPI-X는 KTF·LGT WIPI 피처폰 게임 파일을 Android에서 실행하는 독립 엔진 오프라인 에뮬레이터입니다. Valio Studio가 개발하고 있으며, Android 8.0 이상(64비트 `arm64-v8a` · 32비트 `armeabi-v7a` · `x86_64`)에서 게임 파일과 저장 데이터를 기기 안에서만 처리합니다.
+WIPI-X는 KTF·LGT·SKT 피처폰 게임과 자바(J2ME) 게임을 Android에서 실행하는 독립 엔진 에뮬레이터입니다. Valio Studio가 개발하고 있으며, Android 8.0 이상(`arm64-v8a` · `armeabi-v7a` · `x86_64`) 스마트폰, 태블릿, 레트로 게임기에서 게임 파일과 저장 데이터를 기기 안에서만 처리합니다.
 
-[WIPI-X 소개](https://wipix.valiostudio.com/ko/about/) · [공식 홈페이지](https://wipix.valiostudio.com/) · [게임 카탈로그](https://wipix.valiostudio.com/ko/games/) · [게임 공략 (레트로북)](https://retrobook.valiostudio.com/) · [핸드헬드 가이드](docs/HANDHELDS.md) · [릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases) · [문제 제보 · 게임 요청](https://github.com/hun99999/wipi-x-releases/issues/new/choose)
+[WIPI-X 소개](https://wipix.valiostudio.com/ko/about/) · [공식 홈페이지](https://wipix.valiostudio.com/) · [피처폰 게임 찾기](https://wipix.valiostudio.com/ko/games/) · [게임 공략 (레트로북)](https://retrobook.valiostudio.com/) · [레트로 게임기·컨트롤러 가이드](docs/HANDHELDS.md) · [릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases) · [문제 제보 · 게임 요청](https://github.com/hun99999/wipi-x-releases/issues/new/choose)
 
 ---
 
-## WIPI-X 0.1.103 제공 중
+## WIPI-X 0.1.104 제공 중
 
-- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 **WIPI-X 0.1.103(빌드 103)**를 설치하거나 업데이트할 수 있습니다. [0.1.103 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.103) · [전체 지원 목록](https://wipix.valiostudio.com/ko/games/?release=first) · [구판 호환성 기록](docs/COMPATIBILITY.md)
-- 빈 게임함에서 **파일 넣기**와 **게임 찾으러 가기**를 선택할 수 있습니다. 설정 맨 위의 **피처폰 게임 찾으러 가기**에서도 [지원 목록](https://wipix.valiostudio.com/ko/games/)을 열 수 있습니다.
-- [놈 3 LGT판](https://wipix.valiostudio.com/ko/games/?release=103)을 추가해 290종 313개 판본을 지원합니다. 액션퍼즐패밀리 1 KTF·LGT판에서 최고 기록의 이름을 바꾸거나 취소할 때 멈추던 문제도 고쳤습니다.
+- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 **WIPI-X 0.1.104(빌드 104)**를 설치하거나 업데이트할 수 있습니다. [0.1.104 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.104) · [실기 확인 목록](https://wipix.valiostudio.com/ko/games/?release=first) · [호환성 안내](docs/COMPATIBILITY.md)
+- 표준 규격의 KTF·LGT WIPI `.zip`과 단독 `.jar` 파일은 실기 확인 목록에 없는 판본이라도 바로 넣고 실행·저장 백업할 수 있습니다.
+- SKT(SKVM), 자바(J2ME MIDP), 자바 기반 WIPI 게임을 새로 지원하고 게임함에 플랫폼별 필터(`전체 / KTF / LGT / SKT / J2ME / WIPI`)와 자동 아이콘 표시를 추가했습니다.
+- 테라: 영원의 혼돈 LGT판의 보스 컷신 페이드 전환 중 중단되던 문제를 비롯해 LGT 그래픽 처리 오류를 고쳤습니다.
 - 공식 설치 및 업데이트는 **Google Play 전용**입니다.
 
 > **구판 테스트 앱을 사용 중이셨다면**
-> 업데이트 전에 게임 안에서 저장을 마치고 정상 종료한 뒤, 라이브러리에서 게임 카드를 길게 눌러 **저장 파일 내보내기**로 백업해 두세요. 새 버전이 Google Play에 표시되면 기존 앱을 삭제하지 않고 덮어써 업데이트하세요. [처음 사용하기](docs/GETTING_STARTED.md) · [기존 테스터 안내](docs/TESTING.md)
+> 업데이트 전에 게임 안에서 저장을 마치고 정상 종료한 뒤, 게임함에서 게임 카드를 길게 눌러 **저장 파일 내보내기**로 백업해 두세요. 새 버전이 Google Play에 표시되면 기존 앱을 삭제하지 않고 덮어써 업데이트하세요. [처음 사용하기](docs/GETTING_STARTED.md) · [기존 테스터 안내](docs/TESTING.md)
 
 ---
 
-## WIPI-X 0.1.95 실제 화면
+## 주요 기능
 
-실제 Android 스마트폰과 1:1 핸드헬드 기기에서 촬영한 0.1.95 화면입니다. 저작권 보호를 위해 플레이 영역은 모자이크 처리했습니다.
-
-<p align="center">
-  <img src="assets/screenshots/v95-gameplay-mosaic.png" alt="모자이크 처리된 WIPI-X 0.1.95 세로 플레이 화면" width="210">
-  <img src="assets/screenshots/v95-dslite-home.png" alt="레트로 픽셀 테마 WIPI-X 게임함" width="210">
-  <img src="assets/screenshots/v95-anycall-dark.png" alt="메탈 슬라이더 다크 테마 화면" width="210">
-</p>
-
-<table>
-  <tr>
-    <th>3종 하드웨어 테마 · 6가지 스킨</th>
-    <th>키패드 개별 편집 스튜디오</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/screenshots/v95-themes-appui.png" alt="WIPI-X 3종 테마와 6가지 색상 선택 화면" width="260"></td>
-    <td align="center"><img src="assets/screenshots/v95-keypad-studio.png" alt="WIPI-X 키패드 위치와 크기 개별 편집 화면" width="260"></td>
-  </tr>
-  <tr>
-    <th>6버튼 물리 컨트롤러 키매핑</th>
-    <th>1:1 정사각형 핸드헬드 최적화</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/screenshots/v95-key-mapping-6btn.png" alt="6버튼 물리 컨트롤러 키매핑 화면" width="260"></td>
-    <td align="center"><img src="assets/screenshots/v95-handheld-square.png" alt="1:1 정사각형 핸드헬드에서 실행된 WIPI-X" width="260"></td>
-  </tr>
-</table>
-
-### 주요 기능
-
-- **3종 하드웨어 테마 · 6가지 컬러**: 레트로 픽셀, 메탈 슬라이더, 파스텔 폴더 테마마다 라이트·다크 컬러와 전용 키패드 스킨을 제공합니다.
-- **세로 5종 · 가로 2종 키패드 & 개별 편집**: 키마다 위치·크기(60~180%)·표시 여부를 조절하고, 자동 숨김 전체화면으로 쾌적하게 플레이합니다.
-- **오버레이 0% 모드 & 6버튼 핸드헬드 매핑**: 0.1.97에서는 오버레이 불투명도를 `0%`로 설정해도 키가 있던 위치를 눌러 입력할 수 있습니다. WIPI 21키 + 일시정지를 공통 또는 게임별 프리셋으로 저장합니다. ([핸드헬드 설정 가이드](docs/HANDHELDS.md))
-- **독립 진동 설정**: 키패드 터치 진동(약함·보통·강함)과 원작 게임 자체의 진동을 따로 제어합니다.
-- **100% 오프라인 · 무광고 · 무계정**: 앱에는 상용 게임 파일이 포함되지 않으며, 적법하게 보유한 개별 게임 ZIP을 기기 안에서만 실행합니다.
+- **폭넓은 피처폰 게임 지원**: KTF·LGT·SKT 피처폰(WIPI·SKVM)과 자바(J2ME MIDP) 게임 파일(`.zip`, `.jar`, `.wipix`)을 기기 안에서 바로 실행합니다.
+- **테마와 키패드 스킨**: 레트로 픽셀, 메탈 슬라이더, 파스텔 폴더 테마와 라이트·다크 컬러, 전용 키패드 스킨을 고를 수 있습니다.
+- **키패드 개별 편집**: 세로·가로 배치를 바꾸고 키마다 위치·크기·표시 여부와 불투명도를 조절할 수 있습니다. 불투명도 `0%`에서도 터치 입력이 유지됩니다.
+- **게임패드·레트로 게임기 매핑**: 블루투스·USB 게임패드, 6버튼 레트로 게임기, 물리 QWERTY 키보드에 방향키·숫자키·일시정지 메뉴를 공통 또는 게임별 프리셋으로 연결할 수 있습니다. ([레트로 게임기·컨트롤러 가이드](docs/HANDHELDS.md))
+- **독립 진동 설정과 저장 백업**: 키패드 터치 진동과 원작 게임 진동을 따로 조절하고, 게임별 진행 기록을 `.wipixsave` 파일로 내보내거나 복원할 수 있습니다.
+- **계정·광고 없음**: 앱에는 상용 게임 파일이 포함되지 않으며, 적법하게 보유한 게임 파일을 기기 안에서만 실행합니다.
 
 ---
 
@@ -68,9 +41,9 @@ WIPI-X는 KTF·LGT WIPI 피처폰 게임 파일을 Android에서 실행하는 �
 이 공개 저장소는 **APK/AAB 파일 배포 창고가 아니라**, 정식 출시 이후에도 계속 운영되는 **WIPI-X 공식 지원·업데이트 허브**입니다.
 
 1. **인앱 업데이트 피드 ([Releases](https://github.com/hun99999/wipi-x-releases/releases))**: 앱이 이 저장소의 공개 릴리즈 정보를 확인해 Google Play 새 버전을 안내합니다. 바이너리는 첨부하지 않습니다. ([버전별 변경 안내](docs/UPDATES.md))
-2. **2차·3차 호환 게임 요청 & 👍 투표 ([게임 요청하기](https://github.com/hun99999/wipi-x-releases/issues/new?template=game_request.yml))**: 다음 호환성 검증에서 보고 싶은 게임이 있다면 이슈를 남기거나 기존 요청에 👍 반응을 눌러 주세요. 수요가 많은 게임부터 우선 검토합니다.
-3. **실행 오류 제보 ([버그 제보하기](https://github.com/hun99999/wipi-x-releases/issues/new?template=bug_report.yml))**: 기기 모델, Android 버전, WIPI-X 버전, 게임·통신사 판본과 재현 순서를 남겨 주세요.
-4. **핸드헬드 · 컨트롤러 리포트 ([기기 리포트](https://github.com/hun99999/wipi-x-releases/issues/new?template=controller_report.yml))**: RG Rotate, Retroid Pocket, Odin, 블루투스 패드 등 기기별 키매핑 경험이나 버튼 인식 문제를 공유해 주세요.
+2. **호환 게임 요청 & 👍 투표 ([게임 요청하기](https://github.com/hun99999/wipi-x-releases/issues/new?template=game_request.yml))**: 확인이나 개선이 필요한 게임이 있다면 이슈를 남기거나 기존 요청에 👍 반응을 눌러 주세요.
+3. **실행 오류 제보 ([버그 제보하기](https://github.com/hun99999/wipi-x-releases/issues/new?template=bug_report.yml))**: 기기 모델, Android 버전, WIPI-X 버전, 게임·통신사(또는 J2ME) 판본과 재현 순서를 남겨 주세요.
+4. **레트로 게임기 · 컨트롤러 리포트 ([기기 리포트](https://github.com/hun99999/wipi-x-releases/issues/new?template=controller_report.yml))**: RG Rotate, Retroid Pocket, Odin, 블루투스 패드 등 기기별 키매핑 경험이나 버튼 인식 문제를 공유해 주세요.
 
 > **공개 이슈 주의사항**: 이슈는 모두 공개됩니다. 개인정보, 게임 원본 파일, 저장 파일, 비공개 다운로드 링크는 절대 첨부하지 마세요. 스크린샷을 올릴 때는 게임 이름·아이콘·플레이 화면을 모자이크나 블러로 가려 주세요.
 
@@ -80,15 +53,15 @@ WIPI-X는 KTF·LGT WIPI 피처폰 게임 파일을 Android에서 실행하는 �
 
 ## English
 
-**Classic WIPI feature-phone games on modern Android.**
+**Classic Korean feature phone and J2ME games on modern Android.**
 
-WIPI-X is an independent-engine, offline WIPI feature-phone game emulator developed by Valio Studio for Android 8.0+ (`arm64-v8a`, `armeabi-v7a`, `x86_64`). No commercial game files are bundled—import single-game ZIP packages you lawfully possess. Official installs and updates are distributed exclusively through Google Play.
+WIPI-X is an independent-engine, offline emulator developed by Valio Studio for Android 8.0+ (`arm64-v8a`, `armeabi-v7a`, `x86_64`). It runs Korean feature phone games (KTF, LGT, SKT) and J2ME (MIDP) games on phones, tablets, and Android retro consoles. No commercial game files are bundled—import single-game `.zip`, `.jar`, or `.wipix` files you lawfully possess. Official installs and updates are distributed exclusively through Google Play.
 
-- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) offers [0.1.103 (build 103)](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.103). Open [Find games](https://wipix.valiostudio.com/en/games/) from an empty library or Settings. This update adds [NOM 3 on LGT](https://wipix.valiostudio.com/en/games/?release=103) and fixes a freeze when editing or cancelling a high-score name in Action Puzzle Family 1 on KTF and LGT. WIPI-X now supports 313 editions across 290 games.
-- **Highlights**: Three hardware themes (six color styles with matching keypad skins), five portrait and two landscape layouts, per-key position/scale editing (60–180%), an invisible keypad that still accepts touch at `0%` opacity in 0.1.97, full 21-key + pause gamepad/6-button handheld presets, and separate keypad vs. in-game vibration controls.
+- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) offers [0.1.104 (build 104)](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.104). Standard KTF and LGT WIPI `.zip` and standalone `.jar` files can now be imported, played, and backed up even when unlisted. This release also adds SKT (SKVM), J2ME (MIDP), and Java-based WIPI support with library platform filters and automatic icons, plus a fix for the boss cutscene fade stop in Tera: Eternal Chaos (LGT).
+- **Highlights**: Hardware themes in light and dark styles, editable portrait and landscape keypads (with touch kept active at `0%` opacity), Bluetooth/USB gamepad and 6-button retro console presets, separate keypad vs. in-game vibration controls, and `.wipixsave` save export/restore.
 - **How this repository is used**:
-  1. **In-app update feed** via [GitHub Releases](https://github.com/hun99999/wipi-x-releases/releases) (release notes & tags only—no APK/AAB attachments).
-  2. **Next-wave game compatibility requests & 👍 voting** via [Issues](https://github.com/hun99999/wipi-x-releases/issues/new?template=game_request.yml).
-  3. **Bug reports** and **handheld/controller guides** ([docs/HANDHELDS.md](docs/HANDHELDS.md#english) · [Report an issue](https://github.com/hun99999/wipi-x-releases/issues/new/choose)).
+  1. **In-app update feed** via [GitHub Releases](https://github.com/hun99999/wipi-x-releases/releases) (release notes and tags only—no APK/AAB attachments).
+  2. **Game compatibility requests & 👍 voting** via [Issues](https://github.com/hun99999/wipi-x-releases/issues/new?template=game_request.yml).
+  3. **Bug reports** and **retro console/controller guides** ([docs/HANDHELDS.md](docs/HANDHELDS.md#english) · [Report an issue](https://github.com/hun99999/wipi-x-releases/issues/new/choose)).
 
 Do not upload personal data, copyrighted game files, saves, or private download links to public issues. Always mosaic or blur game titles, icons, and gameplay in attached screenshots.

@@ -2,6 +2,14 @@
 
 [프로젝트 홈](../README.md) · [전체 게임 카탈로그](https://wipix.valiostudio.com/ko/games/)
 
+## 독립 엔진 0.1.104
+
+표준 규격의 KTF·LGT WIPI, SKT(SKVM), 자바(J2ME MIDP), 자바 기반 WIPI 게임 파일(`.zip`, `.jar`, `.wipix`)은 실기 확인 목록에 없는 판본이라도 게임함에 넣어 직접 실행하고 진행 기록을 백업할 수 있습니다.
+
+홈페이지의 [지원 게임 목록](https://wipix.valiostudio.com/ko/games/?release=first)(290종 313판본)은 WIPI-X 실기기에서 실행·플레이 범위를 직접 확인한 판본을 안내합니다. 같은 제목이라도 통신사나 파일 내용, 원작의 가입자 인증·DRM 여부에 따라 동작이 다를 수 있습니다.
+
+Standard KTF and LGT WIPI, SKT (SKVM), J2ME (MIDP), and Java-based WIPI game files (`.zip`, `.jar`, `.wipix`) can now be imported, played, and backed up even if they are not on the tested list. The [tested catalog](https://wipix.valiostudio.com/en/games/?release=first) (313 editions across 290 games) tracks hardware-verified editions and tested gameplay scopes. Behavior may still vary by carrier edition, DRM encryption, or original carrier authentication checks.
+
 ## 독립 엔진 0.1.97
 
 첫 정식 버전은 기존 1차 6종과 추가 7종, 총 13개 판본을 지원합니다. 같은 제목이라도 통신사와 버전이 다르면 검증 범위가 달라집니다. [기존 6종](https://wipix.valiostudio.com/ko/#first-release) · [추가 7종의 버전과 확인한 플레이 구간](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.97)

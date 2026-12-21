@@ -2,6 +2,22 @@
 
 [프로젝트 홈](../README.md) · [테스트 참여 안내](TESTING.md) · [앱 출시 안내](https://wipix.valiostudio.com/ko/download/)
 
+## 독립 엔진 0.1.104
+
+1. Android 8.0 이상 기기에서 [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)를 통해 WIPI-X를 설치하거나 업데이트합니다. 구판 테스트 앱을 쓰고 있었다면 업데이트 전에 게임 안에서 저장을 마치고 **저장 파일 내보내기**로 백업한 뒤 기존 앱 위에 덮어써 업데이트하세요.
+2. 이용 권한이 있는 KTF·LGT·SKT 피처폰 게임 또는 자바(J2ME) 게임 파일(`.zip`, `.jar`, `.wipix`)을 기기에 준비합니다. 개별 게임 `.zip` 파일은 압축을 풀지 않고 그대로 사용합니다.
+3. 빈 게임함의 **파일 넣기** 또는 **추가 → 파일 선택 / 폴더 선택**으로 게임을 가져옵니다. 게임함 상단의 플랫폼 필터(`전체 / KTF / LGT / SKT / J2ME / WIPI`)로 플랫폼별로 모아볼 수 있습니다.
+4. 게임을 실행한 뒤 세로·가로 키패드 배치를 고르거나 키 위치·크기·불투명도를 조절하세요. 불투명도를 `0%`로 낮춰도 키가 있던 위치를 눌러 입력할 수 있습니다.
+5. 기기를 바꾸거나 앱을 지우기 전에 게임을 길게 눌러 **저장 백업**(`.wipixsave`)으로 진행 기록을 내보내 두세요.
+
+### Getting started with 0.1.104
+
+1. Install or update WIPI-X from [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) on Android 8.0 or later. If updating from an older test build, save inside the game, export your backup first, and install over the existing app.
+2. Prepare KTF, LGT, SKT feature phone, or J2ME game files (`.zip`, `.jar`, or `.wipix`) that you have permission to use. Keep each single-game `.zip` file intact without extracting it.
+3. Use **Add a file** or **Add → Choose file / Choose folder** to import games, and use the platform tabs (`All / KTF / LGT / SKT / J2ME / WIPI`) to filter your library.
+4. Pick a portrait or landscape keypad layout and adjust key position, size, or opacity as needed. Even at `0%` opacity, invisible keys remain touchable.
+5. Long-press a game to export a `.wipixsave` backup before switching devices or uninstalling the app.
+
 ## 독립 엔진 0.1.97
 
 1. 구판을 쓰고 있다면 업데이트 전에 게임 안에서 저장하고 정상 종료하세요. 라이브러리에서 게임 카드를 길게 눌러 **저장 파일 내보내기**를 선택하고 원래 게임 파일과 백업을 보관하세요.
