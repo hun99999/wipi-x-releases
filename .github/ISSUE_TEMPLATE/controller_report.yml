@@ -1,5 +1,5 @@
-name: 핸드헬드 · 컨트롤러 리포트 / Handheld & controller report
-description: 레트로 핸드헬드 기기나 블루투스/USB 게임패드의 키매핑·화면 호환성 정보를 공유해 주세요.
+name: 레트로 게임기 · 컨트롤러 리포트 / Retro console & controller report
+description: 레트로 게임기나 블루투스/USB 게임패드의 키매핑·화면 호환성 정보를 공유해 주세요.
 title: "[Handheld] "
 labels: ["handheld"]
 body:
