@@ -15,7 +15,7 @@ WIPI-X는 KTF·LGT·SKT 피처폰 게임과 자바(J2ME) 게임을 Android에서
 ## WIPI-X 0.1.119 제공 중
 
 - [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 **WIPI-X 0.1.119(빌드 119)**를 설치하거나 업데이트할 수 있습니다. [0.1.119 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.119) · [실기 확인 목록](https://wipix.valiostudio.com/ko/games/?release=first) · [호환성 안내](docs/COMPATIBILITY.md)
-- 이전 저장 데이터로 2010프로야구(LGT)를 실행할 때 첫 화면에서 멈추던 문제를 고쳤습니다. 짜요짜요타이쿤 4의 튜토리얼 진행과 영웅서기 1의 마을 진입도 개선했습니다.
+- 이전 저장 데이터로 [2010프로야구](https://wipix.valiostudio.com/ko/games/gamevil-baseball-2010/#results-119)(LGT)를 실행할 때 첫 화면에서 멈추던 문제를 고쳤습니다. [짜요짜요타이쿤 4](https://wipix.valiostudio.com/ko/games/jjayo-tycoon-4/#results-119)의 튜토리얼 진행과 [영웅서기 1](https://wipix.valiostudio.com/ko/games/heroes-lore-1/#results-119)의 마을 진입도 개선했습니다.
 - 기존 저장 데이터를 유지하려면 앱을 삭제하지 않고 Google Play에서 업데이트하세요.
 - 공식 설치 및 업데이트는 **Google Play 전용**입니다.
 
@@ -56,7 +56,7 @@ WIPI-X는 KTF·LGT·SKT 피처폰 게임과 자바(J2ME) 게임을 Android에서
 
 WIPI-X is an independent-engine, offline emulator developed by Valio Studio for Android 8.0+ (`arm64-v8a`, `armeabi-v7a`, `x86_64`). It runs Korean feature phone games (KTF, LGT, SKT) and J2ME (MIDP) games on phones, tablets, and Android retro consoles. No commercial game files are bundled—import single-game `.zip`, `.jar`, or `.wipix` files you lawfully possess. Official installs and updates are distributed exclusively through Google Play.
 
-- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) offers [0.1.119 (build 119)](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.119). This update fixes a startup freeze with older saves in 2010 Pro Baseball (LGT), restores tutorial progress in Jjayo Jjayo Tycoon 4, and improves loading in Heroes Lore 1. Update without uninstalling to keep your saves.
+- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) offers [0.1.119 (build 119)](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.119). This update fixes a startup freeze with older saves in [2010 Pro Baseball](https://wipix.valiostudio.com/en/games/gamevil-baseball-2010/#results-119) (LGT), restores tutorial progress in [Jjayo Jjayo Tycoon 4](https://wipix.valiostudio.com/en/games/jjayo-tycoon-4/#results-119), and improves loading in [Heroes Lore 1](https://wipix.valiostudio.com/en/games/heroes-lore-1/#results-119). Update without uninstalling to keep your saves.
 - **Highlights**: Hardware themes in light and dark styles, editable portrait and landscape keypads (with touch kept active at `0%` opacity), Bluetooth/USB gamepad and 6-button retro console presets, separate keypad vs. in-game vibration controls, and `.wipixsave` save export/restore.
 - **How this repository is used**:
   1. **In-app update feed** via [GitHub Releases](https://github.com/hun99999/wipi-x-releases/releases) (release notes and tags only—no APK/AAB attachments).

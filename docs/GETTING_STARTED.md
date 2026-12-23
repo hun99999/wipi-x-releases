@@ -9,6 +9,7 @@
 3. 빈 게임함의 **파일 넣기** 또는 **추가 → 파일 선택 / 폴더 선택**으로 게임을 가져옵니다. 게임함 상단의 플랫폼 필터(`전체 / KTF / LGT / SKT / J2ME / WIPI`)로 플랫폼별로 모아볼 수 있습니다.
 4. 게임을 실행한 뒤 세로·가로 키패드 배치를 고르거나 키 위치·크기·불투명도를 조절하세요. 불투명도를 `0%`로 낮춰도 키가 있던 위치를 눌러 입력할 수 있습니다.
 5. 기기를 바꾸거나 앱을 지우기 전에 게임을 길게 눌러 **저장 백업**(`.wipixsave`)으로 진행 기록을 내보내 두세요.
+6. 자동 백업을 원하면 설정에서 **게임 저장 자동 백업**을 켜고 폴더를 선택하세요. 게임을 정상 종료할 때 변경된 저장 기록을 백업합니다.
 
 ### Getting started with 0.1.119
 
@@ -17,6 +18,7 @@
 3. Use **Add a file** or **Add → Choose file / Choose folder** to import games, and use the platform tabs (`All / KTF / LGT / SKT / J2ME / WIPI`) to filter your library.
 4. Pick a portrait or landscape keypad layout and adjust key position, size, or opacity as needed. Even at `0%` opacity, invisible keys remain touchable.
 5. Long-press a game to export a `.wipixsave` backup before switching devices or uninstalling the app.
+6. For automatic backups, turn on **Automatic save backups** in Settings and choose a folder. WIPI-X backs up changed saves when you exit a game normally.
 
 ## 독립 엔진 0.1.97
 

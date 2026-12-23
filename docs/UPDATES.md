@@ -10,9 +10,9 @@ Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 �
 
 Google Play 정식 배포 · 0.1.119 (119) · 정식 제공 확인일 2026-12-24
 
-- 2010프로야구(LGT)에서 이전 저장 데이터가 있으면 첫 화면이 뜨지 않던 문제를 수정했습니다.
-- 짜요짜요타이쿤 4에서 튜토리얼을 수락한 뒤 진행이 멈추던 문제를 수정했습니다.
-- 영웅서기 1의 첫 실행과 마을 진입 시 로딩을 개선했습니다.
+- [2010프로야구](https://wipix.valiostudio.com/ko/games/gamevil-baseball-2010/#results-119)(LGT)에서 이전 저장 데이터가 있으면 첫 화면이 뜨지 않던 문제를 수정했습니다.
+- [짜요짜요타이쿤 4](https://wipix.valiostudio.com/ko/games/jjayo-tycoon-4/#results-119)에서 튜토리얼을 수락한 뒤 진행이 멈추던 문제를 수정했습니다.
+- [영웅서기 1](https://wipix.valiostudio.com/ko/games/heroes-lore-1/#results-119)의 첫 실행과 마을 진입 시 로딩을 개선했습니다.
 - 일부 게임이 종료될 때 저장을 마치지 못하던 문제를 수정했습니다.
 
 기존 저장 데이터를 유지하려면 앱을 삭제하지 않고 Google Play에서 업데이트하세요.
@@ -23,9 +23,9 @@ Google Play 정식 배포 · 0.1.119 (119) · 정식 제공 확인일 2026-12-24
 
 Google Play production · 0.1.119 (119) · Availability confirmed 2026-12-24 KST
 
-- Fixed a startup freeze when opening 2010 Pro Baseball (LGT) with an older save.
-- Fixed a stall after accepting the tutorial in Jjayo Jjayo Tycoon 4.
-- Improved initial loading and town entry in Heroes Lore 1.
+- Fixed a startup freeze when opening [2010 Pro Baseball](https://wipix.valiostudio.com/en/games/gamevil-baseball-2010/#results-119) (LGT) with an older save.
+- Fixed a stall after accepting the tutorial in [Jjayo Jjayo Tycoon 4](https://wipix.valiostudio.com/en/games/jjayo-tycoon-4/#results-119).
+- Improved initial loading and town entry in [Heroes Lore 1](https://wipix.valiostudio.com/en/games/heroes-lore-1/#results-119).
 - Fixed an issue that could prevent some games from finishing a save on exit.
 
 To keep your saves, update through Google Play without uninstalling the app.
