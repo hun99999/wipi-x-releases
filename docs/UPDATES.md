@@ -4,6 +4,34 @@
 
 Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 0.1.119 — 2010프로야구 저장 호환성과 게임 진행 개선
+
+### 한국어
+
+Google Play 정식 배포 · 0.1.119 (119) · 정식 제공 확인일 2026-12-24
+
+- 2010프로야구(LGT)에서 이전 저장 데이터가 있으면 첫 화면이 뜨지 않던 문제를 수정했습니다.
+- 짜요짜요타이쿤 4에서 튜토리얼을 수락한 뒤 진행이 멈추던 문제를 수정했습니다.
+- 영웅서기 1의 첫 실행과 마을 진입 시 로딩을 개선했습니다.
+- 일부 게임이 종료될 때 저장을 마치지 못하던 문제를 수정했습니다.
+
+기존 저장 데이터를 유지하려면 앱을 삭제하지 않고 Google Play에서 업데이트하세요.
+
+[Google Play에서 업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
+### English
+
+Google Play production · 0.1.119 (119) · Availability confirmed 2026-12-24 KST
+
+- Fixed a startup freeze when opening 2010 Pro Baseball (LGT) with an older save.
+- Fixed a stall after accepting the tutorial in Jjayo Jjayo Tycoon 4.
+- Improved initial loading and town entry in Heroes Lore 1.
+- Fixed an issue that could prevent some games from finishing a save on exit.
+
+To keep your saves, update through Google Play without uninstalling the app.
+
+[Update on Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
 ## WIPI-X 0.1.104 — SKT·J2ME·범용 파일 지원과 테라 중단 수정
 
 - Google Play 정식 업데이트 · 앱 버전 0.1.104 · 빌드 104
