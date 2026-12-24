@@ -2,7 +2,7 @@
 
 [프로젝트 홈](../README.md) · [릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases) · [처음 사용하기](GETTING_STARTED.md)
 
-정식 버전은 테스트에 가입하지 않아도 [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 설치할 수 있습니다. 현재 제공 버전은 [0.1.120](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.120)입니다. 아래 절차는 대한민국 비공개 테스트에만 해당합니다.
+정식 버전은 테스트에 가입하지 않아도 [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 설치할 수 있습니다. 현재 제공 버전은 [0.1.121](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.121)입니다. 아래 절차는 대한민국 비공개 테스트에만 해당합니다.
 
 **WIPI-X 0.1.95 (빌드 95) · 비공개 테스트 Alpha**
 
@@ -28,7 +28,7 @@
 
 ## English
 
-Install the public version directly from [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) without joining a test. The current release is [0.1.120](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.120). The steps below apply only to the closed Alpha in South Korea.
+Install the public version directly from [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) without joining a test. The current release is [0.1.121](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.121). The steps below apply only to the closed Alpha in South Korea.
 
 **WIPI-X 0.1.95 (build 95) · Closed Alpha test**
 

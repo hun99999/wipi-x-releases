@@ -4,6 +4,32 @@
 
 Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 0.1.121 — 테일즈위버 루시안칼츠편 실행 오류 수정과 로딩 단축
+
+### 한국어
+
+Google Play 정식 배포 · 0.1.121 (121) · 정식 제공 확인일 2026-12-24
+
+- 테일즈위버 루시안칼츠편(LGT)의 일부 판본에서 첫 화면이 뜨기 전에 게임이 종료되던 문제를 수정했습니다.
+- 게임 시작과 새 게임을 불러올 때의 대기 시간을 줄였습니다.
+- 도입 장면에서 화면이 오래 멈추는 현상을 줄였습니다.
+
+기존 저장 데이터를 유지하려면 앱을 삭제하지 않고 Google Play에서 업데이트하세요.
+
+[Google Play에서 업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
+### English
+
+Google Play production · 0.1.121 (121) · Availability confirmed 2026-12-24 KST
+
+- Fixed a crash before the first screen appeared in some LGT editions of TalesWeaver: Lucian Kaltz.
+- Reduced wait times when launching the game and starting a new adventure.
+- Reduced long pauses during the opening scene.
+
+To keep your saves, update through Google Play without uninstalling the app.
+
+[Update on Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
 ## WIPI-X 0.1.120 — 영웅서기 1 로딩 단축과 테일즈위버 실행 오류 수정
 
 ### 한국어

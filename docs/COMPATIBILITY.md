@@ -2,6 +2,12 @@
 
 [프로젝트 홈](../README.md) · [전체 게임 카탈로그](https://wipix.valiostudio.com/ko/games/)
 
+## 독립 엔진 0.1.121
+
+- [테일즈위버 루시안칼츠편](https://wipix.valiostudio.com/ko/games/talesweaver-lucian-kaltz/#results-121)의 일부 LGT판이 첫 화면 전에 종료되던 문제를 고쳤습니다. RG Rotate에서 처음 실행한 뒤 약 1.5초 만에 첫 화면이 나타났습니다. 빈 저장 슬롯과 캐릭터 유형을 선택하고 첫 대화까지 진행했습니다. 이후 챕터와 엔딩은 확인하지 않았습니다.
+
+We fixed a startup crash in some LGT editions of [TalesWeaver: Lucian Kaltz](https://wipix.valiostudio.com/en/games/talesweaver-lucian-kaltz/#results-121). On the RG Rotate, the first screen appeared in about 1.5 seconds. We selected an empty save slot and a character type, then reached the first dialogue. Later chapters and the ending remain untested.
+
 ## 독립 엔진 0.1.120
 
 - [영웅서기 1](https://wipix.valiostudio.com/ko/games/heroes-lore-1/#results-120)(KTF)에서 캐릭터를 선택한 뒤 게임을 불러오는 시간이 두 기기에서 약 9초에서 약 4초로 줄었습니다. 방과 마을 사이 이동 시간도 짧아졌습니다.

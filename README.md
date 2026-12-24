@@ -12,10 +12,10 @@ WIPI-X는 KTF·LGT·SKT 피처폰 게임과 자바(J2ME) 게임을 Android에서
 
 ---
 
-## WIPI-X 0.1.120 제공 중
+## WIPI-X 0.1.121 제공 중
 
-- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 **WIPI-X 0.1.120(빌드 120)**를 설치하거나 업데이트할 수 있습니다. [0.1.120 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.120) · [실기 확인 목록](https://wipix.valiostudio.com/ko/games/?release=first) · [호환성 안내](docs/COMPATIBILITY.md)
-- [영웅서기 1](https://wipix.valiostudio.com/ko/games/heroes-lore-1/#results-120)에서 캐릭터 선택 후 로딩과 맵 이동 시간이 짧아졌습니다. [테일즈위버 루시안칼츠편](https://wipix.valiostudio.com/ko/games/talesweaver-lucian-kaltz/#results-120) 일부 LGT판의 실행 오류를 고치고 [슈퍼액션히어로 3](https://wipix.valiostudio.com/ko/games/super-action-hero-3/#results-120)의 전투 중 끊김을 줄였습니다.
+- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 **WIPI-X 0.1.121(빌드 121)**를 설치하거나 업데이트할 수 있습니다. [0.1.121 릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.121) · [실기 확인 목록](https://wipix.valiostudio.com/ko/games/?release=first) · [호환성 안내](docs/COMPATIBILITY.md)
+- [테일즈위버 루시안칼츠편](https://wipix.valiostudio.com/ko/games/talesweaver-lucian-kaltz/#results-121) 일부 LGT판에서 첫 화면이 뜨기 전에 종료되던 문제를 고쳤습니다. 새 게임을 시작할 때 로딩 시간을 줄이고 도입 장면에서 화면이 오래 멈추는 현상을 줄였습니다.
 - 기존 저장 데이터를 유지하려면 앱을 삭제하지 않고 Google Play에서 업데이트하세요.
 - 공식 설치 및 업데이트는 **Google Play 전용**입니다.
 
@@ -56,7 +56,7 @@ WIPI-X는 KTF·LGT·SKT 피처폰 게임과 자바(J2ME) 게임을 Android에서
 
 WIPI-X is an independent-engine, offline emulator developed by Valio Studio for Android 8.0+ (`arm64-v8a`, `armeabi-v7a`, `x86_64`). It runs Korean feature phone games (KTF, LGT, SKT) and J2ME (MIDP) games on phones, tablets, and Android retro consoles. No commercial game files are bundled—import single-game `.zip`, `.jar`, or `.wipix` files you lawfully possess. Official installs and updates are distributed exclusively through Google Play.
 
-- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) offers [0.1.120 (build 120)](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.120). [Heroes Lore 1](https://wipix.valiostudio.com/en/games/heroes-lore-1/#results-120) loads faster after character selection and between maps. This update fixes startup issues in some LGT editions of [TalesWeaver: Lucian Kaltz](https://wipix.valiostudio.com/en/games/talesweaver-lucian-kaltz/#results-120) and reduces long combat pauses in [Super Action Hero 3](https://wipix.valiostudio.com/en/games/super-action-hero-3/#results-120). Update without uninstalling to keep your saves.
+- [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) offers [0.1.121 (build 121)](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.121). This update fixes a startup crash in some LGT editions of [TalesWeaver: Lucian Kaltz](https://wipix.valiostudio.com/en/games/talesweaver-lucian-kaltz/#results-121), shortens loading times and reduces pauses in the opening scene. Update without uninstalling to keep your saves.
 - **Highlights**: Hardware themes in light and dark styles, editable portrait and landscape keypads (with touch kept active at `0%` opacity), Bluetooth/USB gamepad and 6-button retro console presets, separate keypad vs. in-game vibration controls, and `.wipixsave` save export/restore.
 - **How this repository is used**:
   1. **In-app update feed** via [GitHub Releases](https://github.com/hun99999/wipi-x-releases/releases) (release notes and tags only—no APK/AAB attachments).
