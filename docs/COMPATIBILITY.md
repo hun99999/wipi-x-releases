@@ -2,6 +2,14 @@
 
 [프로젝트 홈](../README.md) · [전체 게임 카탈로그](https://wipix.valiostudio.com/ko/games/)
 
+## 독립 엔진 0.1.122
+
+- 새로 시작하는 KTF 게임에는 실제 휴대전화 번호 대신 가상 번호를 제공합니다. 기존 저장과 이전 백업은 게임에 전달하던 번호 정보를 그대로 유지합니다.
+- 가상 번호를 사용하는 KTF 게임의 새 백업은 0.1.122 이상에서 복원하세요.
+
+- New KTF games receive a virtual phone number. WIPI-X does not read your real number. Existing saves and older backups keep the phone number information the game received before.
+- Use version 0.1.122 or later to restore new KTF backups that use a virtual number.
+
 ## 독립 엔진 0.1.121
 
 - [테일즈위버 루시안칼츠편](https://wipix.valiostudio.com/ko/games/talesweaver-lucian-kaltz/#results-121)의 일부 LGT판이 첫 화면 전에 종료되던 문제를 고쳤습니다. RG Rotate에서 처음 실행한 뒤 약 1.5초 만에 첫 화면이 나타났습니다. 빈 저장 슬롯과 캐릭터 유형을 선택하고 첫 대화까지 진행했습니다. 이후 챕터와 엔딩은 확인하지 않았습니다.

@@ -4,6 +4,32 @@
 
 Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 0.1.122 — KTF 가상 번호 지원과 기존 저장 호환
+
+### 한국어
+
+Google Play 정식 배포 · 0.1.122 (122) · 정식 제공 확인일 2026-12-25
+
+- 새로 시작하는 KTF 게임에 가상 번호를 제공합니다. 실제 휴대전화 번호는 읽지 않습니다.
+- 기존 저장 데이터나 이전 백업을 불러오면 게임이 이전과 같은 번호 정보를 받습니다.
+- 가상 번호가 적용된 새 KTF 백업은 0.1.122 이상에서 복원하세요.
+
+기존 저장 데이터를 유지하려면 앱을 삭제하지 않고 Google Play에서 업데이트하세요.
+
+[Google Play에서 업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
+### English
+
+Google Play production · 0.1.122 (122) · Availability confirmed 2026-12-25 KST
+
+- New KTF games receive a virtual number. WIPI-X does not read your real phone number.
+- Existing saves and older backups keep the same phone number information the game received before.
+- Restore new KTF backups that use a virtual number with version 0.1.122 or later.
+
+To keep your saves, update through Google Play without uninstalling the app.
+
+[Update on Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
 ## WIPI-X 0.1.121 — 테일즈위버 루시안칼츠편 실행 오류 수정과 로딩 단축
 
 ### 한국어
