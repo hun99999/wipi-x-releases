@@ -2,6 +2,14 @@
 
 [프로젝트 홈](../README.md) · [전체 게임 카탈로그](https://wipix.valiostudio.com/ko/games/)
 
+## 독립 엔진 0.1.120
+
+- [영웅서기 1](https://wipix.valiostudio.com/ko/games/heroes-lore-1/#results-120)(KTF)에서 캐릭터를 선택한 뒤 게임을 불러오는 시간이 두 기기에서 약 9초에서 약 4초로 줄었습니다. 방과 마을 사이 이동 시간도 짧아졌습니다.
+- [테일즈위버 루시안칼츠편](https://wipix.valiostudio.com/ko/games/talesweaver-lucian-kaltz/#results-120)(LGT)에서 새 게임을 시작하고 저장 슬롯과 캐릭터 유형을 고른 뒤 첫 대화까지 진행했습니다.
+- [슈퍼액션히어로 3](https://wipix.valiostudio.com/ko/games/super-action-hero-3/#results-120)(LGT)의 같은 전투 구간에서 화면이 멈춘 최장 시간이 902ms에서 308ms로 줄었습니다. 전투 중 끊김은 일부 남아 있습니다.
+
+In [Heroes Lore 1](https://wipix.valiostudio.com/en/games/heroes-lore-1/#results-120) (KTF), loading after character selection fell from about nine seconds to about four on two devices. We reached the first dialogue in [TalesWeaver: Lucian Kaltz](https://wipix.valiostudio.com/en/games/talesweaver-lucian-kaltz/#results-120) (LGT). In the same combat sequence in [Super Action Hero 3](https://wipix.valiostudio.com/en/games/super-action-hero-3/#results-120) (LGT), the longest pause fell from 902 ms to 308 ms. Some pauses remain.
+
 ## 독립 엔진 0.1.119
 
 [2010프로야구](https://wipix.valiostudio.com/ko/games/gamevil-baseball-2010/#results-119)(LGT)에서 이전 저장으로 최근 게임을 불러와 첫 투구까지 확인했습니다. 원작의 통신 인증 실패 안내가 표시될 수 있습니다. 시험한 판본에서는 안내를 확인한 뒤 메인 메뉴로 진행했습니다.
