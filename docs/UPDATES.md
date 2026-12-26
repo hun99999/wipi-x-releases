@@ -4,6 +4,32 @@
 
 Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 0.1.123 — 2G 피처폰 테마·포털 게임함과 KTF 상태바 동기화
+
+### 한국어
+
+Google Play 정식 배포 · 0.1.123 (123) · 정식 제공 확인일 2026-12-26
+
+- 설정 → 앱 외관에서 선택할 수 있는 2G 피처폰 화면을 추가했습니다. 기본 DS Lite·DSi 화면은 그대로 유지되며 메뉴에서 언제든 복귀할 수 있습니다.
+- 6가지 제조사 테마와 3대 포털 게임함, 키패드 펼침·접힘 리플로우, 1:1 레트로 게임기 가상 키패드 자동 숨김을 지원합니다.
+- 2G 화면에서 게임을 실행할 때 상단 2G 상태바(KTF 신호·배터리 동기화)를 자동 베젤, 20px 덮어쓰기, 숨김 중 고를 수 있습니다.
+
+기존 저장 데이터를 유지하려면 앱을 삭제하지 않고 Google Play에서 업데이트하세요.
+
+[Google Play에서 업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
+### English
+
+Google Play production · 0.1.123 (123) · Availability confirmed 2026-12-26 KST
+
+- Added an optional 2G feature-phone UI under Settings → App appearance. The default DS Lite / DSi home stays unchanged and you can switch back anytime.
+- Includes 6 manufacturer themes, 3 carrier-style game portals, keypad fold/expand reflow, and automatic virtual keypad hiding on 1:1 handhelds.
+- In-game 2G status bar with KTF signal and battery sync offers Auto bezel, 20px overlay, or Off modes.
+
+To keep your saves, update through Google Play without uninstalling the app.
+
+[Update on Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
 ## WIPI-X 0.1.122 — KTF 가상 번호 지원과 기존 저장 호환
 
 ### 한국어

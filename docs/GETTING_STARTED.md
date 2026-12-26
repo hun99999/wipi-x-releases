@@ -2,24 +2,24 @@
 
 [프로젝트 홈](../README.md) · [테스트 참여 안내](TESTING.md) · [앱 출시 안내](https://wipix.valiostudio.com/ko/download/)
 
-## 독립 엔진 0.1.122
+## 독립 엔진 0.1.123
 
 1. Android 8.0 이상 기기에서 [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)를 통해 WIPI-X를 설치하거나 업데이트합니다. 구판 테스트 앱을 쓰고 있었다면 업데이트 전에 게임 안에서 저장을 마치고 **저장 파일 내보내기**로 백업한 뒤 기존 앱 위에 덮어써 업데이트하세요.
 2. 이용 권한이 있는 KTF·LGT·SKT 피처폰 게임 또는 자바(J2ME) 게임 파일(`.zip`, `.jar`, `.wipix`)을 기기에 준비합니다. 개별 게임 `.zip` 파일은 압축을 풀지 않고 그대로 사용합니다.
 3. 빈 게임함의 **파일 넣기** 또는 **추가 → 파일 선택 / 폴더 선택**으로 게임을 가져옵니다. 게임함 상단의 플랫폼 필터(`전체 / KTF / LGT / SKT / J2ME / WIPI`)로 플랫폼별로 모아볼 수 있습니다.
-4. 게임을 실행한 뒤 세로·가로 키패드 배치를 고르거나 키 위치·크기·불투명도를 조절하세요. 불투명도를 `0%`로 낮춰도 키가 있던 위치를 눌러 입력할 수 있습니다.
-5. 기기를 바꾸거나 앱을 지우기 전에 게임을 길게 눌러 **저장 백업**(`.wipixsave`)으로 진행 기록을 내보내 두세요.
-6. 자동 백업을 원하면 설정에서 **게임 저장 자동 백업**을 켜고 폴더를 선택하세요. 게임을 정상 종료할 때 변경된 저장 기록을 백업합니다.
+4. 기본 화면은 DS Lite·DSi 스타일이며, 원하면 **설정 → 앱 외관**에서 **2G 피처폰 화면**을 켜고 제조사 테마·통신사 포털·인게임 2G 상태바를 선택할 수 있습니다. 메뉴에서 언제든 DS Lite·DSi 화면으로 복귀할 수 있습니다.
+5. 게임을 실행한 뒤 세로·가로 키패드 배치를 고르거나 키 위치·크기·불투명도를 조절하세요. 불투명도를 `0%`로 낮춰도 키가 있던 위치를 눌러 입력할 수 있습니다.
+6. 기기를 바꾸거나 앱을 지우기 전에 게임을 길게 눌러 **저장 백업**(`.wipixsave`)으로 진행 기록을 내보내 두세요. 자동 백업을 원하면 설정에서 **게임 저장 자동 백업**을 켜고 폴더를 선택하세요.
 7. 가상 번호를 사용하는 KTF 게임의 새 백업은 0.1.122 이상에서 복원하세요.
 
-### Getting started with 0.1.122
+### Getting started with 0.1.123
 
 1. Install or update WIPI-X from [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) on Android 8.0 or later. If updating from an older test build, save inside the game, export your backup first, and install over the existing app.
 2. Prepare KTF, LGT, SKT feature phone, or J2ME game files (`.zip`, `.jar`, or `.wipix`) that you have permission to use. Keep each single-game `.zip` file intact without extracting it.
 3. Use **Add a file** or **Add → Choose file / Choose folder** to import games, and use the platform tabs (`All / KTF / LGT / SKT / J2ME / WIPI`) to filter your library.
-4. Pick a portrait or landscape keypad layout and adjust key position, size, or opacity as needed. Even at `0%` opacity, invisible keys remain touchable.
-5. Long-press a game to export a `.wipixsave` backup before switching devices or uninstalling the app.
-6. For automatic backups, turn on **Automatic save backups** in Settings and choose a folder. WIPI-X backs up changed saves when you exit a game normally.
+4. DS Lite / DSi remains the default home. You can opt in to the **2G feature-phone UI** under **Settings → App appearance** to pick a manufacturer theme, carrier-style portal, and in-game 2G status bar mode, and switch back anytime from the menu.
+5. Pick a portrait or landscape keypad layout and adjust key position, size, or opacity as needed. Even at `0%` opacity, invisible keys remain touchable.
+6. Long-press a game to export a `.wipixsave` backup before switching devices or uninstalling the app, or turn on **Automatic save backups** in Settings.
 7. Use version 0.1.122 or later to restore new KTF backups that use a virtual number.
 
 ## 독립 엔진 0.1.97
