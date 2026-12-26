@@ -22,7 +22,7 @@ _Korean 0.1.123 interface on a square handheld._
 
 1. On Android 8.0 or later, choose a `.zip`, `.jar` or `.wipix` file you have permission to use. Keep a ZIP that contains a single game intact.
 2. Choose **Add a file** in an empty library. If you already have games, use **Add** to pick a file or a folder.
-3. Open the game and choose **Play game**. Different carrier editions of the same title can behave differently. If a game is missing, switch the platform filter to **All**.
+3. Tap a game in the library to play. To see details, press and hold the game and choose **Game details**. Different carrier editions of the same title can behave differently. If a game is missing, switch the platform filter to **All**.
 
 [Getting started](../../docs/GETTING_STARTED.md#quick-start-in-english) · [Game catalogue](https://wipix.valiostudio.com/en/games/) · [RetroBook guides](https://retrobook.valiostudio.com/) · [Earlier test builds](../../docs/TESTING.md#english)
 
@@ -45,6 +45,7 @@ Save inside the game and exit normally. **Update in place through Google Play.**
 
 ## If you get stuck
 
+- **If the game closes on first launch** If the game asks you to restart the phone and then closes, try opening the same game again from the library.
 - **Stuck on a connection screen?** Some games wait for a discontinued service. If connection simulation is enabled, exit the game, long-press it in your library and choose **Start once without simulation**. Games that require the original server for authentication, purchases or downloads may have limited functionality.
 - **A button does the wrong thing?** Use the key test in **Key mapping** and check for a game-specific preset.
 - **Reporting a problem?** Include your device, Android and WIPI-X versions, game edition and steps to reproduce. Issues are public. Keep personal details, game files, saves and private links out of reports. Mask game titles, icons and gameplay in screenshots.

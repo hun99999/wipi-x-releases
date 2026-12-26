@@ -8,9 +8,12 @@
 2. 이용 권한이 있는 KTF·LGT·SKT 피처폰 게임 또는 자바(J2ME) 게임 파일(`.zip`, `.jar`, `.wipix`)을 기기에 준비합니다. 개별 게임 `.zip` 파일은 압축을 풀지 않고 그대로 사용합니다.
 3. 빈 게임함의 **파일 넣기** 또는 **추가 → 파일 선택 / 폴더 선택**으로 게임을 가져옵니다. 게임함 상단의 플랫폼 필터(`전체 / KTF / LGT / SKT / J2ME / WIPI`)로 플랫폼별로 모아볼 수 있습니다.
 4. 기본 화면은 DS Lite·DSi 스타일이며, 원하면 **설정 → 앱 외관**에서 **2G 피처폰 화면**을 켜고 제조사 테마·통신사 포털·인게임 2G 상태바를 선택할 수 있습니다. 메뉴에서 언제든 DS Lite·DSi 화면으로 복귀할 수 있습니다.
-5. 게임을 실행한 뒤 세로·가로 키패드 배치를 고르거나 키 위치·크기·불투명도를 조절하세요. 불투명도를 `0%`로 낮춰도 키가 있던 위치를 눌러 입력할 수 있습니다.
-6. 기기를 바꾸거나 앱을 지우기 전에 게임을 길게 눌러 **저장 백업**(`.wipixsave`)으로 진행 기록을 내보내 두세요. 자동 백업을 원하면 설정에서 **게임 저장 자동 백업**을 켜고 폴더를 선택하세요.
-7. 가상 번호를 사용하는 KTF 게임의 새 백업은 0.1.122 이상에서 복원하세요.
+5. 게임함에서 게임을 누르면 실행됩니다. 게임에서 단말기를 재시작하라고 안내한 뒤 닫히면 게임함에서 같은 게임을 한 번 더 열어 보세요.
+6. 게임을 실행한 뒤 세로·가로 키패드 배치를 고르거나 키 위치·크기·불투명도를 조절하세요. 불투명도를 `0%`로 낮춰도 키가 있던 위치를 눌러 입력할 수 있습니다.
+7. 기기를 바꾸거나 앱을 지우기 전에 게임을 길게 눌러 **저장 백업**(`.wipixsave`)으로 진행 기록을 내보내 두세요. 자동 백업을 원하면 설정에서 **게임 저장 자동 백업**을 켜고 폴더를 선택하세요.
+8. 가상 번호를 사용하는 KTF 게임의 새 백업은 0.1.122 이상에서 복원하세요.
+
+## Quick start in English
 
 ### Getting started with 0.1.123
 
@@ -18,9 +21,10 @@
 2. Prepare KTF, LGT, SKT feature phone, or J2ME game files (`.zip`, `.jar`, or `.wipix`) that you have permission to use. Keep each single-game `.zip` file intact without extracting it.
 3. Use **Add a file** or **Add → Choose file / Choose folder** to import games, and use the platform tabs (`All / KTF / LGT / SKT / J2ME / WIPI`) to filter your library.
 4. DS Lite / DSi remains the default home. You can opt in to the **2G feature-phone UI** under **Settings → App appearance** to pick a manufacturer theme, carrier-style portal, and in-game 2G status bar mode, and switch back anytime from the menu.
-5. Pick a portrait or landscape keypad layout and adjust key position, size, or opacity as needed. Even at `0%` opacity, invisible keys remain touchable.
-6. Long-press a game to export a `.wipixsave` backup before switching devices or uninstalling the app, or turn on **Automatic save backups** in Settings.
-7. Use version 0.1.122 or later to restore new KTF backups that use a virtual number.
+5. Tap a game in the library to play. If the game asks you to restart the phone and then closes, try opening the same game again from the library.
+6. Pick a portrait or landscape keypad layout and adjust key position, size, or opacity as needed. Even at `0%` opacity, invisible keys remain touchable.
+7. Long-press a game to export a `.wipixsave` backup before switching devices or uninstalling the app, or turn on **Automatic save backups** in Settings.
+8. Use version 0.1.122 or later to restore new KTF backups that use a virtual number.
 
 ## 독립 엔진 0.1.97
 
@@ -100,7 +104,7 @@ On Android 8.0 or later, open **Games → Add → Choose file** and select the Z
 
 [호환성 안내](COMPATIBILITY.md)를 확인하고 [문제 제보 양식](https://github.com/hun99999/wipi-x-releases/issues/new?template=bug_report.yml)에 기기·앱 버전·게임·통신사와 재현 과정을 적어 주세요. 게임 원본과 저장 파일은 공개 이슈에 첨부하지 않습니다.
 
-## Quick start in English
+## Quick start in English for 0.1.35
 
 This guide describes 0.1.35 (Alpha). **0.1.35 (Alpha)** has been submitted for review and is awaiting Play availability. **0.1.33** is currently confirmed available. Follow the [testing guide](TESTING.md#english), join the testers group, opt in, and install through Google Play. Android 8.0 or later is required.
 
