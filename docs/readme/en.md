@@ -7,9 +7,12 @@ WIPI-X runs Korean KTF, LGT and SKT feature phone games and Java games (J2ME MID
 [**Install on Google Play**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [v0.1.123](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.123)
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-ds.png"><img src="../../assets/screenshots/v123-ds.png" width="49%" alt="DS Lite library with the Add a file button"></a>
-  <a href="../../assets/screenshots/v123-night-flight.png"><img src="../../assets/screenshots/v123-night-flight.png" width="49%" alt="Testing the side controls by moving a plane at night"></a>
+  <a href="../../assets/screenshots/v123-forest.png"><img src="../../assets/screenshots/v123-forest.png" width="32%" alt="A forest courier collecting letters with the standard keypad"></a>
+  <a href="../../assets/screenshots/v123-stars.png"><img src="../../assets/screenshots/v123-stars.png" width="32%" alt="A cat collecting stars with a split keypad"></a>
+  <a href="../../assets/screenshots/v123-reef-phone.png"><img src="../../assets/screenshots/v123-reef-phone.png" width="32%" alt="Two gems collected in portrait with the standard keypad"></a>
 </p>
+
+These three games were made for the screenshots. WIPI-X comes without games.
 
 ## Add a game
 
@@ -19,58 +22,72 @@ Once you have a game in your library, **Add** also lets you pick a folder. Tap a
 
 [Getting started](../../docs/GETTING_STARTED.md#quick-start-in-english) · [Compatibility](../../docs/COMPATIBILITY.md#english) · [Game catalogue](https://wipix.valiostudio.com/en/games/) · [RetroBook guides](https://retrobook.valiostudio.com/)
 
+<p align="center">
+  <a href="../../assets/screenshots/v123-library-titles.png"><img src="../../assets/screenshots/v123-library-titles.png" width="49%" alt="Library with three games and two favorites"></a>
+  <a href="../../assets/screenshots/v123-reef.png"><img src="../../assets/screenshots/v123-reef.png" width="49%" alt="A yellow submarine collecting gems on a square handheld"></a>
+</p>
+
+## Touch controls and button mapping
+
+Open **Settings → Screen & keypad → Move & resize** to place the keys. Portrait and landscape layouts are saved separately. Choose **Overlay** to adjust keypad opacity. Even at 0%, tapping a hidden key still works.
+
+To play in landscape, open the advanced display options in **Keypad settings** and set the game orientation to **Landscape**.
+
+<p align="center">
+  <a href="../../assets/screenshots/v123-reef-wide.png"><img src="../../assets/screenshots/v123-reef-wide.png" width="100%" alt="Directional pad and number keys beside the game in landscape"></a>
+</p>
+
+For a controller or keyboard, go to **Settings → Key mapping**. Select **Test keys** and press right on the D-pad to see which phone key the game receives.
+
+<details>
+<summary>Check a controller button</summary>
+
+<p align="center">
+  <a href="../../assets/screenshots/v123-keymap.png"><img src="../../assets/screenshots/v123-keymap.png" width="49%" alt="Controller mappings shared by all games"></a>
+  <a href="../../assets/screenshots/v123-test.png"><img src="../../assets/screenshots/v123-test.png" width="49%" alt="A right press in the key tester"></a>
+</p>
+
+</details>
+
+[Retro consoles and controllers](../../docs/HANDHELDS.md#english)
+
 ## Switch to a feature phone menu
 
 Go to **Settings → App appearance → Turn on the 2G feature phone shell**. Choose a handset theme and a carrier portal independently. You can pair your favorite phone menu with a different carrier’s library.
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-appearance.png"><img src="../../assets/screenshots/v123-appearance.png" width="32%" alt="Phone mode and brightness settings"></a>
-  <a href="../../assets/screenshots/v123-phone.png"><img src="../../assets/screenshots/v123-phone.png" width="32%" alt="Anyplay home screen above the number pad"></a>
-  <a href="../../assets/screenshots/v123-keypad.png"><img src="../../assets/screenshots/v123-keypad.png" width="32%" alt="2G menu with the on-screen D-pad"></a>
+  <a href="../../assets/screenshots/v123-hill.png"><img src="../../assets/screenshots/v123-hill.png" width="32%" alt="Windmill in Anyplay Color"></a>
+  <a href="../../assets/screenshots/v123-anyplay-black.png"><img src="../../assets/screenshots/v123-anyplay-black.png" width="32%" alt="Saturn in Anyplay Black GUI"></a>
+  <a href="../../assets/screenshots/v123-chocolate-night.png"><img src="../../assets/screenshots/v123-chocolate-night.png" width="32%" alt="City lights in WYON Chocolate"></a>
 </p>
 
 Fold the keypad above the number keys to make more room. On a square retro console, the keypad hides automatically in the phone menus.
 
 <details>
-<summary>See all six handset themes and three carrier libraries</summary>
+<summary>See the other three themes and the three carrier libraries</summary>
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-menu.png"><img src="../../assets/screenshots/v123-menu.png" width="32%" alt="Anyplay Color icon menu"></a>
-  <a href="../../assets/screenshots/v123-anyplay-black.png"><img src="../../assets/screenshots/v123-anyplay-black.png" width="32%" alt="Saturn wallpaper on Anyplay Black GUI"></a>
-  <a href="../../assets/screenshots/v123-wyon-chocolate.png"><img src="../../assets/screenshots/v123-wyon-chocolate.png" width="32%" alt="Red selection on the WYON Chocolate menu"></a>
+  <a href="../../assets/screenshots/v123-lollipop-hills.png"><img src="../../assets/screenshots/v123-lollipop-hills.png" width="32%" alt="A rabbit and rainbow in WYON Lollipop"></a>
+  <a href="../../assets/screenshots/v123-dolphin.png"><img src="../../assets/screenshots/v123-dolphin.png" width="32%" alt="A dolphin in FLY Sky"></a>
+  <a href="../../assets/screenshots/v123-fever-blue.png"><img src="../../assets/screenshots/v123-fever-blue.png" width="32%" alt="A plane in FEVER Classic"></a>
 </p>
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-wyon-lollipop.png"><img src="../../assets/screenshots/v123-wyon-lollipop.png" width="32%" alt="WYON Lollipop home screen"></a>
-  <a href="../../assets/screenshots/v123-fly.png"><img src="../../assets/screenshots/v123-fly.png" width="32%" alt="FLY Sky list menu"></a>
-  <a href="../../assets/screenshots/v123-fever.png"><img src="../../assets/screenshots/v123-fever.png" width="32%" alt="FEVER Classic airplane wallpaper"></a>
-</p>
-
-<p align="center">
-  <a href="../../assets/screenshots/v123-entry.png"><img src="../../assets/screenshots/v123-entry.png" width="32%" alt="WATE wPlayon library"></a>
-  <a href="../../assets/screenshots/v123-magic.png"><img src="../../assets/screenshots/v123-magic.png" width="32%" alt="magic Multi-Box library"></a>
-  <a href="../../assets/screenshots/v123-ez-x.png"><img src="../../assets/screenshots/v123-ez-x.png" width="32%" alt="ez-X OX library"></a>
+  <a href="../../assets/screenshots/v123-wate-games.png"><img src="../../assets/screenshots/v123-wate-games.png" width="32%" alt="An underwater game selected in WATE"></a>
+  <a href="../../assets/screenshots/v123-magic-games.png"><img src="../../assets/screenshots/v123-magic-games.png" width="32%" alt="Two favorites in magic Multi-Box"></a>
+  <a href="../../assets/screenshots/v123-ez-games.png"><img src="../../assets/screenshots/v123-ez-games.png" width="32%" alt="Three J2ME games in ez-X"></a>
 </p>
 
 </details>
 
-## Touch controls and button mapping
-
-Open **Settings → Screen & keypad → Move & resize** to place the keys. Portrait and landscape layouts are saved separately. Keys still respond to touch at 0% opacity.
-
-For a controller or keyboard, go to **Settings → Key mapping**. Select **Test keys** and press right on the D-pad to see which phone key the game receives.
-
-<p align="center">
-  <a href="../../assets/screenshots/v123-move.png"><img src="../../assets/screenshots/v123-move.png" width="32%" alt="Moving and resizing the 5 key"></a>
-  <a href="../../assets/screenshots/v123-keymap.png"><img src="../../assets/screenshots/v123-keymap.png" width="32%" alt="Shared controller presets in Key mapping"></a>
-  <a href="../../assets/screenshots/v123-test.png"><img src="../../assets/screenshots/v123-test.png" width="32%" alt="Test keys showing the result of pressing right on the D-pad"></a>
-</p>
-
-[Retro consoles and controllers](../../docs/HANDHELDS.md#english)
-
 ## Move your saves to a new device
 
 Save in the game and exit. Press and hold the game in your library to export a `.wipixsave` backup. Transfer the backup and the original game file together. You can also pick a folder for automatic backups in Settings.
+
+<p align="center">
+  <a href="../../assets/screenshots/v123-night-library.png"><img src="../../assets/screenshots/v123-night-library.png" width="49%" alt="Dark library with one game running and two favorites"></a>
+  <a href="../../assets/screenshots/v123-forest-info.png"><img src="../../assets/screenshots/v123-forest-info.png" width="49%" alt="The forest game’s details and save backup button"></a>
+</p>
 
 Use version 0.1.122 or later to restore new KTF backups that use a virtual phone number. Update through Google Play without uninstalling the app.
 

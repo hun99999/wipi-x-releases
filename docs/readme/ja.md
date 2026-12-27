@@ -7,9 +7,12 @@ WIPI-X は韓国の KTF・LGT・SKT 向け携帯電話ゲームと Java ゲー�
 [**Google Play で入手**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [0.1.123 の変更点](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.123)
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-ds.png"><img src="../../assets/screenshots/v123-ds.png" width="49%" alt="DS Lite のゲーム一覧とファイル追加ボタン"></a>
-  <a href="../../assets/screenshots/v123-night-flight.png"><img src="../../assets/screenshots/v123-night-flight.png" width="49%" alt="夜空の飛行機を動かす左右のキー"></a>
+  <a href="../../assets/screenshots/v123-forest.png"><img src="../../assets/screenshots/v123-forest.png" width="32%" alt="縦画面の標準キーで森の手紙を集める場面"></a>
+  <a href="../../assets/screenshots/v123-stars.png"><img src="../../assets/screenshots/v123-stars.png" width="32%" alt="左右に分けたキーで夜空の星を集める場面"></a>
+  <a href="../../assets/screenshots/v123-reef-phone.png"><img src="../../assets/screenshots/v123-reef-phone.png" width="32%" alt="縦画面で潜水艇を操作して宝石を2つ集めた場面"></a>
 </p>
+
+画面の3作品は撮影用に制作したサンプルです。アプリにゲームは付属しません。
 
 ## ゲームを追加する
 
@@ -19,58 +22,72 @@ WIPI-X は韓国の KTF・LGT・SKT 向け携帯電話ゲームと Java ゲー�
 
 [初めての方へ](../../docs/GETTING_STARTED.md#quick-start-in-english) · [互換性](../../docs/COMPATIBILITY.md#english) · [ゲームカタログ](https://wipix.valiostudio.com/en/games/) · [RetroBook 攻略情報](https://retrobook.valiostudio.com/)
 
+<p align="center">
+  <a href="../../assets/screenshots/v123-library-titles.png"><img src="../../assets/screenshots/v123-library-titles.png" width="49%" alt="ゲーム3本とお気に入り2件が並ぶライブラリ"></a>
+  <a href="../../assets/screenshots/v123-reef.png"><img src="../../assets/screenshots/v123-reef.png" width="49%" alt="正方形の画面で潜水艇を操って宝石を集める様子"></a>
+</p>
+
+## 画面のキー配置とボタン割り当て
+
+**Settings → Screen & keypad → Move & resize** でキーの位置や大きさを調整します。縦画面と横画面の配置は個別に保存されます。 **Overlay** ではキーの不透明度を変更できます。0% にしても元の位置をタップすれば入力できます。
+
+横向きで遊ぶには **Keypad settings** の詳細設定で、ゲームの画面の向きを **Landscape** にします。
+
+<p align="center">
+  <a href="../../assets/screenshots/v123-reef-wide.png"><img src="../../assets/screenshots/v123-reef-wide.png" width="100%" alt="横画面でゲームの左右に並ぶ方向キーと数字キー"></a>
+</p>
+
+ゲームパッドやキーボードの割り当ては **Settings → Key mapping** で変更できます。**Test keys** を開いて十字キーの右を押すと、ゲーム側にどのキーが届くか確認できます。
+
+<details>
+<summary>コントローラーの入力を確認する</summary>
+
+<p align="center">
+  <a href="../../assets/screenshots/v123-keymap.png"><img src="../../assets/screenshots/v123-keymap.png" width="49%" alt="全ゲーム共通のコントローラー設定"></a>
+  <a href="../../assets/screenshots/v123-test.png"><img src="../../assets/screenshots/v123-test.png" width="49%" alt="キーテストで右入力を確認"></a>
+</p>
+
+</details>
+
+[携帯ゲーム機とコントローラーの設定](../../docs/HANDHELDS.md#english)
+
 ## 携帯電話のメニューに切り替える
 
 **Settings → App appearance → Turn on the 2G feature phone shell** で、端末のテーマと通信会社のゲーム一覧を選びます。別々の通信会社と端末の組み合わせも試せます。
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-appearance.png"><img src="../../assets/screenshots/v123-appearance.png" width="32%" alt="携帯電話モードと明るさの設定"></a>
-  <a href="../../assets/screenshots/v123-phone.png"><img src="../../assets/screenshots/v123-phone.png" width="32%" alt="Anyplay の待受画面とテンキー"></a>
-  <a href="../../assets/screenshots/v123-keypad.png"><img src="../../assets/screenshots/v123-keypad.png" width="32%" alt="画面の十字キーで選べる 2G メニュー"></a>
+  <a href="../../assets/screenshots/v123-hill.png"><img src="../../assets/screenshots/v123-hill.png" width="32%" alt="Anyplay カラーの風車"></a>
+  <a href="../../assets/screenshots/v123-anyplay-black.png"><img src="../../assets/screenshots/v123-anyplay-black.png" width="32%" alt="Anyplay ブラックGUIの土星"></a>
+  <a href="../../assets/screenshots/v123-chocolate-night.png"><img src="../../assets/screenshots/v123-chocolate-night.png" width="32%" alt="WYON チョコレートの夜景"></a>
 </p>
 
 数字キーの上にあるボタンでキーパッドを折りたためます。画面が正方形の携帯ゲーム機では、メニューを開くとキーパッドが自動で隠れます。
 
 <details>
-<summary>端末テーマ 6 種と通信会社別のゲーム一覧 3 種を見る</summary>
+<summary>残りの3テーマと通信会社別のゲーム一覧を見る</summary>
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-menu.png"><img src="../../assets/screenshots/v123-menu.png" width="32%" alt="Anyplay Color のアイコンメニュー"></a>
-  <a href="../../assets/screenshots/v123-anyplay-black.png"><img src="../../assets/screenshots/v123-anyplay-black.png" width="32%" alt="Anyplay Black GUI の土星の壁紙"></a>
-  <a href="../../assets/screenshots/v123-wyon-chocolate.png"><img src="../../assets/screenshots/v123-wyon-chocolate.png" width="32%" alt="赤い選択枠の WYON Chocolate メニュー"></a>
+  <a href="../../assets/screenshots/v123-lollipop-hills.png"><img src="../../assets/screenshots/v123-lollipop-hills.png" width="32%" alt="WYON ロリポップのうさぎと虹"></a>
+  <a href="../../assets/screenshots/v123-dolphin.png"><img src="../../assets/screenshots/v123-dolphin.png" width="32%" alt="FLY スカイのイルカ"></a>
+  <a href="../../assets/screenshots/v123-fever-blue.png"><img src="../../assets/screenshots/v123-fever-blue.png" width="32%" alt="FEVER クラシックの飛行機"></a>
 </p>
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-wyon-lollipop.png"><img src="../../assets/screenshots/v123-wyon-lollipop.png" width="32%" alt="WYON Lollipop の待受画面"></a>
-  <a href="../../assets/screenshots/v123-fly.png"><img src="../../assets/screenshots/v123-fly.png" width="32%" alt="FLY Sky のリストメニュー"></a>
-  <a href="../../assets/screenshots/v123-fever.png"><img src="../../assets/screenshots/v123-fever.png" width="32%" alt="FEVER Classic の飛行機の壁紙"></a>
-</p>
-
-<p align="center">
-  <a href="../../assets/screenshots/v123-entry.png"><img src="../../assets/screenshots/v123-entry.png" width="32%" alt="WATE wPlayon のゲーム一覧"></a>
-  <a href="../../assets/screenshots/v123-magic.png"><img src="../../assets/screenshots/v123-magic.png" width="32%" alt="magic Multi-Box のゲーム一覧"></a>
-  <a href="../../assets/screenshots/v123-ez-x.png"><img src="../../assets/screenshots/v123-ez-x.png" width="32%" alt="ez-X OX のゲーム一覧"></a>
+  <a href="../../assets/screenshots/v123-wate-games.png"><img src="../../assets/screenshots/v123-wate-games.png" width="32%" alt="WATEで海のゲームを選択"></a>
+  <a href="../../assets/screenshots/v123-magic-games.png"><img src="../../assets/screenshots/v123-magic-games.png" width="32%" alt="magicの一覧に表示したお気に入り2件"></a>
+  <a href="../../assets/screenshots/v123-ez-games.png"><img src="../../assets/screenshots/v123-ez-games.png" width="32%" alt="ez-Xに並ぶJ2MEゲーム3本"></a>
 </p>
 
 </details>
 
-## 画面のキー配置とボタン割り当て
-
-**Settings → Screen & keypad → Move & resize** でキーの位置や大きさを調整します。縦画面と横画面の配置は個別に保存されます。不透明度を 0% にしてもタッチ操作は有効です。
-
-ゲームパッドやキーボードの割り当ては **Settings → Key mapping** で変更できます。**Test keys** を開いて十字キーの右を押すと、ゲーム側にどのキーが届くか確認できます。
-
-<p align="center">
-  <a href="../../assets/screenshots/v123-move.png"><img src="../../assets/screenshots/v123-move.png" width="32%" alt="数字の 5 を選んだキー配置画面"></a>
-  <a href="../../assets/screenshots/v123-keymap.png"><img src="../../assets/screenshots/v123-keymap.png" width="32%" alt="コントローラーの共通プリセット"></a>
-  <a href="../../assets/screenshots/v123-test.png"><img src="../../assets/screenshots/v123-test.png" width="32%" alt="十字キーの右を押したときのテスト結果"></a>
-</p>
-
-[携帯ゲーム機とコントローラーの設定](../../docs/HANDHELDS.md#english)
-
 ## 機種変更の前に
 
 ゲーム内でセーブして終了し、ゲーム一覧で対象のゲームを長押しして `.wipixsave` を書き出します。元のゲームファイルと一緒に新しい端末に移してください。設定から自動バックアップ先も選べます。
+
+<p align="center">
+  <a href="../../assets/screenshots/v123-night-library.png"><img src="../../assets/screenshots/v123-night-library.png" width="49%" alt="実行中のゲームとお気に入りを表示したダークモードのライブラリ"></a>
+  <a href="../../assets/screenshots/v123-forest-info.png"><img src="../../assets/screenshots/v123-forest-info.png" width="49%" alt="森のゲームの詳細とセーブデータのバックアップ"></a>
+</p>
 
 仮想電話番号を使用する KTF ゲームの新しいバックアップは 0.1.122 以降で復元してください。更新はアプリを削除せず、Google Play で行ってください。
 

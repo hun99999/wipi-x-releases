@@ -7,9 +7,12 @@ WIPI-X 是一款安卓模拟器，可以运行韩国 KTF、LGT、SKT 的功能�
 [**从 Google Play 安装**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [0.1.123 版本说明](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.123)
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-ds.png"><img src="../../assets/screenshots/v123-ds.png" width="49%" alt="DS Lite 游戏库和添加文件按钮"></a>
-  <a href="../../assets/screenshots/v123-night-flight.png"><img src="../../assets/screenshots/v123-night-flight.png" width="49%" alt="用两侧的按键控制夜空中的飞机"></a>
+  <a href="../../assets/screenshots/v123-forest.png"><img src="../../assets/screenshots/v123-forest.png" width="32%" alt="使用竖屏标准键盘在森林里收集信件"></a>
+  <a href="../../assets/screenshots/v123-stars.png"><img src="../../assets/screenshots/v123-stars.png" width="32%" alt="使用左右分开的键盘收集夜空中的星星"></a>
+  <a href="../../assets/screenshots/v123-reef-phone.png"><img src="../../assets/screenshots/v123-reef-phone.png" width="32%" alt="竖屏操作潜水艇收集两枚宝石"></a>
 </p>
+
+画面中的三款示例游戏专为截图制作。应用不附带游戏。
 
 ## 添加游戏
 
@@ -19,58 +22,72 @@ WIPI-X 是一款安卓模拟器，可以运行韩国 KTF、LGT、SKT 的功能�
 
 [入门指南](../../docs/GETTING_STARTED.md#quick-start-in-english) · [兼容性说明](../../docs/COMPATIBILITY.md#english) · [游戏目录](https://wipix.valiostudio.com/en/games/) · [RetroBook 攻略](https://retrobook.valiostudio.com/)
 
+<p align="center">
+  <a href="../../assets/screenshots/v123-library-titles.png"><img src="../../assets/screenshots/v123-library-titles.png" width="49%" alt="列出三款游戏和两项收藏的游戏库"></a>
+  <a href="../../assets/screenshots/v123-reef.png"><img src="../../assets/screenshots/v123-reef.png" width="49%" alt="在方形掌机上操纵潜水艇收集宝石"></a>
+</p>
+
+## 调整屏幕按键和手柄映射
+
+在 **Settings → Screen & keypad → Move & resize** 中移动按键或调整大小。横屏和竖屏的布局分别保存。 选择 **Overlay** 后可调整按键不透明度。即使设为 0%，触摸原来的位置仍可操作。
+
+要横屏运行游戏，请在 **Keypad settings** 的高级显示设置中把游戏方向设为 **Landscape**。
+
+<p align="center">
+  <a href="../../assets/screenshots/v123-reef-wide.png"><img src="../../assets/screenshots/v123-reef-wide.png" width="100%" alt="横屏时分列游戏两侧的方向键和数字键"></a>
+</p>
+
+在 **Settings → Key mapping** 中设置手柄或键盘。点 **Test keys**，按下十字键右键，就能看到游戏收到的是哪个手机按键。
+
+<details>
+<summary>查看手柄按键测试</summary>
+
+<p align="center">
+  <a href="../../assets/screenshots/v123-keymap.png"><img src="../../assets/screenshots/v123-keymap.png" width="49%" alt="手柄通用按键映射"></a>
+  <a href="../../assets/screenshots/v123-test.png"><img src="../../assets/screenshots/v123-test.png" width="49%" alt="测试向右键的输入"></a>
+</p>
+
+</details>
+
+[掌机和手柄设置](../../docs/HANDHELDS.md#english)
+
 ## 切换到功能手机菜单
 
 打开 **Settings → App appearance → Turn on the 2G feature phone shell**，分别选择手机主题和运营商游戏库。喜欢的手机菜单可以搭配另一家运营商的游戏库。
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-appearance.png"><img src="../../assets/screenshots/v123-appearance.png" width="32%" alt="手机模式和亮度设置"></a>
-  <a href="../../assets/screenshots/v123-phone.png"><img src="../../assets/screenshots/v123-phone.png" width="32%" alt="Anyplay 待机画面和数字键盘"></a>
-  <a href="../../assets/screenshots/v123-keypad.png"><img src="../../assets/screenshots/v123-keypad.png" width="32%" alt="带虚拟十字键的 2G 菜单"></a>
+  <a href="../../assets/screenshots/v123-hill.png"><img src="../../assets/screenshots/v123-hill.png" width="32%" alt="Anyplay 彩色主题的风车"></a>
+  <a href="../../assets/screenshots/v123-anyplay-black.png"><img src="../../assets/screenshots/v123-anyplay-black.png" width="32%" alt="Anyplay 黑色主题的土星"></a>
+  <a href="../../assets/screenshots/v123-chocolate-night.png"><img src="../../assets/screenshots/v123-chocolate-night.png" width="32%" alt="WYON 巧克力的夜景"></a>
 </p>
 
 点数字键上方的按钮可以收起键盘。在方屏掌机上，打开手机菜单时虚拟键盘会自动隐藏。
 
 <details>
-<summary>查看 6 种手机主题和 3 种运营商游戏库</summary>
+<summary>查看另外三款主题和三家运营商的游戏库</summary>
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-menu.png"><img src="../../assets/screenshots/v123-menu.png" width="32%" alt="Anyplay Color 图标菜单"></a>
-  <a href="../../assets/screenshots/v123-anyplay-black.png"><img src="../../assets/screenshots/v123-anyplay-black.png" width="32%" alt="Anyplay Black GUI 土星壁纸"></a>
-  <a href="../../assets/screenshots/v123-wyon-chocolate.png"><img src="../../assets/screenshots/v123-wyon-chocolate.png" width="32%" alt="带红色选框的 WYON Chocolate 菜单"></a>
+  <a href="../../assets/screenshots/v123-lollipop-hills.png"><img src="../../assets/screenshots/v123-lollipop-hills.png" width="32%" alt="WYON 棒棒糖的兔子和彩虹"></a>
+  <a href="../../assets/screenshots/v123-dolphin.png"><img src="../../assets/screenshots/v123-dolphin.png" width="32%" alt="FLY 天空的海豚"></a>
+  <a href="../../assets/screenshots/v123-fever-blue.png"><img src="../../assets/screenshots/v123-fever-blue.png" width="32%" alt="FEVER 经典的飞机"></a>
 </p>
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-wyon-lollipop.png"><img src="../../assets/screenshots/v123-wyon-lollipop.png" width="32%" alt="WYON Lollipop 待机画面"></a>
-  <a href="../../assets/screenshots/v123-fly.png"><img src="../../assets/screenshots/v123-fly.png" width="32%" alt="FLY Sky 列表菜单"></a>
-  <a href="../../assets/screenshots/v123-fever.png"><img src="../../assets/screenshots/v123-fever.png" width="32%" alt="FEVER Classic 飞机壁纸"></a>
-</p>
-
-<p align="center">
-  <a href="../../assets/screenshots/v123-entry.png"><img src="../../assets/screenshots/v123-entry.png" width="32%" alt="WATE wPlayon 游戏库"></a>
-  <a href="../../assets/screenshots/v123-magic.png"><img src="../../assets/screenshots/v123-magic.png" width="32%" alt="magic Multi-Box 游戏库"></a>
-  <a href="../../assets/screenshots/v123-ez-x.png"><img src="../../assets/screenshots/v123-ez-x.png" width="32%" alt="ez-X OX 游戏库"></a>
+  <a href="../../assets/screenshots/v123-wate-games.png"><img src="../../assets/screenshots/v123-wate-games.png" width="32%" alt="在 WATE 中选中潜水艇游戏"></a>
+  <a href="../../assets/screenshots/v123-magic-games.png"><img src="../../assets/screenshots/v123-magic-games.png" width="32%" alt="magic 游戏库里的两项收藏"></a>
+  <a href="../../assets/screenshots/v123-ez-games.png"><img src="../../assets/screenshots/v123-ez-games.png" width="32%" alt="ez-X 中的三款 J2ME 游戏"></a>
 </p>
 
 </details>
 
-## 调整屏幕按键和手柄映射
-
-在 **Settings → Screen & keypad → Move & resize** 中移动按键或调整大小。横屏和竖屏的布局分别保存。不透明度为 0% 时，原来的按键位置仍能响应触摸。
-
-在 **Settings → Key mapping** 中设置手柄或键盘。点 **Test keys**，按下十字键右键，就能看到游戏收到的是哪个手机按键。
-
-<p align="center">
-  <a href="../../assets/screenshots/v123-move.png"><img src="../../assets/screenshots/v123-move.png" width="32%" alt="选中数字键 5 的布局编辑器"></a>
-  <a href="../../assets/screenshots/v123-keymap.png"><img src="../../assets/screenshots/v123-keymap.png" width="32%" alt="手柄通用预设"></a>
-  <a href="../../assets/screenshots/v123-test.png"><img src="../../assets/screenshots/v123-test.png" width="32%" alt="按十字键右键后的测试结果"></a>
-</p>
-
-[掌机和手柄设置](../../docs/HANDHELDS.md#english)
-
 ## 换设备前转移存档
 
 在游戏内存档并退出，长按游戏库中的游戏，导出 `.wipixsave` 备份。将备份和原游戏文件一起移到新设备。也可以在设置中指定自动备份文件夹。
+
+<p align="center">
+  <a href="../../assets/screenshots/v123-night-library.png"><img src="../../assets/screenshots/v123-night-library.png" width="49%" alt="深色游戏库中的运行状态和两项收藏"></a>
+  <a href="../../assets/screenshots/v123-forest-info.png"><img src="../../assets/screenshots/v123-forest-info.png" width="49%" alt="森林游戏的详情和存档备份按钮"></a>
+</p>
 
 使用虚拟号码的 KTF 游戏需要 0.1.122 或更高版本才能恢复新备份。更新时请直接从 Google Play 升级，不要先卸载应用。
 
