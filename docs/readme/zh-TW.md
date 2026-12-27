@@ -1,57 +1,100 @@
-<p align="center">
-  <img src="../../assets/wipi-x.png" alt="WIPI-X" width="96" height="96">
-</p>
-
 # WIPI-X
 
-[한국어](../../README.md) · [English](en.md) · [日本語](ja.md) · [简体中文](zh-CN.md) · **繁體中文**
+[한국어](../../README.md) · [English](en.md) · [日本語](ja.md) · [简体](zh-CN.md) · **繁體**
 
-**在 Android 上重溫當年的手機遊戲。**
+WIPI-X 是一款 Android 模擬器，可以執行韓國 KTF、LGT、SKT 的傳統手機遊戲和 Java 遊戲（J2ME MIDP）。遊戲檔案和存檔都保存在裝置上。
 
-WIPI-X 是 Valio Studio 獨立開發的模擬器，能在 Android 手機、平板和掌機上執行韓國 KTF、LGT、SKT 平台的遊戲及 Java 遊戲（J2ME MIDP）。遊戲與存檔都在裝置上處理。免註冊，無廣告。請自行準備遊戲檔案。
+[**從 Google Play 安裝**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [0.1.123 版本說明](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.123)
 
-[從 Google Play 安裝或更新](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [正式版 0.1.123](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.123) · [更新紀錄](../../docs/UPDATES.md) · [相容性說明](../../docs/COMPATIBILITY.md#english)
+<p align="center">
+  <a href="../../assets/screenshots/v123-ds.png"><img src="../../assets/screenshots/v123-ds.png" width="49%" alt="DS Lite 遊戲庫和加入檔案按鈕"></a>
+  <a href="../../assets/screenshots/v123-night-flight.png"><img src="../../assets/screenshots/v123-night-flight.png" width="49%" alt="用兩側的按鍵控制夜空中的飛機"></a>
+</p>
 
-| 預設首頁 | 2G 手機選單 | 電信業者風格遊戲庫 |
-|:---:|:---:|:---:|
-| ![預設首頁](../../assets/screenshots/v123-ds.png) | ![2G 手機選單](../../assets/screenshots/v123-menu.png) | ![電信業者風格遊戲庫](../../assets/screenshots/v123-entry.png) |
+## 加入遊戲
 
-_圖為正方形螢幕掌機上的 0.1.123 韓文介面。以下步驟使用應用程式中的英文按鈕名稱。_
+應用程式未附遊戲。在空白遊戲庫點選 **Add a file**，選取自己的 `.zip`、`.jar` 或 `.wipix` 檔案。只含一款遊戲的 ZIP 可直接開啟，不必解壓縮。
 
-## 開啟第一款遊戲
+加入第一款遊戲後，也能透過 **Add** 選取資料夾。輕點遊戲即可開始遊玩，長按後選擇 **Game details** 可查看詳細資料。
 
-1. 在搭載 Android 8.0 以上版本的裝置上準備好你有權使用的 `.zip`、`.jar` 或 `.wipix` 檔案。只有一款遊戲的 ZIP 不必解壓縮。
-2. 遊戲庫空白時，點選 **Add a file**。已有遊戲時，可以透過 **Add** 選取檔案或資料夾。
-3. 輕點遊戲庫中的遊戲即可啟動。長按遊戲並選擇 **Game details** 可查看詳細資料。同一款遊戲的不同電信業者版本可能有不同表現。找不到遊戲時，請將上方的平台篩選條件改回 **All**。
+[入門指南](../../docs/GETTING_STARTED.md#quick-start-in-english) · [相容性說明](../../docs/COMPATIBILITY.md#english) · [遊戲目錄](https://wipix.valiostudio.com/en/games/) · [RetroBook 攻略](https://retrobook.valiostudio.com/)
 
-[入門指南](../../docs/GETTING_STARTED.md#quick-start-in-english) · [遊戲目錄](https://wipix.valiostudio.com/en/games/) · [RetroBook 攻略](https://retrobook.valiostudio.com/) · [測試版說明](../../docs/TESTING.md#english)
+## 切換到傳統手機選單
 
-## 自訂畫面與操作方式
+開啟 **Settings → App appearance → Turn on the 2G feature phone shell**，分別選取手機主題和電信業者的遊戲庫。喜歡的手機選單也能搭配另一家電信業者的遊戲庫。
 
-- **切換到傳統手機選單**
-  在 **Settings → App appearance** 選取 **2G Feature Phone Shell**，自由搭配 6 種手機主題與 3 種電信業者風格的遊戲庫。隨時可切回 DS Lite 或 DSi 首頁。
-- **騰出更多遊戲畫面**
-  收合數字鍵，或在暫停選單中隱藏 2G 狀態列。正方形螢幕的掌機會自動隱藏傳統手機選單的虛擬鍵盤。
-- **移動螢幕按鍵**
-  在 **Settings → Screen & keypad** 分別調整直向與橫向的按鍵位置和大小。不透明度為 0% 時仍可觸控。
-- **設定實體按鍵**
-  在 **Settings → Key mapping** 將控制器或鍵盤上的按鍵對應到手機按鍵。可以共用設定，也能為單一遊戲設定。[掌機與控制器指南](../../docs/HANDHELDS.md#english)
+<p align="center">
+  <a href="../../assets/screenshots/v123-appearance.png"><img src="../../assets/screenshots/v123-appearance.png" width="32%" alt="手機模式與亮度設定"></a>
+  <a href="../../assets/screenshots/v123-phone.png"><img src="../../assets/screenshots/v123-phone.png" width="32%" alt="Anyplay 待機畫面與數字鍵盤"></a>
+  <a href="../../assets/screenshots/v123-keypad.png"><img src="../../assets/screenshots/v123-keypad.png" width="32%" alt="附有虛擬十字鍵的 2G 選單"></a>
+</p>
 
-可以在 **Settings** 分別調整觸控按鍵回饋與遊戲中的震動。
+點選數字鍵上方的按鈕即可收合鍵盤。在正方形螢幕的掌機上開啟手機選單時，虛擬鍵盤會自動隱藏。
 
-## 保留遊戲進度
+<details>
+<summary>查看 6 種手機主題和 3 種電信業者遊戲庫</summary>
 
-先在遊戲內存檔，再依正常步驟結束遊戲。更新時 **請勿解除安裝應用程式**，直接從 Google Play 更新即可。更換裝置前，長按遊戲並匯出 `.wipixsave` 備份，與原本的遊戲檔案一起保存。你也可以在設定中指定自動備份資料夾。使用虛擬號碼的 KTF 遊戲若採用新版備份格式，請以 0.1.122 以上版本還原。
+<p align="center">
+  <a href="../../assets/screenshots/v123-menu.png"><img src="../../assets/screenshots/v123-menu.png" width="32%" alt="Anyplay Color 圖示選單"></a>
+  <a href="../../assets/screenshots/v123-anyplay-black.png"><img src="../../assets/screenshots/v123-anyplay-black.png" width="32%" alt="Anyplay Black GUI 土星桌布"></a>
+  <a href="../../assets/screenshots/v123-wyon-chocolate.png"><img src="../../assets/screenshots/v123-wyon-chocolate.png" width="32%" alt="顯示紅色選取框的 WYON Chocolate 選單"></a>
+</p>
 
-## 遇到問題時
+<p align="center">
+  <a href="../../assets/screenshots/v123-wyon-lollipop.png"><img src="../../assets/screenshots/v123-wyon-lollipop.png" width="32%" alt="WYON Lollipop 待機畫面"></a>
+  <a href="../../assets/screenshots/v123-fly.png"><img src="../../assets/screenshots/v123-fly.png" width="32%" alt="FLY Sky 清單選單"></a>
+  <a href="../../assets/screenshots/v123-fever.png"><img src="../../assets/screenshots/v123-fever.png" width="32%" alt="FEVER Classic 飛機桌布"></a>
+</p>
 
-- **首次啟動後遊戲自動關閉** 如果遊戲提示重新啟動手機後自動關閉，請先回到遊戲庫，再開啟一次同一款遊戲。
-- **停在連線畫面**　遊戲可能正在等待已停止營運的伺服器。若已啟用模擬連線，請結束遊戲，在遊戲庫中長按遊戲並選取 **Start once without simulation**。若需透過原伺服器驗證、購買或下載額外內容，可能無法繼續。
-- **按鍵反應與預期不同**　在 **Key mapping** 測試按鍵，並確認遊戲是否使用專屬設定。
-- **回報問題**　請提供裝置型號、Android 與 WIPI-X 版本、遊戲版本及重現步驟。回報內容會公開，請勿上傳個人資料、遊戲檔案、存檔或私人連結。請遮住螢幕截圖中的遊戲名稱、圖示與遊玩畫面。
+<p align="center">
+  <a href="../../assets/screenshots/v123-entry.png"><img src="../../assets/screenshots/v123-entry.png" width="32%" alt="WATE wPlayon 遊戲庫"></a>
+  <a href="../../assets/screenshots/v123-magic.png"><img src="../../assets/screenshots/v123-magic.png" width="32%" alt="magic Multi-Box 遊戲庫"></a>
+  <a href="../../assets/screenshots/v123-ez-x.png"><img src="../../assets/screenshots/v123-ez-x.png" width="32%" alt="ez-X OX 遊戲庫"></a>
+</p>
+
+</details>
+
+## 調整螢幕按鍵與控制器對應
+
+在 **Settings → Screen & keypad → Move & resize** 移動按鍵或調整大小。橫向和直向的配置分開儲存。即使不透明度為 0%，觸控原本的按鍵位置仍然有效。
+
+在 **Settings → Key mapping** 設定控制器或鍵盤。選取 **Test keys**，按十字鍵的右鍵，即可看到遊戲收到的是哪個手機按鍵。
+
+<p align="center">
+  <a href="../../assets/screenshots/v123-move.png"><img src="../../assets/screenshots/v123-move.png" width="32%" alt="選取數字鍵 5 的配置編輯器"></a>
+  <a href="../../assets/screenshots/v123-keymap.png"><img src="../../assets/screenshots/v123-keymap.png" width="32%" alt="控制器共用預設"></a>
+  <a href="../../assets/screenshots/v123-test.png"><img src="../../assets/screenshots/v123-test.png" width="32%" alt="按下十字鍵右鍵後的測試結果"></a>
+</p>
+
+[掌機與控制器設定](../../docs/HANDHELDS.md#english)
+
+## 換機前移轉存檔
+
+在遊戲內存檔並離開，長按遊戲庫中的遊戲，匯出 `.wipixsave` 備份檔。將備份檔和原本的遊戲檔案一起移到新裝置。也可以在設定中指定自動備份資料夾。
+
+使用虛擬門號的 KTF 遊戲需要 0.1.122 以上版本才能還原新備份。請直接透過 Google Play 更新，保留已安裝的應用程式。
+
+## 遊戲無法啟動時
+
+如果第一次執行時提示要重新啟動手機，接著遊戲便關閉，請從遊戲庫再開啟同一款遊戲。
+
+開啟 **Simulate a network connection** 後卡在連線畫面時，請先離開遊戲，再從遊戲庫長按遊戲，選擇 **Start once without simulation**。如果遊戲需要透過已停止服務的伺服器驗證身分、購買或下載內容，可能無法繼續。
+
+## 回報問題
+
+請附上裝置型號、Android 和 WIPI-X 版本、遊戲版本，以及出現問題前的操作步驟。回報內容會公開顯示。請勿上傳個人資訊、遊戲原檔或存檔，截圖中請遮住遊戲名稱、圖示與遊玩畫面。
 
 [回報問題](https://github.com/hun99999/wipi-x-releases/issues/new?template=bug_report.yml) · [按鍵與裝置問題](https://github.com/hun99999/wipi-x-releases/issues/new?template=controller_report.yml) · [提出支援需求或投票](https://github.com/hun99999/wipi-x-releases/issues/new?template=game_request.yml) · [其他協助](../../SUPPORT.md)
 
-官方僅透過 Google Play 提供安裝與更新。應用程式內的更新通知也會使用本儲存庫的[版本紀錄](https://github.com/hun99999/wipi-x-releases/releases)。支援的 ABI 為 `arm64-v8a`、`armeabi-v7a` 與 `x86_64`。
+<details>
+<summary>支援裝置</summary>
 
-[官方網站](https://wipix.valiostudio.com/) · [關於 WIPI-X](https://wipix.valiostudio.com/en/about/) · [隱私權政策](https://wipix.valiostudio.com/privacy/) · [來信聯絡](mailto:wipix@valiostudio.com)
+搭載 Android 8.0 以上版本的手機、平板電腦和掌機。
+
+`arm64-v8a` · `armeabi-v7a` · `x86_64`
+
+</details>
+
+[更新紀錄](../../docs/UPDATES.md) · [測試版說明](../../docs/TESTING.md#english) · [關於 WIPI-X](https://wipix.valiostudio.com/en/about/)
+
+[官方網站](https://wipix.valiostudio.com/) · [隱私權政策](https://wipix.valiostudio.com/privacy/) · [來信聯絡](mailto:wipix@valiostudio.com)
