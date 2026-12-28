@@ -4,6 +4,32 @@
 
 Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 1.0.2 — 재압축·단독 JAR·이중 ZIP 범용 호환성 강화와 상세 오류 안내
+
+### 한국어
+
+Google Play 정식 배포 · 1.0.2 (126) · 정식 제공 확인일 2026-12-29
+
+- 재압축·리소스 수정 게임, 단독 `.jar`, 이중 `.zip` 외피, CP949 한글 폴더 포장, ZIP64/v45 헤더, 확장자가 바뀐 직접 선택 파일까지 폭넓게 인식하고 실행하도록 가져오기 호환성을 대폭 강화했습니다.
+- 이전 버전에서 보관함에 미확인으로 남았던 KTF·LGT 게임도 자동으로 다시 검사해 실행할 수 있도록 개선했습니다.
+- 암호화·손상·다중 게임·래퍼 추가 파일·묶음 용량 한도 등 불러오기 실패 원인을 구체적으로 안내합니다. 기존 세이브 파일과 통신사 인증 보호 정책은 그대로 유지됩니다.
+
+기존 저장 데이터를 유지하려면 앱을 삭제하지 않고 Google Play에서 업데이트하세요.
+
+[Google Play에서 업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
+### English
+
+Google Play production · 1.0.2 (126) · Availability confirmed 2026-12-29 KST
+
+- Broadened archive compatibility for repacked and resource-modified games, standalone `.jar` files, double-wrapped `.zip` archives, CP949 Korean folders, ZIP64/v45 headers, and directly selected files with renamed extensions.
+- Automatically re-verifies previously unclassified KTF and LGT packages already in your library.
+- Added clearer import failure diagnostics (encrypted archives, damaged files, multiple games, batch limits) while preserving existing save files and carrier-certificate protections.
+
+To keep your saves, update through Google Play without uninstalling the app.
+
+[Update on Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
 ## WIPI-X 1.0.1 — 제노니아 등 LGT 이어하기·로딩 멈춤 긴급 수정과 오디오·프레임 안정화
 
 ### 한국어

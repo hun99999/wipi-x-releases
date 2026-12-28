@@ -4,7 +4,7 @@
 
 WIPI-X runs Korean KTF, LGT and SKT feature phone games and Java games (J2ME MIDP) on Android. Your games and saves stay on your device.
 
-[**Install on Google Play**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.1 (125) release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.1)
+[**Install on Google Play**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.2 (126) release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.2)
 
 <p align="center">
   <a href="../../assets/screenshots/v123-forest.png"><img src="../../assets/screenshots/v123-forest.png" width="32%" alt="A forest courier collecting letters with the standard keypad"></a>

@@ -1,8 +1,8 @@
 # WIPI-X 시작 안내
 
-[프로젝트 홈](../README.md) · [1.0.1 출시 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.1) · [테스터 안내](TESTING.md) · [설치](https://wipix.valiostudio.com/ko/download/)
+[프로젝트 홈](../README.md) · [1.0.2 출시 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.2) · [테스터 안내](TESTING.md) · [설치](https://wipix.valiostudio.com/ko/download/)
 
-## WIPI-X 1.0.1 (125) 시작하기
+## WIPI-X 1.0.2 (126) 시작하기
 
 1. Android 8.0 이상 기기에서 [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)를 통해 WIPI-X를 설치하거나 업데이트합니다. 구판 테스트 앱을 쓰고 있었다면 업데이트 전에 게임 안에서 저장을 마치고 **저장 파일 내보내기**로 백업한 뒤 기존 앱 위에 덮어써 업데이트하세요.
 2. 이용 권한이 있는 KTF·LGT·SKT 피처폰 게임 또는 자바(J2ME) 게임 파일(`.zip`, `.jar`, `.wipix`)을 기기에 준비합니다. 개별 게임 `.zip` 파일은 압축을 풀지 않고 그대로 사용합니다.
@@ -21,7 +21,7 @@
 
 ## Quick start in English
 
-### Getting started with WIPI-X 1.0.1 (125)
+### Getting started with WIPI-X 1.0.2 (126)
 
 1. Install or update WIPI-X from [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) on Android 8.0 or later. If updating from an older test build, save inside the game, export your backup first, and install over the existing app.
 2. Prepare KTF, LGT, SKT feature phone, or J2ME game files (`.zip`, `.jar`, or `.wipix`) that you have permission to use. Keep each single-game `.zip` file intact without extracting it.
