@@ -2,9 +2,9 @@
 
 **한국어** · [English](docs/readme/en.md) · [日本語](docs/readme/ja.md) · [简体](docs/readme/zh-CN.md) · [繁體](docs/readme/zh-TW.md)
 
-KTF·LGT·SKT 피처폰 게임과 자바 게임(J2ME MIDP)을 실행하는 안드로이드용 에뮬레이터입니다.
+KTF·LGT·SKT 피처폰 게임과 자바 게임(J2ME MIDP)을 안드로이드에서 실행할 수 있습니다.
 
-[**Google Play에서 설치**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [0.1.123 출시 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.123)
+[**Google Play에서 설치**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.0 (124) 변경점](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.0)
 
 <p align="center">
   <a href="assets/screenshots/v123-forest.png"><img src="assets/screenshots/v123-forest.png" width="32%" alt="세로 기본 키패드로 숲길에서 편지를 모은 장면"></a>
@@ -16,15 +16,27 @@ KTF·LGT·SKT 피처폰 게임과 자바 게임(J2ME MIDP)을 실행하는 안�
 
 ## 게임 추가하기
 
-**파일 넣기**를 눌러 가지고 있는 `.zip`, `.jar`, `.wipix` 파일을 여세요. 한 게임이 담긴 ZIP은 압축을 풀 필요가 없습니다.
+**파일 넣기**에서 가지고 있는 `.zip`, `.jar`, `.wipix` 파일을 고르세요. 게임 하나가 담긴 ZIP은 그대로 열 수 있습니다. `.jad`와 `.jar`가 한 쌍이면 같은 폴더에서 두 파일을 함께 선택하세요.
 
-게임이 하나라도 있으면 **추가**에서 폴더째 가져올 수 있습니다. 게임을 누르면 실행되고, 길게 누르면 **게임 정보**를 열 수 있습니다.
+**게임 추가**에서 폴더째 가져올 수도 있습니다. 게임을 누르면 실행되고, 길게 누르면 **게임 정보**를 열 수 있습니다.
 
 [처음 사용하기](docs/GETTING_STARTED.md) · [호환성 안내](docs/COMPATIBILITY.md) · [게임 카탈로그](https://wipix.valiostudio.com/ko/games/) · [레트로북 공략](https://retrobook.valiostudio.com/)
 
 <p align="center">
   <a href="assets/screenshots/v123-library-titles.png"><img src="assets/screenshots/v123-library-titles.png" width="49%" alt="세 게임과 두 즐겨찾기가 있는 게임함"></a>
   <a href="assets/screenshots/v123-reef.png"><img src="assets/screenshots/v123-reef.png" width="49%" alt="정사각형 게임기에서 잠수정을 움직여 보석을 모으는 모습"></a>
+</p>
+
+## 1.0.0 — 전체 화면과 사진첩
+
+가로와 세로 모두 전체 화면에서 상태 표시줄과 내비게이션 바가 자동으로 숨겨집니다. **일시정지 → 스크린샷**을 누르면 키패드를 뺀 게임 화면만 PNG로 저장됩니다.
+
+**게임 정보 → 내가 찍은 사진첩**에서 사진을 눌러 확대하거나 줄이세요. **플레이 시간**에서 날짜를 누르면 그날 게임별로 얼마나 플레이했는지 볼 수 있습니다. **키 매핑 → 전체 키**에서는 각 키에 연결된 패드 버튼을 확인할 수 있습니다.
+
+<p align="center">
+  <a href="assets/screenshots/game-detail.png"><img src="assets/screenshots/game-detail.png" width="32%" alt="게임 정보에서 여는 저장 백업, 사진첩과 플레이 시간"></a>
+  <a href="assets/screenshots/photo-album.png"><img src="assets/screenshots/photo-album.png" width="32%" alt="내가 찍은 사진첩에서 연 노을 속 비행 장면"></a>
+  <a href="assets/screenshots/all-keys-guide.png"><img src="assets/screenshots/all-keys-guide.png" width="32%" alt="전체 키 목록에서 A 버튼, 십자키 가운데, Enter가 연결된 확인 키를 선택한 모습"></a>
 </p>
 
 ## 버튼 배치와 키 매핑
@@ -49,22 +61,39 @@ KTF·LGT·SKT 피처폰 게임과 자바 게임(J2ME MIDP)을 실행하는 안�
 
 </details>
 
+휴대용 게임기에서는 십자키나 왼쪽 스틱으로 게임함의 파란 테두리를 옮기세요. **A**를 짧게 누르면 게임이 열리고, 길게 누르면 옵션이 나옵니다. 사진첩에서는 좌우로 사진을 넘기고 **A**로 확대하거나 줄이세요.
+
+<p align="center">
+  <a href="assets/screenshots/rg-dpad-cursor.png"><img src="assets/screenshots/rg-dpad-cursor.png" width="32%" alt="격자에서 금색 즐겨찾기 카트리지를 가리키는 선택 커서"></a>
+  <a href="assets/screenshots/rg-list-cursor.png"><img src="assets/screenshots/rg-list-cursor.png" width="32%" alt="십자키로 선택한 목록의 두 번째 게임"></a>
+  <a href="assets/screenshots/rg-photo-album.png"><img src="assets/screenshots/rg-photo-album.png" width="32%" alt="레트로 게임기 사진첩의 이전 사진과 다음 사진 버튼"></a>
+</p>
+
+Daijishō, ES-DE, Beacon, Pegasus 같은 외부 런처를 설정하기 전에 WIPI-X 게임함에서 해당 게임을 한 번 실행하세요.
+
 [레트로 게임기와 컨트롤러 설정](docs/HANDHELDS.md)
 
 ## 피처폰 메뉴로 바꾸기
 
-**설정 → 앱 외관 → 2G 피처폰 화면 켜기**를 선택하세요. **제조사 OS**에서 폰의 디자인을, **통신사 포털**에서 게임함을 고를 수 있습니다.
+**설정 → 앱 외관 → 2G 피처폰**을 선택하면 키패드만으로 게임을 찾고 실행할 수 있습니다. **휴대폰 테마**와 **게임함 테마**는 따로 고를 수 있습니다.
+
+**게임 검색 → 자음 숫자 찾기**에서 ‘달빛’의 초성 ㄷ과 ㅂ에 해당하는 `67`을 누르세요. **결과 보기 → 게임함 옵션**에서 게임을 실행하거나 사진첩을 열 수 있습니다. **받은 쪽지함**을 새로고침하면 업데이트 소식을 오프라인에서도 읽을 수 있습니다.
+
+<p align="center">
+  <a href="assets/screenshots/2g-dial-find.png"><img src="assets/screenshots/2g-dial-find.png" width="49%" alt="천지인 자음 숫자 찾기에서 67로 좁힌 결과"></a>
+  <a href="assets/screenshots/2g-options-album.png"><img src="assets/screenshots/2g-options-album.png" width="49%" alt="게임함 옵션의 사진첩과 SHA-256 포함 진단 복사"></a>
+</p>
+
+숫자 키 위의 **키패드 접기**를 누르면 화면이 넓어집니다. 정사각형 레트로 게임기에서는 메뉴를 열 때 키패드가 자동으로 숨겨집니다.
+
+<details>
+<summary>휴대폰 테마 6종과 통신사별 게임함 보기</summary>
 
 <p align="center">
   <a href="assets/screenshots/v123-hill.png"><img src="assets/screenshots/v123-hill.png" width="32%" alt="Anyplay 컬러의 풍차 언덕"></a>
   <a href="assets/screenshots/v123-anyplay-black.png"><img src="assets/screenshots/v123-anyplay-black.png" width="32%" alt="Anyplay 블랙GUI의 토성"></a>
   <a href="assets/screenshots/v123-chocolate-night.png"><img src="assets/screenshots/v123-chocolate-night.png" width="32%" alt="WYON 초콜릿의 야경"></a>
 </p>
-
-숫자 키 위의 **키패드 접기**를 누르면 화면이 넓어집니다. 정사각형 레트로 게임기에서는 메뉴를 열 때 키패드가 자동으로 숨겨집니다.
-
-<details>
-<summary>나머지 테마 3종과 통신사별 게임함 보기</summary>
 
 <p align="center">
   <a href="assets/screenshots/v123-lollipop-hills.png"><img src="assets/screenshots/v123-lollipop-hills.png" width="32%" alt="WYON 롤리팝의 토끼와 무지개"></a>
@@ -82,12 +111,7 @@ KTF·LGT·SKT 피처폰 게임과 자바 게임(J2ME MIDP)을 실행하는 안�
 
 ## 기기를 바꿀 때
 
-게임 안에서 저장하고 종료한 뒤 게임함에서 게임을 길게 누르세요. **저장 백업**으로 내보낸 `.wipixsave`와 원래 게임 파일을 새 기기에 함께 옮기면 됩니다. 자주 백업한다면 설정에서 자동 백업 폴더를 지정하세요.
-
-<p align="center">
-  <a href="assets/screenshots/v123-night-library.png"><img src="assets/screenshots/v123-night-library.png" width="49%" alt="실행 중인 게임과 두 즐겨찾기가 있는 야간 게임함"></a>
-  <a href="assets/screenshots/v123-forest-info.png"><img src="assets/screenshots/v123-forest-info.png" width="49%" alt="숲길 우체국의 게임 정보와 저장 백업 버튼"></a>
-</p>
+게임 안에서 저장하고 종료한 뒤 **게임 정보 → 게임 저장 백업**에서 `.wipixsave` 파일을 내보내세요. 원래 게임 파일과 백업을 함께 옮기고 같은 판본에서 복원하세요. **설정 → 게임 저장 자동 백업**에서 백업 폴더도 지정할 수 있습니다.
 
 가상 번호를 사용하는 KTF 게임의 새 백업은 0.1.122 이상에서 복원하세요. 업데이트할 때는 기존 앱을 지우지 말고 Google Play에서 바로 업데이트하세요.
 
@@ -95,9 +119,11 @@ KTF·LGT·SKT 피처폰 게임과 자바 게임(J2ME MIDP)을 실행하는 안�
 
 첫 실행에서 휴대폰을 다시 시작하라는 안내가 나온 뒤 게임이 닫히면 게임함에서 같은 게임을 한 번 더 여세요.
 
-**오프라인 통신 모의**를 켠 뒤 접속 화면에서 멈췄다면 게임을 종료하세요. 게임함에서 해당 게임을 길게 누르고 **이번만 통신 모의 끄고 실행**을 선택하세요. 서비스가 끝난 서버에서 인증, 구매, 추가 다운로드를 해야 하는 구간은 진행이 어려울 수 있습니다.
+통신 오류로 막혔다면 **일시정지 → 가상 통신 → 이번만 켜기**를 선택하세요. 재시도가 없는 게임은 실행 전에 **게임 정보**에서 켜세요. 서버가 필요한 로그인·결제·다운로드는 할 수 없습니다. 가상 통신을 켠 회차는 폴더 자동 백업을 건너뛰므로 게임 안에서 저장하세요.
 
 ## 문제 제보
+
+판본을 확인하려면 **게임 정보 → SHA-256 포함 진단 복사**를 사용하세요.
 
 기기 모델, 안드로이드 버전, WIPI-X 버전, 게임 판본과 문제가 생기기 직전의 조작을 알려 주세요. 제보는 공개됩니다. 개인정보와 게임 원본, 저장 파일은 올리지 말고 화면 속 게임 이름과 아이콘, 플레이 장면은 가려 주세요.
 

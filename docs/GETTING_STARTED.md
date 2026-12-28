@@ -1,30 +1,45 @@
 # WIPI-X 시작 안내
 
-[프로젝트 홈](../README.md) · [테스트 참여 안내](TESTING.md) · [앱 출시 안내](https://wipix.valiostudio.com/ko/download/)
+[프로젝트 홈](../README.md) · [1.0.0 출시 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.0) · [테스터 안내](TESTING.md) · [설치](https://wipix.valiostudio.com/ko/download/)
 
-## 독립 엔진 0.1.123
+## WIPI-X 1.0.0 (124) 시작하기
 
 1. Android 8.0 이상 기기에서 [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)를 통해 WIPI-X를 설치하거나 업데이트합니다. 구판 테스트 앱을 쓰고 있었다면 업데이트 전에 게임 안에서 저장을 마치고 **저장 파일 내보내기**로 백업한 뒤 기존 앱 위에 덮어써 업데이트하세요.
 2. 이용 권한이 있는 KTF·LGT·SKT 피처폰 게임 또는 자바(J2ME) 게임 파일(`.zip`, `.jar`, `.wipix`)을 기기에 준비합니다. 개별 게임 `.zip` 파일은 압축을 풀지 않고 그대로 사용합니다.
-3. 빈 게임함의 **파일 넣기** 또는 **추가 → 파일 선택 / 폴더 선택**으로 게임을 가져옵니다. 게임함 상단의 플랫폼 필터(`전체 / KTF / LGT / SKT / J2ME / WIPI`)로 플랫폼별로 모아볼 수 있습니다.
-4. 기본 화면은 DS Lite·DSi 스타일이며, 원하면 **설정 → 앱 외관**에서 **2G 피처폰 화면**을 켜고 제조사 테마·통신사 포털·인게임 2G 상태바를 선택할 수 있습니다. 메뉴에서 언제든 DS Lite·DSi 화면으로 복귀할 수 있습니다.
-5. 게임함에서 게임을 누르면 실행됩니다. 게임에서 단말기를 재시작하라고 안내한 뒤 닫히면 게임함에서 같은 게임을 한 번 더 열어 보세요.
-6. 게임을 실행한 뒤 세로·가로 키패드 배치를 고르거나 키 위치·크기·불투명도를 조절하세요. 불투명도를 `0%`로 낮춰도 키가 있던 위치를 눌러 입력할 수 있습니다.
-7. 기기를 바꾸거나 앱을 지우기 전에 게임을 길게 눌러 **저장 백업**(`.wipixsave`)으로 진행 기록을 내보내 두세요. 자동 백업을 원하면 설정에서 **게임 저장 자동 백업**을 켜고 폴더를 선택하세요.
-8. 가상 번호를 사용하는 KTF 게임의 새 백업은 0.1.122 이상에서 복원하세요.
+3. **파일 넣기** 또는 **게임 추가**를 누르세요. `.jad`와 `.jar`가 한 쌍이면 같은 저장소의 한 폴더에서 원하는 판본의 두 파일을 함께 선택하세요.
+4. 게임함 상단에서 플랫폼을 고르고 게임을 눌러 실행하세요. 단말기를 재시작하라는 안내 뒤에 게임이 닫히면 같은 게임을 한 번 더 여세요.
+5. 가로·세로 전체 화면에서는 상태 표시줄과 내비게이션 바가 자동으로 숨겨집니다. 키패드 배치는 방향별로 저장됩니다. 키 불투명도를 `0%`로 낮춰도 원래 위치를 누르면 입력됩니다.
+6. 게임 안에서 저장하고 종료한 뒤 게임을 길게 눌러 **게임 정보 → 게임 저장 백업**에서 `.wipixsave`를 내보내세요. 같은 판본에서 복원하세요. 가상 번호를 쓰는 KTF 게임의 새 백업은 0.1.122 이상이 필요합니다.
+
+### 게임 찾기와 플레이 기록
+
+- **설정 → 앱 외관**에서 기본 DS Lite·DSi 화면과 **2G 피처폰** 중 하나를 선택하세요. 2G 모드에서는 키패드로 **게임 검색 → 자음 숫자 찾기**를 열고 ‘달빛’의 초성 ㄷ과 ㅂ에 맞춰 `67`을 입력해 보세요. **받은 쪽지함**을 새로고침하면 업데이트 소식을 오프라인에서도 읽을 수 있습니다.
+- **일시정지 → 스크린샷**으로 게임 화면만 PNG로 저장하세요. **게임 정보 → 내가 찍은 사진첩**에서 사진을 누르면 확대하거나 줄일 수 있습니다. **플레이 시간**에서 날짜를 누르면 그날의 게임별 기록이 열립니다.
+- **휴대용 게임기**에서는 십자키로 게임을 고르고 **A**를 짧게 눌러 실행하거나 길게 눌러 옵션을 여세요. [패드 설정과 외부 런처 연동](HANDHELDS.md)
+
+**설정 → 게임 저장 자동 백업**에서 백업 폴더를 선택할 수 있습니다. 가상 통신을 한 번이라도 켠 회차에는 폴더 자동 백업을 건너뜁니다. 이때도 게임 안에서 저장한 뒤 직접 백업할 수 있습니다.
 
 ## Quick start in English
 
-### Getting started with 0.1.123
+### Getting started with WIPI-X 1.0.0 (124)
 
 1. Install or update WIPI-X from [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) on Android 8.0 or later. If updating from an older test build, save inside the game, export your backup first, and install over the existing app.
 2. Prepare KTF, LGT, SKT feature phone, or J2ME game files (`.zip`, `.jar`, or `.wipix`) that you have permission to use. Keep each single-game `.zip` file intact without extracting it.
-3. Use **Add a file** or **Add → Choose file / Choose folder** to import games, and use the platform tabs (`All / KTF / LGT / SKT / J2ME / WIPI`) to filter your library.
-4. DS Lite / DSi remains the default home. You can opt in to the **2G feature-phone UI** under **Settings → App appearance** to pick a manufacturer theme, carrier-style portal, and in-game 2G status bar mode, and switch back anytime from the menu.
-5. Tap a game in the library to play. If the game asks you to restart the phone and then closes, try opening the same game again from the library.
-6. Pick a portrait or landscape keypad layout and adjust key position, size, or opacity as needed. Even at `0%` opacity, invisible keys remain touchable.
-7. Long-press a game to export a `.wipixsave` backup before switching devices or uninstalling the app, or turn on **Automatic save backups** in Settings.
-8. Use version 0.1.122 or later to restore new KTF backups that use a virtual number.
+3. Choose **Add a file** or **Add games**. If your game has a matching `.jad` and `.jar`, select both files for your edition together from the same folder and storage provider.
+4. Filter the library by platform and tap a game to play. If the game asks you to restart the phone and then closes, open it again from the library.
+5. Fullscreen hides the status and navigation bars in portrait and landscape. Each orientation has its own keypad layout. Even at `0%` opacity, you can still tap the keys.
+6. Save in the game and exit. Press and hold the game, then choose **Game details → Save backup** to export a `.wipixsave` file. Restore it on the same edition. New KTF backups that use a virtual number require version 0.1.122 or later.
+
+### Finding games and revisiting a session
+
+- Under **Settings → App appearance**, switch between the default DS Lite / DSi layouts and **2G feature phone**. Use the keypad to open **Find game → Consonant Dial Find**. Enter `67` for 달빛 (ㄷ and ㅂ) or `4263` for GAME. Refresh the inbox to read update notes offline.
+- Choose **Screenshot** in the pause menu to save the game screen as a PNG without the keypad. Open **Game details → My screenshots** and tap a photo to zoom in or out. In **Play time**, select a date to see that day’s play log.
+- On a **handheld**, use the D-pad to select a game. Press **A** to play or hold it for options. [Controllers and external launchers](HANDHELDS.md#english)
+
+Pick a folder under **Settings → Automatic save backup**. Enabling the virtual network skips the automatic folder backup for that session. You can still save in the game and export a backup manually.
+
+<details>
+<summary>구판 0.1.97 사용 안내 · Instructions for 0.1.97</summary>
 
 ## 독립 엔진 0.1.97
 
@@ -39,10 +54,12 @@ If you use the old app, save in the game, exit normally and export the save by l
 
 On Android 8.0 or later, open **Games → Add → Choose file** and select the ZIP for one game you have the right to use. Keep the ZIP intact. Select it in your library and choose **Play game**. Pick a keypad layout and move or resize individual keys as needed. In 0.1.97, setting overlay opacity to 0% hides the keys. Tapping a hidden key still sends its input.
 
-<details>
-<summary>구판 0.1.35 사용 안내 · Instructions for the previous version</summary>
+</details>
 
-이 문서는 0.1.35 테스트 앱의 사용 흐름을 설명합니다. **0.1.35 (Alpha)**는 심사 요청을 완료했으며 Play 제공을 기다리고 있습니다. 현재 제공이 확인된 버전은 **0.1.33**입니다. Android 8.0 이상이 필요하며, 앱 설치와 업데이트는 Google Play에서 제공합니다. [테스트 참여 안내](TESTING.md)에 따라 그룹 가입과 Play 테스트 참여를 마친 뒤 설치하세요.
+<details>
+<summary>구판 0.1.35 사용 안내 · Instructions for 0.1.35</summary>
+
+이 안내는 **0.1.35 (Alpha)** 심사를 요청하고 Play 제공을 기다리던 시점에 작성했습니다. 당시 제공이 확인된 버전은 **0.1.33**입니다. Android 8.0 이상이 필요하며, 앱 설치와 업데이트는 Google Play에서 제공합니다. [테스트 참여 안내](TESTING.md)에 따라 그룹 가입과 Play 테스트 참여를 마친 뒤 설치하세요.
 
 ## 게임 가져오기
 
@@ -106,7 +123,7 @@ On Android 8.0 or later, open **Games → Add → Choose file** and select the Z
 
 ## Quick start in English for 0.1.35
 
-This guide describes 0.1.35 (Alpha). **0.1.35 (Alpha)** has been submitted for review and is awaiting Play availability. **0.1.33** is currently confirmed available. Follow the [testing guide](TESTING.md#english), join the testers group, opt in, and install through Google Play. Android 8.0 or later is required.
+This guide was written while **0.1.35 (Alpha)** was awaiting review and **0.1.33** was available on Google Play. Follow the [testing guide](TESTING.md#english), join the testers group, opt in, and install through Google Play. Android 8.0 or later is required.
 
 The compatibility corrections apply during execution, so existing game ZIPs do not need to be downloaded again. Support status depends on the exact file and carrier edition.
 

@@ -4,6 +4,34 @@
 
 Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 1.0.0 — 전체 화면·2G 피처폰 전면 개편과 사진첩·휴대용 게임기 조작
+
+### 한국어
+
+Google Play 정식 배포 · 1.0.0 (124) · 정식 제공 확인일 2026-12-28
+
+- 가로·세로 전체 화면(상태 표시줄·내비게이션 바 자동 숨김)과 Android 15~17 카메라 컷아웃 베젤 대응을 적용했습니다.
+- 2G 피처폰 화면을 전면 개편했습니다. 부팅·포털 단계 연출, 키패드 단독 조작, 자음 숫자 찾기, 대기화면 내 한 줄, 80바이트 받은 쪽지함(업데이트 새로고침·오프라인 열람)을 지원합니다. 기존 DS Lite·DSi 화면도 그대로 사용할 수 있습니다.
+- 내가 찍은 사진첩(원본 PNG·돋보기 확대), 날짜별 플레이 기록, 키 매핑 실시간 패드 안내, 휴대용 레트로 게임기 십자키 보관함 커서, 외부 런처(Daijishō·ES-DE·Beacon·Pegasus) 실행을 추가했습니다.
+- 천지인 등 한글 입력, KTF·LGT `.jad`+`.jar` 판본 인식, 짧은 효과음 재생 안정성, 문제 제보용 SHA-256 포함 진단 복사를 개선했습니다.
+
+기존 저장 데이터를 유지하려면 앱을 삭제하지 않고 Google Play에서 업데이트하세요.
+
+[Google Play에서 업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
+### English
+
+Google Play production · 1.0.0 (124) · Availability confirmed 2026-12-28 KST
+
+- Added portrait and landscape fullscreen (auto-hiding status and navigation bars) with Android 15–17 cutout bezel handling.
+- Rebuilt the optional 2G feature-phone UI with stepped startup/portal screens, full keypad-only navigation, consonant digit search, an idle-screen note, and an offline 80-byte release-notes inbox. The default DS Lite / DSi layouts remain unchanged.
+- Added Photo Album (raw PNG with zoom), daily play log, live gamepad key-mapping guide, handheld D-pad library cursor, and external launcher integration (Daijishō, ES-DE, Beacon, Pegasus).
+- Improved Korean text input, KTF/LGT `.jad`+`.jar` edition handling, short audio playback stability, and SHA-256 diagnostic copy.
+
+To keep your saves, update through Google Play without uninstalling the app.
+
+[Update on Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
 ## WIPI-X 0.1.123 — 2G 피처폰 테마·포털 게임함과 KTF 상태바 동기화
 
 ### 한국어

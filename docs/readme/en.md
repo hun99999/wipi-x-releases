@@ -4,7 +4,7 @@
 
 WIPI-X runs Korean KTF, LGT and SKT feature phone games and Java games (J2ME MIDP) on Android. Your games and saves stay on your device.
 
-[**Install on Google Play**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [v0.1.123](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.123)
+[**Install on Google Play**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.0 (124) release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.0)
 
 <p align="center">
   <a href="../../assets/screenshots/v123-forest.png"><img src="../../assets/screenshots/v123-forest.png" width="32%" alt="A forest courier collecting letters with the standard keypad"></a>
@@ -16,15 +16,27 @@ These three games were made for the screenshots. WIPI-X comes without games.
 
 ## Add a game
 
-Bring your own `.zip`, `.jar` or `.wipix` file. Select **Add a file** in the empty library. If a ZIP contains a single game, open it without extracting it.
+Choose **Add a file** and select your `.zip`, `.jar` or `.wipix` file. Leave single-game ZIPs intact. If your game comes with a `.jad` and a `.jar`, select both files together in the same folder.
 
-Once you have a game in your library, **Add** also lets you pick a folder. Tap a game to play or press and hold it to open **Game details**.
+Use **Add games** to import a folder. Tap a game to play or press and hold it to open **Game details**.
 
 [Getting started](../../docs/GETTING_STARTED.md#quick-start-in-english) · [Compatibility](../../docs/COMPATIBILITY.md#english) · [Game catalogue](https://wipix.valiostudio.com/en/games/) · [RetroBook guides](https://retrobook.valiostudio.com/)
 
 <p align="center">
   <a href="../../assets/screenshots/v123-library-titles.png"><img src="../../assets/screenshots/v123-library-titles.png" width="49%" alt="Library with three games and two favorites"></a>
   <a href="../../assets/screenshots/v123-reef.png"><img src="../../assets/screenshots/v123-reef.png" width="49%" alt="A yellow submarine collecting gems on a square handheld"></a>
+</p>
+
+## Fullscreen and the photo album in 1.0.0
+
+Fullscreen hides the status and navigation bars in both portrait and landscape. Choose **Screenshot** in the pause menu to save the game screen as a PNG without the keypad.
+
+Open **Game details → My screenshots** and tap a photo to zoom in or out. In **Play time**, tap a date to see how long you played each game that day. Open **Key mapping → All keys** to see which controller buttons map to each key.
+
+<p align="center">
+  <a href="../../assets/screenshots/game-detail.png"><img src="../../assets/screenshots/game-detail.png" width="32%" alt="Game details with links to backups, screenshots and play time"></a>
+  <a href="../../assets/screenshots/photo-album.png"><img src="../../assets/screenshots/photo-album.png" width="32%" alt="A sunset flight in My screenshots"></a>
+  <a href="../../assets/screenshots/all-keys-guide.png"><img src="../../assets/screenshots/all-keys-guide.png" width="32%" alt="All keys with OK selected, showing the A button, D-pad center and Enter keys"></a>
 </p>
 
 ## Touch controls and button mapping
@@ -49,22 +61,39 @@ For a controller or keyboard, go to **Settings → Key mapping**. Select **Test 
 
 </details>
 
+On a handheld, move the blue outline in the library with the D-pad or left stick. Press **A** to play or hold it for options. In the album, press left or right to change photos and **A** to zoom in or out.
+
+<p align="center">
+  <a href="../../assets/screenshots/rg-dpad-cursor.png"><img src="../../assets/screenshots/rg-dpad-cursor.png" width="32%" alt="Grid cursor around a gold favorite cartridge"></a>
+  <a href="../../assets/screenshots/rg-list-cursor.png"><img src="../../assets/screenshots/rg-list-cursor.png" width="32%" alt="D-pad selection on the second row in List view"></a>
+  <a href="../../assets/screenshots/rg-photo-album.png"><img src="../../assets/screenshots/rg-photo-album.png" width="32%" alt="Photo viewer with previous and next controls on a handheld"></a>
+</p>
+
+Before setting up an external launcher such as Daijishō, ES-DE, Beacon or Pegasus, run the game once from your WIPI-X library.
+
 [Retro consoles and controllers](../../docs/HANDHELDS.md#english)
 
 ## Switch to a feature phone menu
 
-Go to **Settings → App appearance → Turn on the 2G feature phone shell**. Choose a handset theme and a carrier portal independently. You can pair your favorite phone menu with a different carrier’s library.
+Choose **Settings → App appearance → 2G feature phone** to find and launch games using only the keypad. You can set **Phone theme** and **Library theme** separately.
+
+Open **Find game → Consonant Dial Find**. Enter `67` for the first consonants of 달빛 (ㄷ and ㅂ), or `4263` for GAME. Choose **Results**, then **Library options** to play or open the album. Once you refresh the inbox, you can read the update notes offline.
+
+<p align="center">
+  <a href="../../assets/screenshots/2g-dial-find.png"><img src="../../assets/screenshots/2g-dial-find.png" width="49%" alt="Consonant Dial Find showing a match for 67"></a>
+  <a href="../../assets/screenshots/2g-options-album.png"><img src="../../assets/screenshots/2g-options-album.png" width="49%" alt="Library options with My screenshots and Copy diagnostics with SHA-256"></a>
+</p>
+
+Fold the keypad above the number keys to make more room. On a square retro console, the keypad hides automatically in the phone menus.
+
+<details>
+<summary>See all six phone themes and the three carrier libraries</summary>
 
 <p align="center">
   <a href="../../assets/screenshots/v123-hill.png"><img src="../../assets/screenshots/v123-hill.png" width="32%" alt="Windmill in Anyplay Color"></a>
   <a href="../../assets/screenshots/v123-anyplay-black.png"><img src="../../assets/screenshots/v123-anyplay-black.png" width="32%" alt="Saturn in Anyplay Black GUI"></a>
   <a href="../../assets/screenshots/v123-chocolate-night.png"><img src="../../assets/screenshots/v123-chocolate-night.png" width="32%" alt="City lights in WYON Chocolate"></a>
 </p>
-
-Fold the keypad above the number keys to make more room. On a square retro console, the keypad hides automatically in the phone menus.
-
-<details>
-<summary>See the other three themes and the three carrier libraries</summary>
 
 <p align="center">
   <a href="../../assets/screenshots/v123-lollipop-hills.png"><img src="../../assets/screenshots/v123-lollipop-hills.png" width="32%" alt="A rabbit and rainbow in WYON Lollipop"></a>
@@ -82,12 +111,7 @@ Fold the keypad above the number keys to make more room. On a square retro conso
 
 ## Move your saves to a new device
 
-Save in the game and exit. Press and hold the game in your library to export a `.wipixsave` backup. Transfer the backup and the original game file together. You can also pick a folder for automatic backups in Settings.
-
-<p align="center">
-  <a href="../../assets/screenshots/v123-night-library.png"><img src="../../assets/screenshots/v123-night-library.png" width="49%" alt="Dark library with one game running and two favorites"></a>
-  <a href="../../assets/screenshots/v123-forest-info.png"><img src="../../assets/screenshots/v123-forest-info.png" width="49%" alt="The forest game’s details and save backup button"></a>
-</p>
+Save in the game and exit. Open **Game details → Save backup** to export a `.wipixsave` file. Transfer it with the original game file and restore it on the same edition. You can also pick a folder under **Settings → Automatic save backup**.
 
 Use version 0.1.122 or later to restore new KTF backups that use a virtual phone number. Update through Google Play without uninstalling the app.
 
@@ -95,9 +119,11 @@ Use version 0.1.122 or later to restore new KTF backups that use a virtual phone
 
 If the game asks you to restart your phone and then closes, open the same game again from your library.
 
-If it gets stuck connecting while **Simulate a network connection** is on, exit the game. Press and hold it in your library and select **Start once without simulation**. Some games still need their original servers for sign-in, purchases or downloads.
+If a connection check blocks play, choose **Virtual network → Turn on once** in the pause menu. For games that never retry, enable it in **Game details** before starting. Sign-in, purchases and downloads still need the original server. Turning on the virtual network skips the automatic folder backup for that session. You can still save in the game.
 
 ## Report a problem
+
+To identify the edition, open **Game details → Copy diagnostics with SHA-256**.
 
 Include the device model, Android and WIPI-X versions, game edition and the steps that triggered the problem. Reports are public. Keep personal details, game files and saves private. Hide game titles, icons and gameplay in screenshots.
 

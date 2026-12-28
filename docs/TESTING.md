@@ -2,9 +2,10 @@
 
 [프로젝트 홈](../README.md) · [릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases) · [처음 사용하기](GETTING_STARTED.md)
 
-정식 버전은 테스트에 가입하지 않아도 [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 설치할 수 있습니다. 현재 제공 버전은 [0.1.123](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.123)입니다. 아래 절차는 대한민국 비공개 테스트에만 해당합니다.
+정식판 [WIPI-X 1.0.0 (124)](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.0)은 테스트에 가입하지 않아도 [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 설치할 수 있습니다. 기존 사용자는 게임 안에서 저장하고 종료한 뒤 앱을 삭제하지 말고 업데이트하세요.
 
-**WIPI-X 0.1.95 (빌드 95) · 비공개 테스트 Alpha**
+<details>
+<summary>이전 테스트 · 대한민국 Alpha 0.1.95 (95)</summary>
 
 12월 4일(한국 시간)에 빌드 95를 대한민국 비공개 테스트 심사에 제출했습니다. 같은 날 오후 1시 3분, Play Console에서 선택한 테스터에게 제공 중임을 확인했습니다. 참여 계정에 새 버전이 표시되면 Google Play에서 설치하거나 기존 앱을 업데이트하세요.
 
@@ -26,11 +27,14 @@
 
 문제가 있으면 기기 모델·Android 버전·앱 버전·게임과 통신사·재현 순서를 적어 [GitHub Issues](https://github.com/hun99999/wipi-x-releases/issues/new/choose) 또는 [지원 이메일](mailto:wipix@valiostudio.com)로 알려 주세요. 공개 제보에는 게임 원본과 저장 파일을 첨부하지 말고, 스크린샷의 게임 내용과 개인정보를 가려 주세요.
 
+</details>
+
 ## English
 
-Install the public version directly from [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) without joining a test. The current release is [0.1.123](https://github.com/hun99999/wipi-x-releases/releases/tag/v0.1.123). The steps below apply only to the closed Alpha in South Korea.
+Install [WIPI-X 1.0.0 (124)](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.0) directly from [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) without joining a test. If you already have the app, save in the game and exit, then update without uninstalling. [Getting started](GETTING_STARTED.md#quick-start-in-english)
 
-**WIPI-X 0.1.95 (build 95) · Closed Alpha test**
+<details>
+<summary>South Korea closed Alpha · 0.1.95 (95)</summary>
 
 The build was submitted for closed testing in South Korea on December 4, 2026. At 13:03 KST that day, Play Console showed it was available to selected testers. When your tester account shows the new version, use Google Play to install or update it.
 
@@ -43,3 +47,5 @@ This closed test is for users aged 18 or older in South Korea.
 Before updating, check your edition against the first-wave list. This closed test covers six specific editions, and some editions that ran on the old engine are still unsupported. Save in the game and exit normally. In the old app, long-press the game in your library and export its save. Keep the backup with the matching game file. When 0.1.95 appears in Google Play, install it over the existing app. New users need Android 8.0 or later and game files they have the right to use. [First-wave editions and tested gameplay](https://wipix.valiostudio.com/en/#first-release)
 
 The testers group and Google Play opt-in are separate steps. If the app does not appear, check that you completed both with the same account. [Official testing page](https://wipix.valiostudio.com/en/download/) · [Support](../SUPPORT.md)
+
+</details>
