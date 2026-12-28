@@ -4,7 +4,7 @@
 
 WIPI-X は韓国の KTF・LGT・SKT 向け携帯電話ゲームと Java ゲーム（J2ME MIDP）を Android で遊べるエミュレーターです。ゲームとセーブデータは端末に保存されます。
 
-[**Google Play で入手**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.0 (124) 変更点](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.0)
+[**Google Play で入手**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.1 (125) 変更点](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.1)
 
 <p align="center">
   <a href="../../assets/screenshots/v123-forest.png"><img src="../../assets/screenshots/v123-forest.png" width="32%" alt="縦画面の標準キーで森の手紙を集める場面"></a>

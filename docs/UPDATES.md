@@ -4,6 +4,32 @@
 
 Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 1.0.1 — 제노니아 등 LGT 이어하기·로딩 멈춤 긴급 수정과 오디오·프레임 안정화
+
+### 한국어
+
+Google Play 정식 배포 · 1.0.1 (125) · 정식 제공 확인일 2026-12-28
+
+- 제노니아 1·2·3을 포함한 일부 LGT 게임에서 이어하기 또는 로딩 중 화면이 멈추던 1.0.0 회귀 오류를 수정했습니다. 기존 세이브 파일은 손상되지 않았으며 업데이트 후 그대로 이어할 수 있습니다.
+- 고부하 게임의 오디오 끊김(언더런)과 저사양 기기 프레임 저하를 개선했습니다.
+- ZooTycoon2(240×320) 실행 지원을 추가했습니다.
+
+기존 저장 데이터를 유지하려면 앱을 삭제하지 않고 Google Play에서 업데이트하세요.
+
+[Google Play에서 업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
+### English
+
+Google Play production · 1.0.1 (125) · Availability confirmed 2026-12-28 KST
+
+- Fixed a 1.0.0 regression that caused loading or continue-save freezes in Zenonia 1–3 and other LGT titles. Existing save files remain intact and resume normally after updating.
+- Improved audio stability (eliminating underruns) and frame pacing on heavy titles and low-end devices.
+- Enabled support for ZooTycoon2 (240×320).
+
+To keep your saves, update through Google Play without uninstalling the app.
+
+[Update on Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
 ## WIPI-X 1.0.0 — 전체 화면·2G 피처폰 전면 개편과 사진첩·휴대용 게임기 조작
 
 ### 한국어

@@ -4,7 +4,7 @@
 
 WIPI-X 是一款安卓模拟器，可以运行韩国 KTF、LGT、SKT 的功能手机游戏和 Java 游戏（J2ME MIDP）。游戏文件和存档都保存在本机。
 
-[**从 Google Play 安装**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.0 (124) 更新](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.0)
+[**从 Google Play 安装**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.1 (125) 更新](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.1)
 
 <p align="center">
   <a href="../../assets/screenshots/v123-forest.png"><img src="../../assets/screenshots/v123-forest.png" width="32%" alt="使用竖屏标准键盘在森林里收集信件"></a>

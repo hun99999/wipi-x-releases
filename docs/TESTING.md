@@ -2,7 +2,7 @@
 
 [프로젝트 홈](../README.md) · [릴리즈 노트](https://github.com/hun99999/wipi-x-releases/releases) · [처음 사용하기](GETTING_STARTED.md)
 
-정식판 [WIPI-X 1.0.0 (124)](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.0)은 테스트에 가입하지 않아도 [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 설치할 수 있습니다. 기존 사용자는 게임 안에서 저장하고 종료한 뒤 앱을 삭제하지 말고 업데이트하세요.
+정식판 [WIPI-X 1.0.1 (125)](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.1)은 테스트에 가입하지 않아도 [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)에서 설치할 수 있습니다. 기존 사용자는 게임 안에서 저장하고 종료한 뒤 앱을 삭제하지 말고 업데이트하세요.
 
 <details>
 <summary>이전 테스트 · 대한민국 Alpha 0.1.95 (95)</summary>
@@ -31,7 +31,7 @@
 
 ## English
 
-Install [WIPI-X 1.0.0 (124)](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.0) directly from [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) without joining a test. If you already have the app, save in the game and exit, then update without uninstalling. [Getting started](GETTING_STARTED.md#quick-start-in-english)
+Install [WIPI-X 1.0.1 (125)](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.1) directly from [Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) without joining a test. If you already have the app, save in the game and exit, then update without uninstalling. [Getting started](GETTING_STARTED.md#quick-start-in-english)
 
 <details>
 <summary>South Korea closed Alpha · 0.1.95 (95)</summary>
