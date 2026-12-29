@@ -1,143 +1,248 @@
 # WIPI-X
 
-[한국어](../../README.md) · **English** · [日本語](ja.md) · [简体](zh-CN.md) · [繁體](zh-TW.md)
+[한국어](../../README.md) · **English** · [日本語](ja.md) · [简体中文](zh-CN.md) · [繁體中文](zh-TW.md)
 
-WIPI-X runs Korean KTF, LGT and SKT feature phone games and Java games (J2ME MIDP) on Android. Your games and saves stay on your device.
+### An Android emulator for Korean feature phone games
 
-[**Install on Google Play**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.2 (126) release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.2)
+WIPI-X runs WIPI and SKVM games for KTF, LGT and SKT phones, as well as Java games for J2ME MIDP. Import your own legally obtained game files and play offline with a touch keypad or controller. No games are included.
 
-<p align="center">
-  <a href="../../assets/screenshots/v123-forest.png"><img src="../../assets/screenshots/v123-forest.png" width="32%" alt="A forest courier collecting letters with the standard keypad"></a>
-  <a href="../../assets/screenshots/v123-stars.png"><img src="../../assets/screenshots/v123-stars.png" width="32%" alt="A cat collecting stars with a split keypad"></a>
-  <a href="../../assets/screenshots/v123-reef-phone.png"><img src="../../assets/screenshots/v123-reef-phone.png" width="32%" alt="Two gems collected in portrait with the standard keypad"></a>
-</p>
+[**Install on Google Play**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.2 (126) release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.2) · [Official website](https://wipix.valiostudio.com/) · [Compatibility](../../docs/COMPATIBILITY.md) · [Game catalogue](https://wipix.valiostudio.com/en/games/)
 
-These three games were made for the screenshots. WIPI-X comes without games.
-
-## Add a game
-
-Choose **Add a file** and select your `.zip`, `.jar` or `.wipix` file. Leave single-game ZIPs intact. If your game comes with a `.jad` and a `.jar`, select both files together in the same folder.
-
-Use **Add games** to import a folder. Tap a game to play or press and hold it to open **Game details**.
-
-[Getting started](../../docs/GETTING_STARTED.md#quick-start-in-english) · [Compatibility](../../docs/COMPATIBILITY.md#english) · [Game catalogue](https://wipix.valiostudio.com/en/games/) · [RetroBook guides](https://retrobook.valiostudio.com/)
+| Latest release | Runtimes | Interface |
+| :---: | :---: | :---: |
+| **1.0.2 (126)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G feature phone |
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-library-titles.png"><img src="../../assets/screenshots/v123-library-titles.png" width="49%" alt="Library with three games and two favorites"></a>
-  <a href="../../assets/screenshots/v123-reef.png"><img src="../../assets/screenshots/v123-reef.png" width="49%" alt="A yellow submarine collecting gems on a square handheld"></a>
+  <img src="../../assets/screenshots/library-recent.png" width="32%" alt="Last played above four game cartridges">
+  <img src="../../assets/screenshots/playing.png" width="32%" alt="Collecting letters on a forest path with the pink touch keypad">
+  <img src="../../assets/screenshots/sky.png" width="32%" alt="FLY Sky with a dolphin wallpaper, a rounded diamond-shaped D-pad and a circular OK key">
 </p>
 
-## Fullscreen and the photo album in 1.0.0
+## Download
 
-Fullscreen hides the status and navigation bars in both portrait and landscape. Choose **Screenshot** in the pause menu to save the game screen as a PNG without the keypad.
+| Channel | Version | Android and ABIs | Download |
+| --- | --- | --- | --- |
+| Google Play | 1.0.2 (126) | Android 8.0+ · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [Install or update](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
 
-Open **Game details → My screenshots** and tap a photo to zoom in or out. In **Play time**, tap a date to see how long you played each game that day. Open **Key mapping → All keys** to see which controller buttons map to each key.
+You can install WIPI-X on Android phones, tablets and handhelds. To keep your saves, update through Google Play without uninstalling the app.
+
+[Changelog](../../docs/UPDATES.md) · [Earlier test builds](../../docs/TESTING.md#english) · [Getting started](../../docs/GETTING_STARTED.md#quick-start-in-english)
+
+## Your library
+
+Choose **Add a file** to pick files or **Add games** to import a folder. WIPI-X identifies the game format from the contents, so you can start without choosing a runtime.
+
+| Game files | How to import |
+| --- | --- |
+| `.zip` · `.jar` · `.wipix` | Leave single-game ZIPs intact. A standalone JAR works too. |
+| `.jad` + `.jar` | Select the matching pair together from the same folder and storage provider. |
+| `.kdf` · `.lgt` · `.kwf` | Select the file directly. WIPI-X checks the contents even if the extension has changed. |
+
+Version 1.0.2 recognizes repacked games, modified resources, double-wrapped ZIPs, Korean folder names encoded in CP949 and ZIP64/v45 headers. It automatically rechecks previously unidentified KTF and LGT packages in your library. If an import fails, the message identifies problems such as encryption, file damage, multiple games in one ZIP or a batch over the size limit.
+
+- **Last played** shows a thumbnail of your last scene. Switch between grid and list views, search by title or filter by **KTF · LGT · SKT · J2ME · WIPI**. Tap a game to play or press and hold it to add a favorite or open **Game details**.
+- Tap a date in **Play time** to open the **Daily play diary**. Pick a day on the calendar to see time spent on each game. Tap a game still in your library to return to its details.
+- Open the **photo album** under **Game details → My screenshots**. Use the arrows to browse and tap a photo to zoom in or out. Lossless PNG originals go to `Pictures/WIPI-X/` on Android 10 and later, or the app’s own Pictures folder on earlier versions.
+- Use **Game details → Save backup** to export a `.wipixsave` file or restore one to the same edition. When moving to another device, take the original game file with you.
+- In **Settings → Automatic save backup**, use Android’s folder picker (SAF) to select a folder on the device or SD card. WIPI-X backs up changed saves when you exit normally.
+- Tap **Copy diagnostics with SHA-256** in **Game details** to identify your edition without sending the game file.
 
 <p align="center">
-  <a href="../../assets/screenshots/game-detail.png"><img src="../../assets/screenshots/game-detail.png" width="32%" alt="Game details with links to backups, screenshots and play time"></a>
-  <a href="../../assets/screenshots/photo-album.png"><img src="../../assets/screenshots/photo-album.png" width="32%" alt="A sunset flight in My screenshots"></a>
-  <a href="../../assets/screenshots/all-keys-guide.png"><img src="../../assets/screenshots/all-keys-guide.png" width="32%" alt="All keys with OK selected, showing the A button, D-pad center and Enter keys"></a>
+  <img src="../../assets/screenshots/game-detail.png" width="32%" alt="Game details with links to backups, screenshots and play time">
+  <img src="../../assets/screenshots/photo-album.png" width="32%" alt="A sunset flight in My screenshots">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="Pause menu with Resume at the bottom">
 </p>
 
-## Touch controls and button mapping
-
-Open **Settings → Screen & keypad → Move & resize** to place the keys. Portrait and landscape layouts are saved separately. Choose **Overlay** to adjust keypad opacity. Even at 0%, tapping a hidden key still works.
-
-To play in landscape, open the advanced display options in **Keypad settings** and set the game orientation to **Landscape**.
+On tablets, the last game appears on the left and the library on the right. During play, the pause menu opens between the two sets of keys.
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-reef-wide.png"><img src="../../assets/screenshots/v123-reef-wide.png" width="100%" alt="Directional pad and number keys beside the game in landscape"></a>
+  <img src="../../assets/screenshots/tb-library-recent.png" width="48%" alt="Last played and the game library on a tablet">
+  <img src="../../assets/screenshots/tb-pause-unified.png" width="48%" alt="Tablet pause menu between the side keys">
 </p>
 
-For a controller or keyboard, go to **Settings → Key mapping**. Select **Test keys** and press right on the D-pad to see which phone key the game receives.
+## 2G feature phone mode
+
+Choose **Settings → App appearance → 2G feature phone**. Return to the same menu to switch back to DS Lite or DSi at any time.
+
+| Feature | How it works |
+| --- | --- |
+| Six phone themes | FLY Sky · WYON Lollipop · Anyplay Black GUI<br>Anyplay Color · WYON Chocolate · FEVER Classic<br>Choose a **Phone theme** and set **Keypad skin** to **Auto** to match it. |
+| Three carrier portals | Choose WATE (wPlayon), magic (w) or ez-X (OX) under **Library theme**.<br>Each opens the same collection, independently of your phone theme. |
+| Keypad navigation | Use the keypad from startup through the portal to launch a game.<br>On the idle screen, ↑ opens the menu, ← the inbox, → the library and ↓ play time.<br>Press `1–9` to launch the game with that number on the current page. |
+| Folding keypad | Fold the keypad to fit more rows on screen.<br>On 1:1 handhelds, the keypad hides automatically in phone menus. |
+| Standby note | Add a short message or set a D-Day countdown to a date you choose. |
+| Inbox | Refresh the inbox to read release notes offline in 80-byte messages. |
+| In-game 2G status bar | Sync KTF signal and battery indicators.<br>Show them automatically in the bezel, overlay the top 20 pixels of the game or turn them off. |
+
+Open **Find game → Consonant Dial Find**. For 달빛, enter `67` for the initial consonants ㄷ and ㅂ on the Korean Cheonjiin keypad. For GAME, enter `4263`. Choose **Results → Library options** to play or open the photo album.
+
+<p align="center">
+  <img src="../../assets/screenshots/2g-wate-gamebox.png" width="32%" alt="WATE game list and carrier filters">
+  <img src="../../assets/screenshots/2g-dial-find.png" width="32%" alt="Consonant Dial Find showing a match for 67">
+  <img src="../../assets/screenshots/2g-options-album.png" width="32%" alt="Library options with My screenshots and Copy diagnostics with SHA-256">
+</p>
+
+### Phone themes
+
+<p align="center">
+  <img src="../../assets/screenshots/sky.png" width="32%" alt="FLY Sky with a dolphin wallpaper, a rounded diamond-shaped D-pad and a circular OK key">
+  <img src="../../assets/screenshots/lollipop.png" width="32%" alt="WYON Lollipop with cherry blossoms and pearl keys">
+  <img src="../../assets/screenshots/black-gui.png" width="32%" alt="Anyplay Black GUI with a ringed planet and angular D-pad">
+</p>
+
+<p align="center">
+  <img src="../../assets/screenshots/color.png" width="32%" alt="Windmill on the coast in Anyplay Color">
+  <img src="../../assets/screenshots/chocolate.png" width="32%" alt="Night skyline and red arrows in WYON Chocolate">
+  <img src="../../assets/screenshots/classic.png" width="32%" alt="Biplane at sunset in FEVER Classic">
+</p>
+
+## Controls, display and appearance
+
+### Fullscreen and LCD filters
+
+- **Fullscreen** automatically hides the status and navigation bars in portrait and landscape. On Android 15–17, the bezel accommodates the camera cutout.
+- **LCD filter** in the pause menu offers four 2G LCD effects. The examples show **Sharp pixels**, **Pixel grid** and **Classic STN** in that order. Choose **Smooth** to soften pixel edges when scaling up.
+
+<p align="center">
+  <img src="../../assets/screenshots/filter-sharp.png" width="32%" alt="Forest path with Sharp pixels">
+  <img src="../../assets/screenshots/filter-dotgrid.png" width="32%" alt="Forest path with Pixel grid">
+  <img src="../../assets/screenshots/filter-stn.png" width="32%" alt="Forest path with Classic STN">
+</p>
+
+### Pause menu, speed and touch keypad
+
+- **Pause** to change the speed multiplier under **Speed settings** or choose **Screenshot** to save just the game screen as a lossless PNG. Select **Resume** at the bottom to return to play.
+- **Portrait layouts** include Classic, Split, Large, Digits and Overlay. Open **Settings → Screen & keypad → Move & resize** to place and size individual keys. Portrait and landscape layouts are saved separately.
+- For **landscape play**, open the advanced display options in **Keypad settings** and set the game orientation to **Landscape**. Place the keys on either side of the game or over it. Adjust vibration strength and key opacity. Even at `0%` opacity, the keys still respond to touch.
+
+### Korean input and virtual network
+
+- **Korean text input** in KTF, LGT, SKT, WIPI Java and J2ME games lets you switch between the system keyboard (IME) and the Cheonjiin keypad.
+- **Virtual network → Turn on once** in the pause menu answers subsequent connection checks locally for this session. Enabling it even once skips the automatic folder backup on exit. You can still save in the game and export a manual backup.
+
+### Physical controllers and retro handhelds
+
+Open **Settings → Key mapping** and select **All games** or **Choose game**. The live guide under **All keys** shows the controller buttons and keyboard keys assigned to each phone key, including hidden keys and Pause.
+
+<p align="center">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="Pause menu with Resume at the bottom">
+  <img src="../../assets/screenshots/virtual-network.png" width="32%" alt="Confirmation to turn on Virtual network for one session">
+  <img src="../../assets/screenshots/all-keys-guide.png" width="32%" alt="All keys with OK selected, showing the A button, D-pad center and Enter keys">
+</p>
+
+Select **5**, choose **Assign**, then press and release **X** on your controller. Save, open **Test keys** and press **X** again. The display should show **X → 5**.
+
+<p align="center">
+  <img src="../../assets/screenshots/map-five.png" width="32%" alt="Number 5 selected on the phone keypad">
+  <img src="../../assets/screenshots/assign-x.png" width="32%" alt="Confirmation to move X from the left soft key to 5">
+  <img src="../../assets/screenshots/test-x.png" width="32%" alt="Test keys showing controller button X registering as game key 5">
+</p>
 
 <details>
-<summary>Check a controller button</summary>
+<summary>Reuse a preset or restore global settings</summary>
+
+Choose **New preset** to copy the current mapping for use in other games. Select **Reset → Follow global settings** to pick up future changes to the global mapping.
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-keymap.png"><img src="../../assets/screenshots/v123-keymap.png" width="49%" alt="Controller mappings shared by all games"></a>
-  <a href="../../assets/screenshots/v123-test.png"><img src="../../assets/screenshots/v123-test.png" width="49%" alt="A right press in the key tester"></a>
+  <img src="../../assets/screenshots/choose-game.png" width="32%" alt="Games with their own presets or global settings">
+  <img src="../../assets/screenshots/presets.png" width="32%" alt="Follow global settings and built-in presets">
+  <img src="../../assets/screenshots/reset.png" width="32%" alt="Choose global settings, the original keys, or the standard preset">
+</p>
+
+**Apply globally** keeps per-game assignments. To clear them too, check the option and review the number of affected games under **Apply to all games**. Saved presets remain available.
+
+<p align="center">
+  <img src="../../assets/screenshots/common.png" width="32%" alt="Set a global preset and keep per-game selections">
+  <img src="../../assets/screenshots/apply-all.png" width="32%" alt="Apply to all games, including one game with its own preset">
+  <img src="../../assets/screenshots/confirm-all.png" width="32%" alt="Saved presets are kept when clearing game overrides">
 </p>
 
 </details>
 
-On a handheld, move the blue outline in the library with the D-pad or left stick. Press **A** to play or hold it for options. In the album, press left or right to change photos and **A** to zoom in or out.
+- **In the library**, move the blue outline with the D-pad or left stick. Press **A** to play or hold it for options. In the album, press left or right to browse and **A** to zoom in or out.
+- **When the last controller disconnects**, WIPI-X pauses the game so you can continue with the touch keypad.
 
 <p align="center">
-  <a href="../../assets/screenshots/rg-dpad-cursor.png"><img src="../../assets/screenshots/rg-dpad-cursor.png" width="32%" alt="Grid cursor around a gold favorite cartridge"></a>
-  <a href="../../assets/screenshots/rg-list-cursor.png"><img src="../../assets/screenshots/rg-list-cursor.png" width="32%" alt="D-pad selection on the second row in List view"></a>
-  <a href="../../assets/screenshots/rg-photo-album.png"><img src="../../assets/screenshots/rg-photo-album.png" width="32%" alt="Photo viewer with previous and next controls on a handheld"></a>
+  <img src="../../assets/screenshots/rg-dpad-cursor.png" width="32%" alt="Grid cursor around a gold favorite cartridge">
+  <img src="../../assets/screenshots/rg-list-cursor.png" width="32%" alt="D-pad selection on the second row in List view">
+  <img src="../../assets/screenshots/rg-photo-album.png" width="32%" alt="Photo viewer with previous and next controls on a handheld">
 </p>
 
-Before setting up an external launcher such as Daijishō, ES-DE, Beacon or Pegasus, run the game once from your WIPI-X library.
-
-[Retro consoles and controllers](../../docs/HANDHELDS.md#english)
-
-## Switch to a feature phone menu
-
-Choose **Settings → App appearance → 2G feature phone** to find and launch games using only the keypad. You can set **Phone theme** and **Library theme** separately.
-
-Open **Find game → Consonant Dial Find**. Enter `67` for the first consonants of 달빛 (ㄷ and ㅂ), or `4263` for GAME. Choose **Results**, then **Library options** to play or open the album. Once you refresh the inbox, you can read the update notes offline.
+Open **Keypad settings → Touch test → Show keys** to reveal the positions of transparent keys.
 
 <p align="center">
-  <a href="../../assets/screenshots/2g-dial-find.png"><img src="../../assets/screenshots/2g-dial-find.png" width="49%" alt="Consonant Dial Find showing a match for 67"></a>
-  <a href="../../assets/screenshots/2g-options-album.png"><img src="../../assets/screenshots/2g-options-album.png" width="49%" alt="Library options with My screenshots and Copy diagnostics with SHA-256"></a>
+  <img src="../../assets/screenshots/hidden.png" width="48%" alt="Touch test on a square screen with invisible side keys">
+  <img src="../../assets/screenshots/reveal.png" width="48%" alt="Reveal the positions of hidden keys">
 </p>
 
-Fold the keypad above the number keys to make more room. On a square retro console, the keypad hides automatically in the phone menus.
+Before setting up **Daijishō, ES-DE, Beacon or Pegasus**, run the game once from your WIPI-X library. Launches from individual apps have yet to be verified. [Handheld and controller setup](../../docs/HANDHELDS.md#english)
 
-<details>
-<summary>See all six phone themes and the three carrier libraries</summary>
+## Platform catalogue
 
-<p align="center">
-  <a href="../../assets/screenshots/v123-hill.png"><img src="../../assets/screenshots/v123-hill.png" width="32%" alt="Windmill in Anyplay Color"></a>
-  <a href="../../assets/screenshots/v123-anyplay-black.png"><img src="../../assets/screenshots/v123-anyplay-black.png" width="32%" alt="Saturn in Anyplay Black GUI"></a>
-  <a href="../../assets/screenshots/v123-chocolate-night.png"><img src="../../assets/screenshots/v123-chocolate-night.png" width="32%" alt="City lights in WYON Chocolate"></a>
-</p>
+| Platform | Supported features |
+| --- | --- |
+| Android 8.0+ | `arm64-v8a` · `armeabi-v7a` · `x86_64` |
+| KTF WIPI | Native Clet and WIPI Java Jlet. Since 0.1.122, newly started games receive a virtual phone number. |
+| LGT WIPI | Native Clet and WIPI Java Jlet. Bundled resources stay read-only and separate from save data. |
+| SKT | SKVM and WIPI Java runtimes |
+| J2ME MIDP 1.0 / 2.0 | Standalone `.jar` or a matching `.jad` + `.jar` pair |
+| 3D graphics | JSR-184 M3G · Mascot Capsule v3 |
+| Audio | SMAF (MMF) · WAV / ADPCM · SMF MIDI · Tone |
 
-<p align="center">
-  <a href="../../assets/screenshots/v123-lollipop-hills.png"><img src="../../assets/screenshots/v123-lollipop-hills.png" width="32%" alt="A rabbit and rainbow in WYON Lollipop"></a>
-  <a href="../../assets/screenshots/v123-dolphin.png"><img src="../../assets/screenshots/v123-dolphin.png" width="32%" alt="A dolphin in FLY Sky"></a>
-  <a href="../../assets/screenshots/v123-fever-blue.png"><img src="../../assets/screenshots/v123-fever-blue.png" width="32%" alt="A plane in FEVER Classic"></a>
-</p>
+### Important distinctions
 
-<p align="center">
-  <a href="../../assets/screenshots/v123-wate-games.png"><img src="../../assets/screenshots/v123-wate-games.png" width="32%" alt="An underwater game selected in WATE"></a>
-  <a href="../../assets/screenshots/v123-magic-games.png"><img src="../../assets/screenshots/v123-magic-games.png" width="32%" alt="Two favorites in magic Multi-Box"></a>
-  <a href="../../assets/screenshots/v123-ez-games.png"><img src="../../assets/screenshots/v123-ez-games.png" width="32%" alt="Three J2ME games in ez-X"></a>
-</p>
+- **Editions.** The same title can behave differently by carrier and file contents. Use the SHA-256 digest to identify the edition. OMA DRM, carrier certificates and subscriber authentication checks still apply.
+- **Roadmap.** SKT WIPI Native Clet is deferred to 1.x or 2.0. SKT GVM / GNEX and KTF BREW are planned for 2.0. None of these runtimes is available in this release.
+- **Saves.** Use the game’s own save function. WIPI-X 1.0 has no Quick Save. Export and restore `.wipixsave` files or enable automatic folder backups through SAF. Restore KTF backups that use a virtual number with version 0.1.122 or later.
 
-</details>
+[Compatibility by edition](../../docs/COMPATIBILITY.md) · [Game catalogue](https://wipix.valiostudio.com/en/games/) · [Earlier test results](../../docs/COMPATIBILITY.md#english)
 
-## Move your saves to a new device
+## Devices in action
 
-Save in the game and exit. Open **Game details → Save backup** to export a `.wipixsave` file. Transfer it with the original game file and restore it on the same edition. You can also pick a folder under **Settings → Automatic save backup**.
+<table>
+  <tr>
+    <td align="center">
+      <img src="../../assets/screenshots/play-wide.png" width="48%" alt="Landscape play with side keys at 60% opacity">
+      <img src="../../assets/screenshots/wide-assign.png" width="48%" alt="Confirming X as 5 for this game in landscape"><br>
+      <b>Phone in landscape · Side keys and per-game mapping</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="../../assets/screenshots/rg-library-recent.png" width="32%" alt="Last played and the library on a square handheld">
+      <img src="../../assets/screenshots/rg-play-dotgrid.png" width="32%" alt="Underwater game with the pixel grid on a retro console">
+      <img src="../../assets/screenshots/rg-pause-unified.png" width="32%" alt="Handheld pause menu between the side keys"><br>
+      <b>1:1 handheld · Last played, Pixel grid and the pause menu</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="../../assets/screenshots/tb-library-recent.png" width="48%" alt="Last played and the game library on a tablet">
+      <img src="../../assets/screenshots/tb-pause-unified.png" width="48%" alt="Tablet pause menu between the side keys"><br>
+      <b>Tablet · Library and pause menu</b>
+    </td>
+  </tr>
+</table>
 
-Use version 0.1.122 or later to restore new KTF backups that use a virtual phone number. Update through Google Play without uninstalling the app.
+The original demo games shown here were created for these screenshots and are not bundled with WIPI-X.
 
-## If a game won’t start
+## Getting started
 
-If the game asks you to restart your phone and then closes, open the same game again from your library.
+1. [Install WIPI-X from Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) on a device running Android 8.0 or later.
+2. Choose **Add a file** and select your `.zip`, `.jar`, `.jad` + `.jar` pair, `.wipix`, `.kdf`, `.lgt` or `.kwf`.
+3. Launch a game and adjust the keypad, LCD filter and controller. For the phone menus, choose **Settings → App appearance → 2G feature phone**.
+4. Save in the game and exit. Export a `.wipixsave` file or select a folder with the SAF picker under **Automatic save backup**.
 
-If a connection check blocks play, choose **Virtual network → Turn on once** in the pause menu. For games that never retry, enable it in **Game details** before starting. Sign-in, purchases and downloads still need the original server. Turning on the virtual network skips the automatic folder backup for that session. You can still save in the game.
+[Getting started](../../docs/GETTING_STARTED.md#quick-start-in-english) · [Compatibility](../../docs/COMPATIBILITY.md) · [Handhelds and controllers](../../docs/HANDHELDS.md#english) · [RetroBook guides](https://retrobook.valiostudio.com/)
 
-## Report a problem
+## Troubleshooting and feedback
 
-To identify the edition, open **Game details → Copy diagnostics with SHA-256**.
+- If a game **asks you to restart the phone** on first launch and then closes, open it again from your library.
+- If a **connection error** blocks play, turn on the virtual network for this session and retry. If the game never retries, choose **Game details → Turn on Virtual network once** before starting. Sign-in, payments, score submissions and downloads require the original server.
+- To **identify the edition**, choose **Copy diagnostics with SHA-256** in **Game details** or the 2G **Library options**. Review the copied text before posting.
 
-Include the device model, Android and WIPI-X versions, game edition and the steps that triggered the problem. Reports are public. Keep personal details, game files and saves private. Hide game titles, icons and gameplay in screenshots.
+Include the device model, Android and WIPI-X versions, game title, carrier and edition, steps to reproduce, expected behavior and actual result. Reports are public. Leave out personal details, game files and saves. Blur game titles, icons and gameplay in screenshots.
 
 [Report a bug](https://github.com/hun99999/wipi-x-releases/issues/new?template=bug_report.yml) · [Report a controller issue](https://github.com/hun99999/wipi-x-releases/issues/new?template=controller_report.yml) · [Request or vote for a game](https://github.com/hun99999/wipi-x-releases/issues/new?template=game_request.yml) · [Support](../../SUPPORT.md)
 
-<details>
-<summary>Supported devices</summary>
-
-Android phones, tablets and retro consoles running Android 8.0 or later.
-
-`arm64-v8a` · `armeabi-v7a` · `x86_64`
-
-</details>
-
-[What changed](../../docs/UPDATES.md) · [Earlier test builds](../../docs/TESTING.md#english) · [About WIPI-X](https://wipix.valiostudio.com/en/about/)
-
-[Website](https://wipix.valiostudio.com/) · [Privacy](https://wipix.valiostudio.com/privacy/) · [Contact](mailto:wipix@valiostudio.com)
+[Changelog](../../docs/UPDATES.md) · [Earlier test builds](../../docs/TESTING.md#english) · [About WIPI-X](https://wipix.valiostudio.com/en/about/) · [Official website](https://wipix.valiostudio.com/) · [Privacy policy](https://wipix.valiostudio.com/privacy/) · [Support email](mailto:wipix@valiostudio.com)

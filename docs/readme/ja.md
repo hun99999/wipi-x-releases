@@ -1,143 +1,248 @@
 # WIPI-X
 
-[한국어](../../README.md) · [English](en.md) · **日本語** · [简体](zh-CN.md) · [繁體](zh-TW.md)
+[한국어](../../README.md) · [English](en.md) · **日本語** · [简体中文](zh-CN.md) · [繁體中文](zh-TW.md)
 
-WIPI-X は韓国の KTF・LGT・SKT 向け携帯電話ゲームと Java ゲーム（J2ME MIDP）を Android で遊べるエミュレーターです。ゲームとセーブデータは端末に保存されます。
+### 韓国の携帯電話ゲームを Android で遊べるエミュレーター
 
-[**Google Play で入手**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.2 (126) 変更点](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.2)
+WIPI-X は、韓国の KTF・LGT・SKT 向けの WIPI・SKVM ゲームと Java ゲーム（J2ME MIDP）に対応しています。利用権のあるゲームファイルを追加すれば、タッチキーパッドやコントローラーでオフラインプレイを楽しめます。アプリにゲームは付属しません。
 
-<p align="center">
-  <a href="../../assets/screenshots/v123-forest.png"><img src="../../assets/screenshots/v123-forest.png" width="32%" alt="縦画面の標準キーで森の手紙を集める場面"></a>
-  <a href="../../assets/screenshots/v123-stars.png"><img src="../../assets/screenshots/v123-stars.png" width="32%" alt="左右に分けたキーで夜空の星を集める場面"></a>
-  <a href="../../assets/screenshots/v123-reef-phone.png"><img src="../../assets/screenshots/v123-reef-phone.png" width="32%" alt="縦画面で潜水艇を操作して宝石を2つ集めた場面"></a>
-</p>
+[**Google Play で入手**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.2 (126) リリースノート](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.2) · [公式サイト](https://wipix.valiostudio.com/) · [互換性](../../docs/COMPATIBILITY.md) · [ゲームカタログ](https://wipix.valiostudio.com/en/games/)
 
-画面の3作品は撮影用に制作したサンプルです。アプリにゲームは付属しません。
-
-## ゲームを追加する
-
-**Add a file** でお持ちの `.zip`、`.jar`、`.wipix` を選びます。ゲームが 1 本だけ入った ZIP は解凍不要です。`.jad` と `.jar` が対になっている場合は、同じフォルダから両方を選んでください。
-
-**Add games** からフォルダごと取り込めます。ゲームをタップすると起動し、長押しすると **Game details** を開けます。
-
-[初めての方へ](../../docs/GETTING_STARTED.md#quick-start-in-english) · [互換性](../../docs/COMPATIBILITY.md#english) · [ゲームカタログ](https://wipix.valiostudio.com/en/games/) · [RetroBook 攻略情報](https://retrobook.valiostudio.com/)
+| 正式版と動作環境 | 対応形式 | 画面 |
+| :---: | :---: | :---: |
+| **1.0.2 (126)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 携帯電話 |
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-library-titles.png"><img src="../../assets/screenshots/v123-library-titles.png" width="49%" alt="ゲーム3本とお気に入り2件が並ぶライブラリ"></a>
-  <a href="../../assets/screenshots/v123-reef.png"><img src="../../assets/screenshots/v123-reef.png" width="49%" alt="正方形の画面で潜水艇を操って宝石を集める様子"></a>
+  <img src="../../assets/screenshots/library-recent.png" width="32%" alt="直前に遊んだゲームと 4 本のカートリッジ">
+  <img src="../../assets/screenshots/playing.png" width="32%" alt="ピンクのキーパッドで森の小道の手紙を集める場面">
+  <img src="../../assets/screenshots/sky.png" width="32%" alt="FLY Sky のイルカの壁紙、角の丸いひし形の十字キーと中央の丸い OK キー">
 </p>
 
-## 1.0.0 の全画面表示とアルバム
+## ダウンロードと更新
 
-縦向きでも横向きでも、全画面表示ではステータスバーとナビゲーションバーが自動で隠れます。一時停止メニューの **Screenshot** で、キーパッドを除いたゲーム画面だけを PNG で保存できます。
+| 配布元 | バージョン | Android と対応 ABI | 入手先 |
+| --- | --- | --- | --- |
+| Google Play | 1.0.2 (126) | Android 8.0 以上 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [インストール・更新](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
 
-**Game details → My screenshots** で画像をタップすると、拡大・縮小できます。**Play time** で日付を選ぶと、その日のゲーム別プレイ時間がわかります。**Key mapping → All keys** では各キーに割り当てたボタンを確認できます。
+スマートフォン、タブレット、Android 搭載の携帯ゲーム機に Google Play からインストールできます。セーブデータを引き継ぐには、アプリを削除せずにそのまま更新してください。
+
+[更新履歴](../../docs/UPDATES.md) · [テスト版をお使いの方へ](../../docs/TESTING.md#english) · [初めての方へ](../../docs/GETTING_STARTED.md#quick-start-in-english)
+
+## ライブラリとデータの管理
+
+**Add a file** でファイルを選ぶか、**Add games** からフォルダごと取り込みます。ファイルの中身から実行形式を自動判別するので、ランタイムを選ぶ必要はありません。
+
+| ゲームファイル | 取り込み方 |
+| --- | --- |
+| `.zip` · `.jar` · `.wipix` | ゲームが 1 本だけ入った ZIP は解凍せずに選びます。JAR 単体でも開けます。 |
+| `.jad` + `.jar` | 同じストレージの同じフォルダから、対になる 2 ファイルを一緒に選びます。 |
+| `.kdf` · `.lgt` · `.kwf` | ファイルを直接選びます。拡張子が変わっていても中身を確認します。 |
+
+1.0.2 では、再圧縮したゲームやリソースを変更したゲーム、二重に ZIP で包んだファイル、CP949 の韓国語フォルダ名、ZIP64/v45 ヘッダーを認識します。以前に取り込んだ KTF・LGT のゲームで形式を判別できなかったものも自動で再確認します。取り込みに失敗した場合は、暗号化、ファイルの破損、複数のゲームが入った ZIP、一括取り込みの容量超過などの原因が表示されます。
+
+- **Last played** には、最後に遊んだ場面がサムネイルで表示されます。グリッドとリストを切り替え、タイトルで検索したり **KTF · LGT · SKT · J2ME · WIPI** で絞り込んだりできます。タップで起動し、長押しでお気に入りへの追加や **Game details** の表示ができます。
+- **プレイ日記**は **Play time** の日付をタップすると開きます。**Daily play diary** のカレンダーで日を選ぶと、ゲーム別のプレイ時間がわかります。ライブラリにあるゲームは記録から詳細に戻れます。
+- **フォトアルバム**は **Game details → My screenshots** から開きます。矢印で写真を送り、タップして拡大・縮小します。無劣化の PNG 画像は Android 10 以降では `Pictures/WIPI-X/`、それ以前はアプリ専用の Pictures フォルダに保存されます。
+- **手動バックアップ**は **Game details → Save backup** から `.wipixsave` に書き出し、同じ版のゲームに復元します。端末を替えるときは元のゲームファイルも一緒に移してください。
+- **自動バックアップ**は **Settings → Automatic save backup** で Android のフォルダ選択画面（SAF）を開き、端末か SD カードの保存先を指定します。正常に終了すると変更のあったセーブデータをバックアップします。
+- **ゲームの版の確認**には **Game details → Copy diagnostics with SHA-256** をタップします。ゲームファイルを送らずに版を特定できます。
 
 <p align="center">
-  <a href="../../assets/screenshots/game-detail.png"><img src="../../assets/screenshots/game-detail.png" width="32%" alt="バックアップ、アルバム、プレイ時間を開けるゲーム詳細"></a>
-  <a href="../../assets/screenshots/photo-album.png"><img src="../../assets/screenshots/photo-album.png" width="32%" alt="アルバムで開いた夕焼けの空を飛ぶ場面"></a>
-  <a href="../../assets/screenshots/all-keys-guide.png"><img src="../../assets/screenshots/all-keys-guide.png" width="32%" alt="全キー一覧で決定を選択し、A ボタン、十字キーの中央、Enter キーの割り当てを確認"></a>
+  <img src="../../assets/screenshots/game-detail.png" width="32%" alt="バックアップ、アルバム、プレイ時間を開けるゲーム詳細">
+  <img src="../../assets/screenshots/photo-album.png" width="32%" alt="アルバムで開いた夕焼けの空を飛ぶ場面">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="一時停止メニュー下部の再開ボタン">
 </p>
 
-## キー配置とボタン割り当て
-
-**Settings → Screen & keypad → Move & resize** でキーの位置や大きさを調整します。縦画面と横画面の配置は個別に保存されます。 **Overlay** ではキーの不透明度を変更できます。0% にしても元の位置をタップすれば入力できます。
-
-横向きで遊ぶには **Keypad settings** の詳細設定で、ゲームの画面の向きを **Landscape** にします。
+タブレットでは左に最後に遊んだゲーム、右にゲーム一覧が表示されます。一時停止メニューは左右のキーの間に開きます。
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-reef-wide.png"><img src="../../assets/screenshots/v123-reef-wide.png" width="100%" alt="横画面でゲームの左右に並ぶ方向キーと数字キー"></a>
+  <img src="../../assets/screenshots/tb-library-recent.png" width="48%" alt="タブレットのプレイ履歴とゲーム一覧">
+  <img src="../../assets/screenshots/tb-pause-unified.png" width="48%" alt="タブレットの一時停止メニューと左右のキー">
 </p>
 
-ゲームパッドやキーボードの割り当ては **Settings → Key mapping** で変更できます。**Test keys** を開いて十字キーの右を押すと、ゲーム側にどのキーが届くか確認できます。
+## 2G 携帯電話モード
+
+**Settings → App appearance → 2G feature phone** を選びます。同じメニューからいつでも DS Lite・DSi の画面に戻せます。
+
+| 機能 | 使い方 |
+| --- | --- |
+| テーマ 6 種 | FLY Sky · WYON Lollipop · Anyplay Black GUI<br>Anyplay Color · WYON Chocolate · FEVER Classic<br>**Phone theme** を選び、**Keypad skin** を **Auto** にするとキーの外観も変わります。 |
+| ポータル 3 種 | **Library theme** でキャリア別のポータル WATE (wPlayon)・magic (w)・ez-X (OX) を選びます。<br>携帯電話のテーマとは別に設定でき、どのポータルからも同じゲーム一覧を開けます。 |
+| キー操作 | 起動画面からポータルを経てゲームを開くまで、キーだけで操作できます。<br>待受画面では ↑ でメニュー、← で受信箱、→ でゲーム一覧、↓ でプレイ時間を開きます。<br>一覧では `1–9` で表示中の番号に対応するゲームを起動できます。 |
+| 折りたたみ | キーパッドをたたむと表示できる行数が増えます。<br>画面が 1:1 の携帯ゲーム機ではメニューを開くと自動で隠れます。 |
+| 待受メモ | **Standby note** に一言メモを入れたり、指定日までのカウントダウン（D-Day）を表示したりできます。 |
+| 受信箱 | **Inbox** を更新しておくと、80 バイト単位の更新情報をオフラインでも読めます。 |
+| ステータスバー | ゲーム中の 2G ステータスバーには KTF の電波と電池残量が同期して表示されます。<br>ベゼルに自動配置、ゲーム画面の上端 20 px に重ねて表示、非表示から選べます。 |
+
+**Find game → Consonant Dial Find** では韓国語の天地人（Cheonjiin）キーパッドでタイトルを検索できます。「달빛」なら各音節の最初の子音 ㄷ と ㅂ に対応する `67`、英字の GAME なら `4263` を入力します。**Results → Library options** からゲームの起動やアルバムの表示ができます。
+
+<p align="center">
+  <img src="../../assets/screenshots/2g-wate-gamebox.png" width="32%" alt="WATE のゲーム一覧と絞り込み">
+  <img src="../../assets/screenshots/2g-dial-find.png" width="32%" alt="天地人の数字検索で 67 に一致する候補">
+  <img src="../../assets/screenshots/2g-options-album.png" width="32%" alt="ライブラリのアルバムと SHA-256 付き診断のコピー">
+</p>
+
+### 携帯電話のテーマ
+
+<p align="center">
+  <img src="../../assets/screenshots/sky.png" width="32%" alt="FLY Sky のイルカの壁紙、角の丸いひし形の十字キーと中央の丸い OK キー">
+  <img src="../../assets/screenshots/lollipop.png" width="32%" alt="WYON Lollipop の桜とパール色のキー">
+  <img src="../../assets/screenshots/black-gui.png" width="32%" alt="Anyplay Black GUI の環のある惑星と角形の方向キー">
+</p>
+
+<p align="center">
+  <img src="../../assets/screenshots/color.png" width="32%" alt="Anyplay Color の海辺の風車">
+  <img src="../../assets/screenshots/chocolate.png" width="32%" alt="WYON Chocolate の夜景と赤い方向キー">
+  <img src="../../assets/screenshots/classic.png" width="32%" alt="FEVER Classic の夕日と複葉機">
+</p>
+
+## 操作と画面表示の設定
+
+### 全画面表示と LCD フィルター
+
+- **全画面表示**では縦横どちらでもステータスバーとナビゲーションバーが自動で隠れます。Android 15～17 ではカメラの切り欠きに合わせてベゼルを調整します。
+- 一時停止メニューの **LCD filter** で 2G 液晶の表示を 4 種類から選べます。左から **Sharp pixels**、**Pixel grid**、**Classic STN** です。拡大時にピクセルの境界をなめらかにするには **Smooth** を選びます。
+
+<p align="center">
+  <img src="../../assets/screenshots/filter-sharp.png" width="32%" alt="Sharp pixels で表示した森の小道">
+  <img src="../../assets/screenshots/filter-dotgrid.png" width="32%" alt="Pixel grid で表示した森の小道">
+  <img src="../../assets/screenshots/filter-stn.png" width="32%" alt="Classic STN で表示した森の小道">
+</p>
+
+### 一時停止、ゲーム速度とタッチキーパッド
+
+- **一時停止メニュー**の **Speed settings** で速度の倍率を変更できます。**Screenshot** でキーを除いたゲーム画面だけを無劣化の PNG で保存し、下部の **Resume** でゲームに戻れます。
+- **縦画面**の配置は Classic・Split・Large・Digits・Overlay の 5 種類です。**Settings → Screen & keypad → Move & resize** でキーの位置や大きさを変えると、縦横別々に保存されます。
+- **横画面**で遊ぶには **Keypad settings** の詳細設定でゲームの向きを **Landscape** にします。キーは画面の左右に置くか、ゲーム画面に重ねます。振動の強さやキーの不透明度も調整できます。不透明度が `0%` でも元の位置をタップすれば入力できます。
+
+### 韓国語入力と仮想通信
+
+- **韓国語の入力時**には、KTF・LGT・SKT・WIPI Java・J2ME のゲームでシステムキーボード（IME）と天地人キーパッドを切り替えられます。
+- **Virtual network → Turn on once** を一時停止メニューで選ぶと、次の接続確認から今回の起動中だけ端末内で応答します。一度でも有効にすると終了時のフォルダへの自動バックアップは省略されます。ゲーム内のセーブと手動バックアップは引き続き使えます。
+
+### コントローラーと携帯ゲーム機
+
+**Settings → Key mapping** で共通設定の **All games** またはゲーム別の **Choose game** を選びます。**All keys** では非表示のキーや一時停止も含め、各キーに割り当てたコントローラーのボタンやキーボードのキーをリアルタイムで確認できます。
+
+<p align="center">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="一時停止メニュー下部の再開ボタン">
+  <img src="../../assets/screenshots/virtual-network.png" width="32%" alt="今回の起動時だけ仮想通信を有効にする確認画面">
+  <img src="../../assets/screenshots/all-keys-guide.png" width="32%" alt="全キー一覧で決定を選択し、A ボタン、十字キーの中央、Enter キーの割り当てを確認">
+</p>
+
+数字の **5** を選び、**Assign** を押してからコントローラーの **X** を押して離します。保存後に **Test keys** で **X** をもう一度押すと **X → 5** と表示されます。
+
+<p align="center">
+  <img src="../../assets/screenshots/map-five.png" width="32%" alt="携帯電話の数字キー 5 を選択">
+  <img src="../../assets/screenshots/assign-x.png" width="32%" alt="X の割り当てを左メニューから数字 5 に変更する前の確認">
+  <img src="../../assets/screenshots/test-x.png" width="32%" alt="キーのテストでゲームパッドの X が数字の 5 として認識されたところ">
+</p>
 
 <details>
-<summary>コントローラーの入力を確認する</summary>
+<summary>プリセットの再利用と共通設定への戻し方</summary>
+
+**New preset** で現在の割り当てをコピーし、別のゲームでも使えます。**Reset → Follow global settings** を選ぶと、以降は共通設定の変更が反映されます。
 
 <p align="center">
-  <a href="../../assets/screenshots/v123-keymap.png"><img src="../../assets/screenshots/v123-keymap.png" width="49%" alt="全ゲーム共通のコントローラー設定"></a>
-  <a href="../../assets/screenshots/v123-test.png"><img src="../../assets/screenshots/v123-test.png" width="49%" alt="キーテストで右入力を確認"></a>
+  <img src="../../assets/screenshots/choose-game.png" width="32%" alt="個別設定と共通設定を使うゲームの一覧">
+  <img src="../../assets/screenshots/presets.png" width="32%" alt="共通設定と標準プリセットの一覧">
+  <img src="../../assets/screenshots/reset.png" width="32%" alt="共通設定、作成時のキー、標準のいずれかを選択">
+</p>
+
+**Apply globally** ではゲーム別の指定が残ります。個別指定も解除するには該当欄にチェックを入れ、**Apply to all games** で対象の件数を確認します。保存したプリセットは残ります。
+
+<p align="center">
+  <img src="../../assets/screenshots/common.png" width="32%" alt="ゲームごとの指定を残して共通プリセットを適用">
+  <img src="../../assets/screenshots/apply-all.png" width="32%" alt="個別設定 1 件も含めてすべてのゲームに適用">
+  <img src="../../assets/screenshots/confirm-all.png" width="32%" alt="個別設定の解除前に保存済みのプリセットを残すことを確認">
 </p>
 
 </details>
 
-携帯ゲーム機では、十字キーか左スティックでゲーム一覧の青い枠を動かします。**A** を短く押すとゲームが起動し、長押しするとオプションが開きます。アルバムでは左右で画像を切り替え、**A** で拡大・縮小できます。
+- **ライブラリ**では十字キーか左スティックで青い枠を動かし、**A** を短く押して起動、長押しでオプションを開きます。アルバムでは左右で写真を切り替え、**A** で拡大・縮小します。
+- **最後のコントローラーが切断されると**ゲームが一時停止します。タッチキーパッドに切り替えて続けられます。
 
 <p align="center">
-  <a href="../../assets/screenshots/rg-dpad-cursor.png"><img src="../../assets/screenshots/rg-dpad-cursor.png" width="32%" alt="グリッドでお気に入りの金色のカートリッジを囲むカーソル"></a>
-  <a href="../../assets/screenshots/rg-list-cursor.png"><img src="../../assets/screenshots/rg-list-cursor.png" width="32%" alt="十字キーで選択したリストの 2 行目"></a>
-  <a href="../../assets/screenshots/rg-photo-album.png"><img src="../../assets/screenshots/rg-photo-album.png" width="32%" alt="携帯ゲーム機のアルバムで前後の写真に移るボタン"></a>
+  <img src="../../assets/screenshots/rg-dpad-cursor.png" width="32%" alt="グリッドでお気に入りの金色のカートリッジを囲むカーソル">
+  <img src="../../assets/screenshots/rg-list-cursor.png" width="32%" alt="十字キーで選択したリストの 2 行目">
+  <img src="../../assets/screenshots/rg-photo-album.png" width="32%" alt="携帯ゲーム機のアルバムで前後の写真に移るボタン">
 </p>
 
-Daijishō、ES-DE、Beacon、Pegasus などの外部ランチャーを設定する前に、WIPI-X のゲーム一覧から目的のゲームを一度起動してください。
-
-[携帯ゲーム機とコントローラーの設定](../../docs/HANDHELDS.md#english)
-
-## 2G メニューに切り替える
-
-**Settings → App appearance → 2G feature phone** を選ぶと、キーパッドだけでゲームを探して起動できます。**Phone theme** と **Library theme** は別々に選べます。
-
-**Find game → Consonant Dial Find** で「달빛」の最初の子音 ㄷ と ㅂ に対応する `67`、英字の GAME なら `4263` を入力します。**Results → Library options** からゲームの起動やアルバムの表示ができます。受信箱を更新すると、届いた更新情報をオフラインでも読めます。
+透明にしたキーの位置は **Keypad settings → Touch test → Show keys** で確認できます。
 
 <p align="center">
-  <a href="../../assets/screenshots/2g-dial-find.png"><img src="../../assets/screenshots/2g-dial-find.png" width="49%" alt="天地人の数字検索で 67 に一致する候補"></a>
-  <a href="../../assets/screenshots/2g-options-album.png"><img src="../../assets/screenshots/2g-options-album.png" width="49%" alt="ライブラリのアルバムと SHA-256 付き診断のコピー"></a>
+  <img src="../../assets/screenshots/hidden.png" width="48%" alt="正方形の画面で左右のキーを非表示にしてテスト">
+  <img src="../../assets/screenshots/reveal.png" width="48%" alt="非表示のキーの位置を確認">
 </p>
 
-数字キーの上にあるボタンでキーパッドを折りたためます。画面が正方形の携帯ゲーム機では、メニューを開くとキーパッドが自動で隠れます。
+**Daijishō・ES-DE・Beacon・Pegasus** などの外部ランチャーを設定する前に、WIPI-X のライブラリからゲームを一度起動してください。各ランチャーからの起動は未検証です。[携帯ゲーム機とコントローラーの設定](../../docs/HANDHELDS.md#english)
 
-<details>
-<summary>全6種類のテーマと通信会社別のゲーム一覧を見る</summary>
+## 対応プラットフォームとランタイム
 
-<p align="center">
-  <a href="../../assets/screenshots/v123-hill.png"><img src="../../assets/screenshots/v123-hill.png" width="32%" alt="Anyplay カラーの風車"></a>
-  <a href="../../assets/screenshots/v123-anyplay-black.png"><img src="../../assets/screenshots/v123-anyplay-black.png" width="32%" alt="Anyplay ブラックGUIの土星"></a>
-  <a href="../../assets/screenshots/v123-chocolate-night.png"><img src="../../assets/screenshots/v123-chocolate-night.png" width="32%" alt="WYON チョコレートの夜景"></a>
-</p>
+| プラットフォーム | 対応範囲 |
+| --- | --- |
+| Android 8.0 以上 | `arm64-v8a` · `armeabi-v7a` · `x86_64` |
+| KTF WIPI | ネイティブ Clet と WIPI Java Jlet。0.1.122 以降、新しく始めるゲームには仮想電話番号を渡します。 |
+| LGT WIPI | ネイティブ Clet と WIPI Java Jlet。付属のリソースは読み取り専用で開き、セーブデータと分けて扱います。 |
+| SKT | SKVM と WIPI Java の実行環境 |
+| J2ME MIDP 1.0 / 2.0 | `.jar` 単体、または対になる `.jad` + `.jar` |
+| 3D グラフィックス | JSR-184 M3G · Mascot Capsule v3 |
+| オーディオ | SMAF (MMF) · WAV / ADPCM · SMF MIDI · Tone |
 
-<p align="center">
-  <a href="../../assets/screenshots/v123-lollipop-hills.png"><img src="../../assets/screenshots/v123-lollipop-hills.png" width="32%" alt="WYON ロリポップのうさぎと虹"></a>
-  <a href="../../assets/screenshots/v123-dolphin.png"><img src="../../assets/screenshots/v123-dolphin.png" width="32%" alt="FLY スカイのイルカ"></a>
-  <a href="../../assets/screenshots/v123-fever-blue.png"><img src="../../assets/screenshots/v123-fever-blue.png" width="32%" alt="FEVER クラシックの飛行機"></a>
-</p>
+### 対応範囲と制限事項
 
-<p align="center">
-  <a href="../../assets/screenshots/v123-wate-games.png"><img src="../../assets/screenshots/v123-wate-games.png" width="32%" alt="WATEで海のゲームを選択"></a>
-  <a href="../../assets/screenshots/v123-magic-games.png"><img src="../../assets/screenshots/v123-magic-games.png" width="32%" alt="magicの一覧に表示したお気に入り2件"></a>
-  <a href="../../assets/screenshots/v123-ez-games.png"><img src="../../assets/screenshots/v123-ez-games.png" width="32%" alt="ez-Xに並ぶJ2MEゲーム3本"></a>
-</p>
+- 同じタイトルでも**キャリアやゲームの版**によって動作が異なることがあります。SHA-256 で版を識別できます。OMA DRM、キャリア証明書、加入者認証のチェックは引き続き適用されます。
+- **今後の対応予定**は SKT WIPI ネイティブ Clet が 1.x または 2.0、SKT GVM / GNEX と KTF BREW が 2.0 です。現行版では実行できません。
+- **セーブ**にはゲーム内の機能を使います。WIPI-X 1.0 にクイックセーブはありません。`.wipixsave` の書き出し・復元や SAF フォルダへの自動バックアップが使えます。仮想電話番号を使う KTF のバックアップは 0.1.122 以降で復元してください。
 
-</details>
+[版ごとの互換性](../../docs/COMPATIBILITY.md) · [ゲームカタログ](https://wipix.valiostudio.com/en/games/) · [初期のテスト結果](../../docs/COMPATIBILITY.md#english)
 
-## 機種変更の前に
+## 端末別のプレイ画面
 
-ゲーム内でセーブして終了し、**Game details → Save backup** で `.wipixsave` を書き出します。元のゲームファイルと一緒に移し、同じ版で復元してください。**Settings → Automatic save backup** で自動バックアップ先も選べます。
+<table>
+  <tr>
+    <td align="center">
+      <img src="../../assets/screenshots/play-wide.png" width="48%" alt="横画面で左右のキーの不透明度を 60% に設定">
+      <img src="../../assets/screenshots/wide-assign.png" width="48%" alt="横画面でこのゲームだけ X を数字の 5 に割り当てる確認画面"><br>
+      <b>スマートフォンの横画面 · 左右のキーとゲーム別の割り当て</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="../../assets/screenshots/rg-library-recent.png" width="32%" alt="正方形の画面に並ぶ直前のゲームとライブラリ">
+      <img src="../../assets/screenshots/rg-play-dotgrid.png" width="32%" alt="レトロゲーム機でドットグリッドを重ねた海中の場面">
+      <img src="../../assets/screenshots/rg-pause-unified.png" width="32%" alt="携帯ゲーム機の左右のキーの間に開いた一時停止メニュー"><br>
+      <b>1:1 の携帯ゲーム機 · プレイ履歴、Pixel grid、一時停止</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="../../assets/screenshots/tb-library-recent.png" width="48%" alt="タブレットのプレイ履歴とゲーム一覧">
+      <img src="../../assets/screenshots/tb-pause-unified.png" width="48%" alt="タブレットの一時停止メニューと左右のキー"><br>
+      <b>タブレット · ライブラリと一時停止</b>
+    </td>
+  </tr>
+</table>
 
-仮想電話番号を使用する KTF ゲームの新しいバックアップは 0.1.122 以降で復元してください。更新はアプリを削除せず、Google Play で行ってください。
+画面のゲームはデモ用に制作したオリジナル作品で、アプリには付属しません。
 
-## ゲームが始まらないとき
+## 初めての方へ
 
-初回起動時に携帯電話の再起動を求められてゲームが閉じたら、一覧から同じゲームをもう一度開いてください。
+1. Android 8.0 以上の端末に [Google Play から WIPI-X をインストール](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)します。
+2. **Add a file** で `.zip`、`.jar`、`.jad` + `.jar` のペア、`.wipix`、`.kdf`、`.lgt`、`.kwf` のいずれかを選びます。
+3. ゲームを開き、キーパッド、LCD フィルター、コントローラーを設定します。携帯電話のメニューを使うには **Settings → App appearance → 2G feature phone** を選びます。
+4. ゲーム内でセーブして終了します。`.wipixsave` を書き出すか、**Automatic save backup** で SAF の保存先フォルダを指定します。
 
-通信エラーで先に進めないときは、一時停止メニューで **Virtual network → Turn on once** を選びます。再試行できない場合は、起動前に **Game details** で有効にします。ログイン、決済、ダウンロードには実際のサーバーが必要です。仮想通信を使った回はフォルダへの自動バックアップが行われないため、ゲーム内でセーブしてください。
+[スタートガイド](../../docs/GETTING_STARTED.md#quick-start-in-english) · [互換性](../../docs/COMPATIBILITY.md) · [携帯ゲーム機とコントローラー](../../docs/HANDHELDS.md#english) · [RetroBook 攻略情報](https://retrobook.valiostudio.com/)
 
-## 不具合の報告
+## トラブルシューティングと報告
 
-ゲームの版を特定するには **Game details → Copy diagnostics with SHA-256** を使います。
+- **初回起動時に携帯電話の再起動を求められた場合**は、ゲームが閉じたあとにライブラリから同じゲームをもう一度開いてください。
+- **通信エラーで進めない場合**は、一時停止メニューで今回だけ仮想通信を有効にして再試行します。再試行できないゲームは起動前に **Game details → Turn on Virtual network once** を選びます。ログイン、決済、ランキング登録、ダウンロードには元のサーバーが必要です。
+- **ゲームの版を伝えるには**、**Game details** または 2G の **Library options** で **Copy diagnostics with SHA-256** を選び、投稿前にコピーした内容を確認してください。
 
-端末名、Android と WIPI-X のバージョン、ゲームの版、直前の操作をお知らせください。報告は公開されます。個人情報やゲーム本体、セーブデータは投稿せず、画像ではゲーム名、アイコン、プレイ画面を隠してください。
+端末名、Android と WIPI-X のバージョン、ゲーム名、キャリアと版、再現手順、期待した動作と実際の結果をお知らせください。報告は公開されます。個人情報、ゲーム本体やセーブデータは投稿せず、画像ではゲーム名、アイコン、プレイ画面を隠してください。
 
-[不具合報告](https://github.com/hun99999/wipi-x-releases/issues/new?template=bug_report.yml) · [コントローラーの問題](https://github.com/hun99999/wipi-x-releases/issues/new?template=controller_report.yml) · [ゲームの要望・投票](https://github.com/hun99999/wipi-x-releases/issues/new?template=game_request.yml) · [サポート](../../SUPPORT.md)
+[不具合報告](https://github.com/hun99999/wipi-x-releases/issues/new?template=bug_report.yml) · [ボタン・機器の問題](https://github.com/hun99999/wipi-x-releases/issues/new?template=controller_report.yml) · [ゲームの要望・投票](https://github.com/hun99999/wipi-x-releases/issues/new?template=game_request.yml) · [サポート](../../SUPPORT.md)
 
-<details>
-<summary>対応端末</summary>
-
-Android 8.0 以降のスマートフォン、タブレット、携帯ゲーム機で利用できます。
-
-`arm64-v8a` · `armeabi-v7a` · `x86_64`
-
-</details>
-
-[更新履歴](../../docs/UPDATES.md) · [テスト版をお使いの方へ](../../docs/TESTING.md#english) · [WIPI-X について](https://wipix.valiostudio.com/en/about/)
-
-[公式サイト](https://wipix.valiostudio.com/) · [プライバシー](https://wipix.valiostudio.com/privacy/) · [メールで問い合わせる](mailto:wipix@valiostudio.com)
+[更新履歴](../../docs/UPDATES.md) · [テスト版をお使いの方へ](../../docs/TESTING.md#english) · [WIPI-X について](https://wipix.valiostudio.com/en/about/) · [公式サイト](https://wipix.valiostudio.com/) · [プライバシーポリシー](https://wipix.valiostudio.com/privacy/) · [メールで問い合わせる](mailto:wipix@valiostudio.com)
