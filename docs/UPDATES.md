@@ -4,6 +4,32 @@
 
 Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 1.0.3 — 8종 화면 필터(LCD 셰이더)·2G 받은 쪽지함 개편과 호환성·성능 고도화
+
+### 한국어
+
+Google Play 정식 배포 · 1.0.3 (127) · 정식 제공 확인일 2026-12-29
+
+- 화면 필터(LCD 셰이더)를 기존 4종에서 8종(선명한 픽셀 · 부드러운 화면 · 픽셀 격자 · STN 클래식 · TFT RGB 서브픽셀(LCD3x) · 스캔라인 · 레트로 백라이트 LCD · 흑백 도트 매트릭스(DMG))으로 확대하고, 일시정지 메뉴에 빠른 배속·필터 순환·사진첩 바로가기를 추가했습니다.
+- 2G 받은 쪽지함에서 80바이트 과도 분할을 없애 여러 줄로 편하게 읽을 수 있도록 개편하고, 2G 실시간 업데이트 팝업·새 디자인의 업데이트 안내 카드·공식 Google Play 앱 내 별점 평가를 추가했습니다.
+- M3G 3D 스키닝과 LGT Session v2 고속 경로(재압축 LGT Clet 포함), CP949 `%XX` JAD, KTF 저장·오디오 안정성, `Hashtable` 호환성을 전반적으로 고도화하고 비DRM 3개 판본(엘즈웨어 · 내이름은 김삼순 · 훼미리마트 타이쿤) 실행 제한을 해제했습니다.
+
+기존 저장 데이터를 유지하려면 앱을 삭제하지 않고 Google Play에서 업데이트하세요.
+
+[Google Play에서 업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
+### English
+
+Google Play production · 1.0.3 (127) · Availability confirmed 2026-12-29 KST
+
+- Expanded Display filter (LCD shader) from 4 to 8 modes (Sharp pixels, Smooth, Pixel grid, Classic STN, TFT RGB subpixel (LCD3x), Scanlines, Retro backlit LCD, Mono dot matrix (DMG)) and added Pause quick-speed, filter cycling, and Photo album shortcuts.
+- Rebuilt the 2G inbox for comfortable multi-line reading without 80-byte fragmentation, added live 2G update prompts, redesigned the update card, and integrated official Google Play In-App Review.
+- Improved M3G 3D skinning, LGT Session v2 fast path (including repacked LGT Clets), CP949 `%XX` JAD parsing, KTF save/audio stability, and `Hashtable` compatibility, and unlocked 3 non-DRM editions while preserving DRM and carrier-certificate checks.
+
+To keep your saves, update through Google Play without uninstalling the app.
+
+[Update on Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
 ## WIPI-X 1.0.2 — 재압축·단독 JAR·이중 ZIP 범용 호환성 강화와 상세 오류 안내
 
 ### 한국어

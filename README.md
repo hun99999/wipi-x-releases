@@ -6,11 +6,11 @@
 
 WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실행할 수 있습니다. 합법적으로 보유한 게임 파일을 추가하고 터치 키패드나 게임패드로 오프라인에서 플레이하세요. 앱에는 게임이 포함되지 않습니다.
 
-[**Google Play에서 설치**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.2 (126) 출시 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.2) · [공식 홈페이지](https://wipix.valiostudio.com/) · [호환성 안내](docs/COMPATIBILITY.md) · [게임 카탈로그](https://wipix.valiostudio.com/ko/games/)
+[**Google Play에서 설치**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.3 (127) 출시 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.3) · [공식 홈페이지](https://wipix.valiostudio.com/) · [호환성 안내](docs/COMPATIBILITY.md) · [게임 카탈로그](https://wipix.valiostudio.com/ko/games/)
 
 | 정식판과 실행 환경 | 런타임 | 화면 |
 | :---: | :---: | :---: |
-| **1.0.2 (126)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 피처폰 |
+| **1.0.3 (127)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 피처폰 |
 
 <p align="center">
   <img src="assets/screenshots/library-recent.png" width="32%" alt="최근 게임 아래에 카트리지 네 개가 놓인 게임함">
@@ -22,7 +22,7 @@ WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실�
 
 | 배포처 | 버전 | Android 및 지원 ABI | 설치 |
 | --- | --- | --- | --- |
-| Google Play | 1.0.2 (126) | Android 8.0 이상 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [설치·업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
+| Google Play | 1.0.3 (127) | Android 8.0 이상 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [설치·업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
 
 스마트폰, 태블릿, 휴대용 게임기에서 사용할 수 있습니다. 저장 데이터를 유지하려면 앱을 삭제하지 말고 Google Play에서 바로 업데이트하세요.
 
@@ -38,7 +38,7 @@ WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실�
 | `.jad` + `.jar` | 같은 저장소의 한 폴더에서 판본이 맞는 두 파일을 함께 선택하세요. |
 | `.kdf` · `.lgt` · `.kwf` | 파일을 직접 선택하세요. 확장자가 바뀐 파일도 내용을 검사합니다. |
 
-1.0.2에서는 재압축했거나 리소스를 수정한 게임, ZIP으로 두 번 감싼 게임, CP949 한글 폴더명과 ZIP64/v45 헤더를 인식합니다. 게임함에 미확인으로 남은 KTF·LGT 판본은 자동으로 다시 검사합니다. 가져오지 못하면 암호화, 파일 손상, 여러 게임이 든 ZIP, 묶음 용량 초과 등 원인을 알려 줍니다.
+재압축했거나 리소스를 수정한 게임, ZIP으로 두 번 감싼 게임, CP949 한글 폴더명·`%XX` JAD와 ZIP64/v45 헤더를 인식합니다. 게임함에 미확인으로 남은 KTF·LGT 판본은 자동으로 다시 검사합니다. 가져오지 못하면 암호화, 파일 손상, 여러 게임이 든 ZIP, 묶음 용량 초과 등 원인을 알려 줍니다.
 
 - **최근 게임**에는 마지막으로 플레이한 장면이 표시됩니다. 격자나 목록에서 제목을 검색하고 **KTF · LGT · SKT · J2ME · WIPI**로 좁히세요. 게임을 누르면 실행되고 길게 누르면 즐겨찾기에 추가하거나 **게임 정보**를 열 수 있습니다.
 - **플레이 시간**에서 날짜를 누르면 **그날 뭐 했지**가 열립니다. 달력에서 하루를 골라 게임별 플레이 시간을 확인하세요. 게임함에 남아 있는 게임은 기록을 눌러 게임 정보로 돌아갈 수 있습니다.
@@ -71,7 +71,7 @@ WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실�
 | 단축키 | 부팅 화면과 포털을 차례로 거쳐 키패드만으로 게임을 엽니다.<br>대기화면에서 ↑는 메뉴, ←는 받은 쪽지함, →는 게임함, ↓는 플레이 시간을 엽니다.<br>게임함에서는 `1–9`로 화면에 보이는 해당 번호의 게임을 바로 실행합니다. |
 | 키패드 | **키패드 접기**를 누르면 목록이 길어집니다.<br>화면이 1:1인 휴대용 게임기에서는 메뉴를 열 때 키패드가 자동으로 숨겨집니다. |
 | 대기화면 | **대기화면 내 한 줄**에 짧은 메모를 적거나 D-Day를 정해 남은 날짜를 표시하세요. |
-| 쪽지함 | **받은 쪽지함**을 새로고침하면 80바이트짜리 업데이트 쪽지를 오프라인에서도 읽을 수 있습니다. |
+| 쪽지함 | **받은 쪽지함**에서 새 업데이트 안내를 실시간으로 확인하고 여러 줄 본문으로 오프라인에서도 읽을 수 있습니다. |
 | 2G 상태바 | 게임 중 KTF 신호와 배터리 표시를 동기화합니다.<br>자동 베젤, 상단 20px에 겹쳐 표시, 숨김 중에서 고르세요. |
 
 **게임 검색 → 자음 숫자 찾기**에서 ‘달빛’의 초성 ㄷ과 ㅂ에 해당하는 천지인 숫자 `67`을 누르세요. 영문 GAME은 `4263`입니다. **결과 보기 → 게임함 옵션**에서 게임을 실행하거나 사진첩을 열 수 있습니다.
@@ -80,6 +80,12 @@ WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실�
   <img src="assets/screenshots/2g-wate-gamebox.png" width="32%" alt="WATE 게임함과 통신사 필터">
   <img src="assets/screenshots/2g-dial-find.png" width="32%" alt="천지인 자음 숫자 찾기에서 67로 좁힌 결과">
   <img src="assets/screenshots/2g-options-album.png" width="32%" alt="게임함 옵션의 사진첩과 SHA-256 포함 진단 복사">
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/2g-menu.png" width="32%" alt="2G 피처폰 3x3 메뉴에서 WIPI 게임함을 선택한 화면">
+  <img src="assets/screenshots/2g-inbox-list.png" width="32%" alt="업데이트 소식이 쌓인 2G 받은 쪽지함 목록">
+  <img src="assets/screenshots/2g-inbox-multiline.png" width="32%" alt="2G 받은 쪽지함에서 여러 줄 본문으로 업데이트 내역을 읽는 화면">
 </p>
 
 ### 휴대폰 테마
@@ -98,10 +104,10 @@ WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실�
 
 ## 조작, 화면 및 표시 설정
 
-### 전체 화면과 LCD 화질 필터
+### 전체 화면과 화면 필터 (LCD 셰이더)
 
 - **전체 화면**에서는 가로·세로 모두 상태 표시줄과 내비게이션 바가 자동으로 숨겨집니다. Android 15~17에서는 카메라 컷아웃 주변에 베젤을 둡니다.
-- **일시정지 → LCD 화질 필터**에서 2G LCD 필터 4종 중 하나를 고르세요. 왼쪽부터 **선명한 픽셀**, **픽셀 격자**, **STN 클래식**입니다. 확대했을 때 픽셀 경계를 부드럽게 하려면 **부드러운 화면**을 선택하세요.
+- **설정 → 화면·터치 키패드 → 화면 필터 (LCD 셰이더)** 또는 **일시정지 → 화면 필터**에서 8종 필터 중 하나를 고르거나 바로 순환할 수 있습니다. 윗줄 왼쪽부터 **선명한 픽셀**, **픽셀 격자**, **STN 클래식**, 아랫줄 왼쪽부터 **TFT RGB 서브픽셀 (LCD3x)**, **스캔라인**, **흑백 도트 매트릭스 (DMG)**이며, 선택 화면에서는 **부드러운 화면**과 **레트로 백라이트 LCD**도 함께 미리 보고 적용할 수 있습니다.
 
 <p align="center">
   <img src="assets/screenshots/filter-sharp.png" width="32%" alt="선명한 픽셀로 표시한 숲길">
@@ -109,9 +115,21 @@ WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실�
   <img src="assets/screenshots/filter-stn.png" width="32%" alt="STN 클래식으로 표시한 숲길">
 </p>
 
+<p align="center">
+  <img src="assets/screenshots/filter-tftrgb.png" width="32%" alt="TFT RGB 서브픽셀 (LCD3x)을 적용한 숲길">
+  <img src="assets/screenshots/filter-scanlines.png" width="32%" alt="스캔라인을 적용한 숲길">
+  <img src="assets/screenshots/filter-dmg.png" width="32%" alt="흑백 도트 매트릭스 (DMG)를 적용한 숲길">
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/lcd-filter-picker.png" width="32%" alt="8종 화면 필터 (LCD 셰이더) 미리보기와 선택 목록">
+  <img src="assets/screenshots/filter-backlit.png" width="32%" alt="레트로 백라이트 LCD를 적용한 숲길">
+  <img src="assets/screenshots/pause-unified.png" width="32%" alt="화면 필터 순환, 사진첩, 빠른 배속과 계속하기가 있는 일시정지 메뉴">
+</p>
+
 ### 일시정지, 배속과 터치 키패드
 
-- **일시정지** 메뉴에서 **배속 설정**으로 게임 속도를 바꾸거나 **스크린샷**으로 키패드를 뺀 게임 화면만 무손실 PNG로 저장하세요. 맨 아래 **계속하기**로 게임에 돌아갑니다.
+- **일시정지** 메뉴에서 **화면 필터**와 **배속 · 1×**를 바로 순환하거나 **배속 설정**을 열 수 있습니다. **스크린샷**으로 키패드를 뺀 게임 화면만 무손실 PNG로 저장하고 **사진첩**으로 바로 이동하며, 맨 아래 **계속하기**로 게임에 돌아갑니다.
 - **세로 키패드**는 기본 · 분할 · 큰 숫자 · 숫자만 · 겹침 중에서 고르세요. **설정 → 화면·키패드 → 키 위치와 크기**에서 버튼을 옮기거나 크기를 바꾸면 가로와 세로 배치가 따로 저장됩니다.
 - **가로 화면**으로 실행하려면 **키패드 설정**의 고급 화면 설정에서 **게임 실행 방향 → 가로**를 선택하세요. 키를 양옆에 두거나 화면 위에 겹치고 진동 세기와 불투명도를 조절할 수 있습니다. 불투명도 `0%`에서도 원래 자리를 누르면 입력됩니다.
 

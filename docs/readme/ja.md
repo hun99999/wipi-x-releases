@@ -6,11 +6,11 @@
 
 WIPI-X は、韓国の KTF・LGT・SKT 向けの WIPI・SKVM ゲームと Java ゲーム（J2ME MIDP）に対応しています。利用権のあるゲームファイルを追加すれば、タッチキーパッドやコントローラーでオフラインプレイを楽しめます。アプリにゲームは付属しません。
 
-[**Google Play で入手**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.2 (126) リリースノート](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.2) · [公式サイト](https://wipix.valiostudio.com/) · [互換性](../../docs/COMPATIBILITY.md) · [ゲームカタログ](https://wipix.valiostudio.com/en/games/)
+[**Google Play で入手**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.3 (127) リリースノート](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.3) · [公式サイト](https://wipix.valiostudio.com/) · [互換性](../../docs/COMPATIBILITY.md) · [ゲームカタログ](https://wipix.valiostudio.com/en/games/)
 
 | 正式版と動作環境 | 対応形式 | 画面 |
 | :---: | :---: | :---: |
-| **1.0.2 (126)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 携帯電話 |
+| **1.0.3 (127)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 携帯電話 |
 
 <p align="center">
   <img src="../../assets/screenshots/library-recent.png" width="32%" alt="直前に遊んだゲームと 4 本のカートリッジ">
@@ -22,7 +22,7 @@ WIPI-X は、韓国の KTF・LGT・SKT 向けの WIPI・SKVM ゲームと Java �
 
 | 配布元 | バージョン | Android と対応 ABI | 入手先 |
 | --- | --- | --- | --- |
-| Google Play | 1.0.2 (126) | Android 8.0 以上 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [インストール・更新](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
+| Google Play | 1.0.3 (127) | Android 8.0 以上 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [インストール・更新](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
 
 スマートフォン、タブレット、Android 搭載の携帯ゲーム機に Google Play からインストールできます。セーブデータを引き継ぐには、アプリを削除せずにそのまま更新してください。
 
@@ -38,7 +38,7 @@ WIPI-X は、韓国の KTF・LGT・SKT 向けの WIPI・SKVM ゲームと Java �
 | `.jad` + `.jar` | 同じストレージの同じフォルダから、対になる 2 ファイルを一緒に選びます。 |
 | `.kdf` · `.lgt` · `.kwf` | ファイルを直接選びます。拡張子が変わっていても中身を確認します。 |
 
-1.0.2 では、再圧縮したゲームやリソースを変更したゲーム、二重に ZIP で包んだファイル、CP949 の韓国語フォルダ名、ZIP64/v45 ヘッダーを認識します。以前に取り込んだ KTF・LGT のゲームで形式を判別できなかったものも自動で再確認します。取り込みに失敗した場合は、暗号化、ファイルの破損、複数のゲームが入った ZIP、一括取り込みの容量超過などの原因が表示されます。
+再圧縮したゲームやリソースを変更したゲーム、二重に ZIP で包んだファイル、CP949 の韓国語フォルダ名や `%XX` JAD パス、ZIP64/v45 ヘッダーを認識します。以前に取り込んだ KTF・LGT のゲームで形式を判別できなかったものも自動で再確認します。取り込みに失敗した場合は、暗号化、ファイルの破損、複数のゲームが入った ZIP、一括取り込みの容量超過などの原因が表示されます。
 
 - **Last played** には、最後に遊んだ場面がサムネイルで表示されます。グリッドとリストを切り替え、タイトルで検索したり **KTF · LGT · SKT · J2ME · WIPI** で絞り込んだりできます。タップで起動し、長押しでお気に入りへの追加や **Game details** の表示ができます。
 - **プレイ日記**は **Play time** の日付をタップすると開きます。**Daily play diary** のカレンダーで日を選ぶと、ゲーム別のプレイ時間がわかります。ライブラリにあるゲームは記録から詳細に戻れます。
@@ -71,7 +71,7 @@ WIPI-X は、韓国の KTF・LGT・SKT 向けの WIPI・SKVM ゲームと Java �
 | キー操作 | 起動画面からポータルを経てゲームを開くまで、キーだけで操作できます。<br>待受画面では ↑ でメニュー、← で受信箱、→ でゲーム一覧、↓ でプレイ時間を開きます。<br>一覧では `1–9` で表示中の番号に対応するゲームを起動できます。 |
 | 折りたたみ | キーパッドをたたむと表示できる行数が増えます。<br>画面が 1:1 の携帯ゲーム機ではメニューを開くと自動で隠れます。 |
 | 待受メモ | **Standby note** に一言メモを入れたり、指定日までのカウントダウン（D-Day）を表示したりできます。 |
-| 受信箱 | **Inbox** を更新しておくと、80 バイト単位の更新情報をオフラインでも読めます。 |
+| 受信箱 | **Inbox** で最新の更新案内をリアルタイムに確認し、複数行の本文をオフラインでも読めます。 |
 | ステータスバー | ゲーム中の 2G ステータスバーには KTF の電波と電池残量が同期して表示されます。<br>ベゼルに自動配置、ゲーム画面の上端 20 px に重ねて表示、非表示から選べます。 |
 
 **Find game → Consonant Dial Find** では韓国語の天地人（Cheonjiin）キーパッドでタイトルを検索できます。「달빛」なら各音節の最初の子音 ㄷ と ㅂ に対応する `67`、英字の GAME なら `4263` を入力します。**Results → Library options** からゲームの起動やアルバムの表示ができます。
@@ -80,6 +80,12 @@ WIPI-X は、韓国の KTF・LGT・SKT 向けの WIPI・SKVM ゲームと Java �
   <img src="../../assets/screenshots/2g-wate-gamebox.png" width="32%" alt="WATE のゲーム一覧と絞り込み">
   <img src="../../assets/screenshots/2g-dial-find.png" width="32%" alt="天地人の数字検索で 67 に一致する候補">
   <img src="../../assets/screenshots/2g-options-album.png" width="32%" alt="ライブラリのアルバムと SHA-256 付き診断のコピー">
+</p>
+
+<p align="center">
+  <img src="../../assets/screenshots/2g-menu.png" width="32%" alt="2G 携帯電話の 3x3 メニューで WIPI ゲーム一覧を選択した画面">
+  <img src="../../assets/screenshots/2g-inbox-list.png" width="32%" alt="更新案内が並んだ 2G 受信箱の一覧">
+  <img src="../../assets/screenshots/2g-inbox-multiline.png" width="32%" alt="2G 受信箱で複数行の本文として更新内容を読む画面">
 </p>
 
 ### 携帯電話のテーマ
@@ -98,10 +104,10 @@ WIPI-X は、韓国の KTF・LGT・SKT 向けの WIPI・SKVM ゲームと Java �
 
 ## 操作と画面表示の設定
 
-### 全画面表示と LCD フィルター
+### 全画面表示と Display filter (LCD shader)
 
 - **全画面表示**では縦横どちらでもステータスバーとナビゲーションバーが自動で隠れます。Android 15～17 ではカメラの切り欠きに合わせてベゼルを調整します。
-- 一時停止メニューの **LCD filter** で 2G 液晶の表示を 4 種類から選べます。左から **Sharp pixels**、**Pixel grid**、**Classic STN** です。拡大時にピクセルの境界をなめらかにするには **Smooth** を選びます。
+- **Settings → Screen & keypad → Display filter (LCD shader)** または一時停止メニューの **Display filter** から 8 種類のシェーダーを選択・切替できます。上段左から **Sharp pixels**、**Pixel grid**、**Classic STN**、中段左から **TFT RGB subpixel (LCD3x)**、**Scanlines**、**Mono dot matrix (DMG)** で、選択画面では **Smooth** と **Retro backlit LCD** もプレビューできます。
 
 <p align="center">
   <img src="../../assets/screenshots/filter-sharp.png" width="32%" alt="Sharp pixels で表示した森の小道">
@@ -109,9 +115,21 @@ WIPI-X は、韓国の KTF・LGT・SKT 向けの WIPI・SKVM ゲームと Java �
   <img src="../../assets/screenshots/filter-stn.png" width="32%" alt="Classic STN で表示した森の小道">
 </p>
 
+<p align="center">
+  <img src="../../assets/screenshots/filter-tftrgb.png" width="32%" alt="TFT RGB subpixel (LCD3x) で表示した森の小道">
+  <img src="../../assets/screenshots/filter-scanlines.png" width="32%" alt="Scanlines を適用した森の小道">
+  <img src="../../assets/screenshots/filter-dmg.png" width="32%" alt="Mono dot matrix (DMG) を適用した森の小道">
+</p>
+
+<p align="center">
+  <img src="../../assets/screenshots/lcd-filter-picker.png" width="32%" alt="8 種類の Display filter (LCD shader) プレビューと選択一覧">
+  <img src="../../assets/screenshots/filter-backlit.png" width="32%" alt="Retro backlit LCD を適用した森の小道">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="Display filter 切替、Photo album、クイック倍速、Resume を備えた一時停止メニュー">
+</p>
+
 ### 一時停止、ゲーム速度とタッチキーパッド
 
-- **一時停止メニュー**の **Speed settings** で速度の倍率を変更できます。**Screenshot** でキーを除いたゲーム画面だけを無劣化の PNG で保存し、下部の **Resume** でゲームに戻れます。
+- **一時停止メニュー**から **Display filter** や **Speed · 1×** をすばやく切り替えたり、**Speed settings** を開いたりできます。**Screenshot** でキーを除いたゲーム画面だけを無劣化の PNG で保存し、**Photo album** へすぐ移動できます。下部の **Resume** でゲームに戻ります。
 - **縦画面**の配置は Classic・Split・Large・Digits・Overlay の 5 種類です。**Settings → Screen & keypad → Move & resize** でキーの位置や大きさを変えると、縦横別々に保存されます。
 - **横画面**で遊ぶには **Keypad settings** の詳細設定でゲームの向きを **Landscape** にします。キーは画面の左右に置くか、ゲーム画面に重ねます。振動の強さやキーの不透明度も調整できます。不透明度が `0%` でも元の位置をタップすれば入力できます。
 

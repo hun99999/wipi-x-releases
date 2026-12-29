@@ -6,11 +6,11 @@
 
 WIPI-X 可以執行韓國 KTF、LGT、SKT 傳統手機上的 WIPI、SKVM 遊戲，以及 Java 遊戲（J2ME MIDP）。匯入你有權使用的遊戲檔案，就能用觸控鍵盤或控制器離線遊玩。應用程式未附遊戲。
 
-[**從 Google Play 安裝**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.2 (126) 更新說明](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.2) · [官方網站](https://wipix.valiostudio.com/) · [相容性說明](../../docs/COMPATIBILITY.md) · [遊戲目錄](https://wipix.valiostudio.com/en/games/)
+[**從 Google Play 安裝**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.3 (127) 更新說明](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.3) · [官方網站](https://wipix.valiostudio.com/) · [相容性說明](../../docs/COMPATIBILITY.md) · [遊戲目錄](https://wipix.valiostudio.com/en/games/)
 
 | 正式版與系統需求 | 執行環境 | 介面 |
 | :---: | :---: | :---: |
-| **1.0.2 (126)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 傳統手機 |
+| **1.0.3 (127)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 傳統手機 |
 
 <p align="center">
   <img src="../../assets/screenshots/library-recent.png" width="32%" alt="最近玩過的遊戲和下方的四張遊戲卡匣">
@@ -22,7 +22,7 @@ WIPI-X 可以執行韓國 KTF、LGT、SKT 傳統手機上的 WIPI、SKVM 遊戲�
 
 | 發行管道 | 版本 | Android 版本與支援的 ABI | 下載 |
 | --- | --- | --- | --- |
-| Google Play | 1.0.2 (126) | Android 8.0 以上 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [安裝或更新](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
+| Google Play | 1.0.3 (127) | Android 8.0 以上 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [安裝或更新](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
 
 可在 Android 手機、平板電腦或掌機上透過 Google Play 安裝。若要保留原有存檔，請保留已安裝的應用程式，直接透過 Google Play 更新。
 
@@ -38,7 +38,7 @@ WIPI-X 可以執行韓國 KTF、LGT、SKT 傳統手機上的 WIPI、SKVM 遊戲�
 | `.jad` + `.jar` | 從同一儲存位置的同一個資料夾中，一次選取配對的兩個檔案。 |
 | `.kdf` · `.lgt` · `.kwf` | 直接選取檔案。即使副檔名改過，也會檢查檔案內容。 |
 
-1.0.2 能辨識重新封裝或修改過資源的遊戲、包了兩層 ZIP 的遊戲檔、以 CP949 編碼的韓文資料夾名稱，以及 ZIP64/v45 檔頭。遊戲庫中先前無法辨識的 KTF、LGT 遊戲套件會自動重新檢查。匯入失敗時會提示原因，例如檔案已加密或損毀、同一個 ZIP 內含多款遊戲，或批次匯入超過容量限制。
+能辨識重新封裝或修改過資源的遊戲、包了兩層 ZIP 的遊戲檔、以 CP949 編碼的韓文資料夾名稱和 `%XX` JAD 路徑，以及 ZIP64/v45 檔頭。遊戲庫中先前無法辨識的 KTF、LGT 遊戲套件會自動重新檢查。匯入失敗時會提示原因，例如檔案已加密或損毀、同一個 ZIP 內含多款遊戲，或批次匯入超過容量限制。
 
 - **最近遊玩**（Last played）會顯示上次遊玩時的畫面縮圖。可切換格狀與清單檢視，依名稱搜尋，或按 **KTF · LGT · SKT · J2ME · WIPI** 篩選。輕點遊戲即可啟動，長按可加入最愛或開啟 **Game details**。
 - 在 **Play time** 點選日期，開啟遊玩日曆 **Daily play diary**。選一天，就能查看當天每款遊戲的遊玩時間。若遊戲仍在遊戲庫中，點選紀錄即可回到詳細資料頁面。
@@ -71,7 +71,7 @@ WIPI-X 可以執行韓國 KTF、LGT、SKT 傳統手機上的 WIPI、SKVM 遊戲�
 | 按鍵操作 | 從開機畫面進入電信業者入口，再啟動遊戲，全程都能用按鍵操作。<br>待機時按 ↑ 開啟選單，← 進入收件匣，→ 開啟遊戲庫，↓ 查看遊玩時間。<br>按 `1–9` 即可啟動目前頁面上對應編號的遊戲。 |
 | 收合鍵盤 | 收起鍵盤後，清單能多顯示幾列。<br>使用 1:1 方形螢幕掌機時，開啟手機選單就會自動隱藏鍵盤。 |
 | 待機留言 | 用 **Standby note** 寫下短短一句話，或顯示距離指定日期的倒數天數（D-Day）。 |
-| 收件匣 | 重新整理 **Inbox** 後，就能離線閱讀更新訊息，每則最多 80 位元組。 |
+| 收件匣 | 在 **Inbox** 即時接收更新提醒，並以多行內文格式離線閱讀更新說明。 |
 | 2G 狀態列 | 遊戲中同步顯示 KTF 訊號與電量。<br>可自動放在螢幕邊框內、疊在遊戲畫面頂端的 20 像素範圍，或關閉顯示。 |
 
 開啟 **Find game → Consonant Dial Find**，用韓文天地人（Cheonjiin）鍵盤輸入每個音節的開頭子音來搜尋遊戲。例如「달빛」的 ㄷ 和 ㅂ 對應 `67`，英文 GAME 則對應 `4263`。從 **Results → Library options** 可以啟動遊戲或開啟相簿。
@@ -80,6 +80,12 @@ WIPI-X 可以執行韓國 KTF、LGT、SKT 傳統手機上的 WIPI、SKVM 遊戲�
   <img src="../../assets/screenshots/2g-wate-gamebox.png" width="32%" alt="WATE 遊戲清單與電信業者篩選">
   <img src="../../assets/screenshots/2g-dial-find.png" width="32%" alt="天地人鍵盤輸入 67 後的搜尋結果">
   <img src="../../assets/screenshots/2g-options-album.png" width="32%" alt="遊戲庫選項中的相簿與含 SHA-256 的診斷資訊複製功能">
+</p>
+
+<p align="center">
+  <img src="../../assets/screenshots/2g-menu.png" width="32%" alt="2G 傳統手機 3x3 選單中選取 WIPI 遊戲庫">
+  <img src="../../assets/screenshots/2g-inbox-list.png" width="32%" alt="顯示版本更新通知的 2G 收件匣清單">
+  <img src="../../assets/screenshots/2g-inbox-multiline.png" width="32%" alt="在 2G 收件匣中以多行內文閱讀更新內容">
 </p>
 
 ### 手機主題
@@ -98,10 +104,10 @@ WIPI-X 可以執行韓國 KTF、LGT、SKT 傳統手機上的 WIPI、SKVM 遊戲�
 
 ## 操作、顯示與外觀設定
 
-### 全螢幕與 LCD 濾鏡
+### 全螢幕與 Display filter (LCD shader)
 
 - **全螢幕模式**下，直向與橫向都會自動隱藏狀態列和導覽列。Android 15–17 會依前置鏡頭開孔的位置調整邊框。
-- 暫停選單中的 **LCD filter** 提供 4 款 2G LCD 濾鏡。下圖由左至右為 **Sharp pixels**、**Pixel grid** 與 **Classic STN**。若想讓放大後的像素邊緣更平滑，請選 **Smooth**。
+- 在 **Settings → Screen & keypad → Display filter (LCD shader)** 或暫停選單的 **Display filter** 中可切換 8 種濾鏡。上排由左至右為 **Sharp pixels**、**Pixel grid**、**Classic STN**，中排由左至右為 **TFT RGB subpixel (LCD3x)**、**Scanlines**、**Mono dot matrix (DMG)**；選取畫面也提供 **Smooth** 與 **Retro backlit LCD** 即時預覽。
 
 <p align="center">
   <img src="../../assets/screenshots/filter-sharp.png" width="32%" alt="清晰像素濾鏡下的森林小徑">
@@ -109,9 +115,21 @@ WIPI-X 可以執行韓國 KTF、LGT、SKT 傳統手機上的 WIPI、SKVM 遊戲�
   <img src="../../assets/screenshots/filter-stn.png" width="32%" alt="經典 STN 濾鏡下的森林小徑">
 </p>
 
+<p align="center">
+  <img src="../../assets/screenshots/filter-tftrgb.png" width="32%" alt="套用 TFT RGB subpixel (LCD3x) 的森林小徑">
+  <img src="../../assets/screenshots/filter-scanlines.png" width="32%" alt="套用掃描線濾鏡的森林小徑">
+  <img src="../../assets/screenshots/filter-dmg.png" width="32%" alt="套用單色點陣 DMG 濾鏡的森林小徑">
+</p>
+
+<p align="center">
+  <img src="../../assets/screenshots/lcd-filter-picker.png" width="32%" alt="8 種 Display filter (LCD shader) 即時預覽與選單">
+  <img src="../../assets/screenshots/filter-backlit.png" width="32%" alt="套用復古背光 LCD 濾鏡的森林小徑">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="包含濾鏡切換、相簿、快速倍速與繼續按鈕的暫停選單">
+</p>
+
 ### 暫停選單、遊戲倍速與觸控鍵盤
 
-- **暫停遊戲**後，可在 **Speed settings** 調整倍速，或點選 **Screenshot** 將不含鍵盤的遊戲畫面儲存為無損 PNG。點選選單底部的 **Resume** 繼續遊戲。
+- **暫停遊戲**後，可直接切換 **Display filter** 與快速 **Speed · 1×**，或開啟 **Speed settings**。點選 **Screenshot** 將不含鍵盤的遊戲畫面儲存為無損 PNG 並直接開啟 **Photo album**，點選底部的 **Resume** 繼續遊戲。
 - **直向鍵盤**有 Classic、Split、Large、Digits、Overlay 五種配置。開啟 **Settings → Screen & keypad → Move & resize**，調整個別按鍵的位置和大小。橫向與直向的配置會分開儲存。
 - 若要**橫向遊玩**，請在 **Keypad settings** 的進階顯示設定中將遊戲方向設為 **Landscape**。按鍵可放在遊戲畫面兩側，也能疊在畫面上。按鍵震動強度和不透明度皆可調整。即使不透明度設為 `0%`，點選原本的位置仍可操作。
 

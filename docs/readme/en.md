@@ -6,11 +6,11 @@
 
 WIPI-X runs WIPI and SKVM games for KTF, LGT and SKT phones, as well as Java games for J2ME MIDP. Import your own legally obtained game files and play offline with a touch keypad or controller. No games are included.
 
-[**Install on Google Play**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.2 (126) release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.2) · [Official website](https://wipix.valiostudio.com/) · [Compatibility](../../docs/COMPATIBILITY.md) · [Game catalogue](https://wipix.valiostudio.com/en/games/)
+[**Install on Google Play**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.3 (127) release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.3) · [Official website](https://wipix.valiostudio.com/) · [Compatibility](../../docs/COMPATIBILITY.md) · [Game catalogue](https://wipix.valiostudio.com/en/games/)
 
 | Latest release | Runtimes | Interface |
 | :---: | :---: | :---: |
-| **1.0.2 (126)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G feature phone |
+| **1.0.3 (127)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G feature phone |
 
 <p align="center">
   <img src="../../assets/screenshots/library-recent.png" width="32%" alt="Last played above four game cartridges">
@@ -22,7 +22,7 @@ WIPI-X runs WIPI and SKVM games for KTF, LGT and SKT phones, as well as Java gam
 
 | Channel | Version | Android and ABIs | Download |
 | --- | --- | --- | --- |
-| Google Play | 1.0.2 (126) | Android 8.0+ · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [Install or update](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
+| Google Play | 1.0.3 (127) | Android 8.0+ · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [Install or update](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
 
 You can install WIPI-X on Android phones, tablets and handhelds. To keep your saves, update through Google Play without uninstalling the app.
 
@@ -38,7 +38,7 @@ Choose **Add a file** to pick files or **Add games** to import a folder. WIPI-X 
 | `.jad` + `.jar` | Select the matching pair together from the same folder and storage provider. |
 | `.kdf` · `.lgt` · `.kwf` | Select the file directly. WIPI-X checks the contents even if the extension has changed. |
 
-Version 1.0.2 recognizes repacked games, modified resources, double-wrapped ZIPs, Korean folder names encoded in CP949 and ZIP64/v45 headers. It automatically rechecks previously unidentified KTF and LGT packages in your library. If an import fails, the message identifies problems such as encryption, file damage, multiple games in one ZIP or a batch over the size limit.
+WIPI-X recognizes repacked games, modified resources, double-wrapped ZIPs, Korean folder names encoded in CP949, `%XX` CP949 JAD paths and ZIP64/v45 headers. It automatically rechecks previously unidentified KTF and LGT packages in your library. If an import fails, the message identifies problems such as encryption, file damage, multiple games in one ZIP or a batch over the size limit.
 
 - **Last played** shows a thumbnail of your last scene. Switch between grid and list views, search by title or filter by **KTF · LGT · SKT · J2ME · WIPI**. Tap a game to play or press and hold it to add a favorite or open **Game details**.
 - Tap a date in **Play time** to open the **Daily play diary**. Pick a day on the calendar to see time spent on each game. Tap a game still in your library to return to its details.
@@ -71,7 +71,7 @@ Choose **Settings → App appearance → 2G feature phone**. Return to the same 
 | Keypad navigation | Use the keypad from startup through the portal to launch a game.<br>On the idle screen, ↑ opens the menu, ← the inbox, → the library and ↓ play time.<br>Press `1–9` to launch the game with that number on the current page. |
 | Folding keypad | Fold the keypad to fit more rows on screen.<br>On 1:1 handhelds, the keypad hides automatically in phone menus. |
 | Standby note | Add a short message or set a D-Day countdown to a date you choose. |
-| Inbox | Refresh the inbox to read release notes offline in 80-byte messages. |
+| Inbox | Check live update notices in the inbox and read multi-line release notes offline. |
 | In-game 2G status bar | Sync KTF signal and battery indicators.<br>Show them automatically in the bezel, overlay the top 20 pixels of the game or turn them off. |
 
 Open **Find game → Consonant Dial Find**. For 달빛, enter `67` for the initial consonants ㄷ and ㅂ on the Korean Cheonjiin keypad. For GAME, enter `4263`. Choose **Results → Library options** to play or open the photo album.
@@ -80,6 +80,12 @@ Open **Find game → Consonant Dial Find**. For 달빛, enter `67` for the initi
   <img src="../../assets/screenshots/2g-wate-gamebox.png" width="32%" alt="WATE game list and carrier filters">
   <img src="../../assets/screenshots/2g-dial-find.png" width="32%" alt="Consonant Dial Find showing a match for 67">
   <img src="../../assets/screenshots/2g-options-album.png" width="32%" alt="Library options with My screenshots and Copy diagnostics with SHA-256">
+</p>
+
+<p align="center">
+  <img src="../../assets/screenshots/2g-menu.png" width="32%" alt="2G feature phone 3x3 menu with WIPI library selected">
+  <img src="../../assets/screenshots/2g-inbox-list.png" width="32%" alt="2G inbox list with release announcements">
+  <img src="../../assets/screenshots/2g-inbox-multiline.png" width="32%" alt="Multi-line release notes view in the 2G inbox">
 </p>
 
 ### Phone themes
@@ -98,10 +104,10 @@ Open **Find game → Consonant Dial Find**. For 달빛, enter `67` for the initi
 
 ## Controls, display and appearance
 
-### Fullscreen and LCD filters
+### Fullscreen and Display filter (LCD shader)
 
 - **Fullscreen** automatically hides the status and navigation bars in portrait and landscape. On Android 15–17, the bezel accommodates the camera cutout.
-- **LCD filter** in the pause menu offers four 2G LCD effects. The examples show **Sharp pixels**, **Pixel grid** and **Classic STN** in that order. Choose **Smooth** to soften pixel edges when scaling up.
+- Open **Settings → Screen & keypad → Display filter (LCD shader)** or cycle **Display filter** in the pause menu to choose from 8 shaders. The top row shows **Sharp pixels**, **Pixel grid** and **Classic STN**; the middle row shows **TFT RGB subpixel (LCD3x)**, **Scanlines** and **Mono dot matrix (DMG)**. The picker also previews **Smooth** and **Retro backlit LCD**.
 
 <p align="center">
   <img src="../../assets/screenshots/filter-sharp.png" width="32%" alt="Forest path with Sharp pixels">
@@ -109,9 +115,21 @@ Open **Find game → Consonant Dial Find**. For 달빛, enter `67` for the initi
   <img src="../../assets/screenshots/filter-stn.png" width="32%" alt="Forest path with Classic STN">
 </p>
 
+<p align="center">
+  <img src="../../assets/screenshots/filter-tftrgb.png" width="32%" alt="Forest path with TFT RGB subpixel (LCD3x)">
+  <img src="../../assets/screenshots/filter-scanlines.png" width="32%" alt="Forest path with Scanlines">
+  <img src="../../assets/screenshots/filter-dmg.png" width="32%" alt="Forest path with Mono dot matrix (DMG)">
+</p>
+
+<p align="center">
+  <img src="../../assets/screenshots/lcd-filter-picker.png" width="32%" alt="Display filter (LCD shader) picker with live preview for all 8 modes">
+  <img src="../../assets/screenshots/filter-backlit.png" width="32%" alt="Forest path with Retro backlit LCD">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="Pause menu with Display filter cycling, Photo album, quick Speed and Resume">
+</p>
+
 ### Pause menu, speed and touch keypad
 
-- **Pause** to change the speed multiplier under **Speed settings** or choose **Screenshot** to save just the game screen as a lossless PNG. Select **Resume** at the bottom to return to play.
+- **Pause** to cycle **Display filter** and quick **Speed · 1×**, or open **Speed settings**. Choose **Screenshot** to save just the game screen as a lossless PNG, jump straight to **Photo album**, and select **Resume** at the bottom to return to play.
 - **Portrait layouts** include Classic, Split, Large, Digits and Overlay. Open **Settings → Screen & keypad → Move & resize** to place and size individual keys. Portrait and landscape layouts are saved separately.
 - For **landscape play**, open the advanced display options in **Keypad settings** and set the game orientation to **Landscape**. Place the keys on either side of the game or over it. Adjust vibration strength and key opacity. Even at `0%` opacity, the keys still respond to touch.
 
