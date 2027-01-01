@@ -6,11 +6,11 @@
 
 WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실행할 수 있습니다. 합법적으로 보유한 게임 파일을 추가하고 터치 키패드나 게임패드로 오프라인에서 플레이하세요. 앱에는 게임이 포함되지 않습니다.
 
-[**Google Play에서 설치**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.3 (127) 출시 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.3) · [공식 홈페이지](https://wipix.valiostudio.com/) · [호환성 안내](docs/COMPATIBILITY.md) · [게임 카탈로그](https://wipix.valiostudio.com/ko/games/)
+[**Google Play에서 설치**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.4 (128) 출시 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.4) · [공식 홈페이지](https://wipix.valiostudio.com/) · [호환성 안내](docs/COMPATIBILITY.md) · [게임 카탈로그](https://wipix.valiostudio.com/ko/games/)
 
 | 정식판과 실행 환경 | 런타임 | 화면 |
 | :---: | :---: | :---: |
-| **1.0.3 (127)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 피처폰 |
+| **1.0.4 (128)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 피처폰 |
 
 <p align="center">
   <img src="assets/screenshots/library-recent.png" width="32%" alt="최근 게임 아래에 카트리지 네 개가 놓인 게임함">
@@ -22,7 +22,7 @@ WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실�
 
 | 배포처 | 버전 | Android 및 지원 ABI | 설치 |
 | --- | --- | --- | --- |
-| Google Play | 1.0.3 (127) | Android 8.0 이상 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [설치·업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
+| Google Play | 1.0.4 (128) | Android 8.0 이상 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [설치·업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
 
 스마트폰, 태블릿, 휴대용 게임기에서 사용할 수 있습니다. 저장 데이터를 유지하려면 앱을 삭제하지 말고 Google Play에서 바로 업데이트하세요.
 
@@ -129,9 +129,9 @@ WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실�
 
 ### 일시정지, 배속과 터치 키패드
 
-- **일시정지** 메뉴에서 **화면 필터**와 **배속 · 1×**를 바로 순환하거나 **배속 설정**을 열 수 있습니다. **스크린샷**으로 키패드를 뺀 게임 화면만 무손실 PNG로 저장하고 **사진첩**으로 바로 이동하며, 맨 아래 **계속하기**로 게임에 돌아갑니다.
+- **일시정지** 메뉴는 **빠른 조작 · 키패드 · 더보기** 3개 탭으로 나뉘며 상단 **계속하기**로 언제든 게임에 돌아갑니다. **빠른 조작**에서 **배속 · 1×**, **게임 소리** 음소거(다른 음악 앱과 동시 재생 가능), **화면 배율**(화면에 맞춤 · 세로 꽉 채우기 · 정수 배율), **화면 필터**를 바로 바꿀 수 있고, **더보기**에서 **스크린샷**과 **사진첩**을 엽니다.
 - **세로 키패드**는 기본 · 분할 · 큰 숫자 · 숫자만 · 겹침 중에서 고르세요. **설정 → 화면·키패드 → 키 위치와 크기**에서 버튼을 옮기거나 크기를 바꾸면 가로와 세로 배치가 따로 저장됩니다.
-- **가로 화면**으로 실행하려면 **키패드 설정**의 고급 화면 설정에서 **게임 실행 방향 → 가로**를 선택하세요. 키를 양옆에 두거나 화면 위에 겹치고 진동 세기와 불투명도를 조절할 수 있습니다. 불투명도 `0%`에서도 원래 자리를 누르면 입력됩니다.
+- **가로 화면**에서는 **키패드** 탭이나 **설정 → 화면·키패드**에서 양옆 키패드 크기를 `50%–130%`로 세밀하게 줄이거나 키울 수 있고, **세로 꽉 채우기**로 위아래 여백 없이 화면을 채울 수 있습니다. 키를 양옆에 두거나 화면 위에 겹치고 진동 세기와 불투명도를 조절할 수 있습니다. 불투명도 `0%`에서도 원래 자리를 누르면 입력됩니다.
 
 ### 한글 입력과 가상 통신
 

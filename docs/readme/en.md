@@ -6,11 +6,11 @@
 
 WIPI-X runs WIPI and SKVM games for KTF, LGT and SKT phones, as well as Java games for J2ME MIDP. Import your own legally obtained game files and play offline with a touch keypad or controller. No games are included.
 
-[**Install on Google Play**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.3 (127) release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.3) · [Official website](https://wipix.valiostudio.com/) · [Compatibility](../../docs/COMPATIBILITY.md) · [Game catalogue](https://wipix.valiostudio.com/en/games/)
+[**Install on Google Play**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.4 (128) release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.4) · [Official website](https://wipix.valiostudio.com/) · [Compatibility](../../docs/COMPATIBILITY.md) · [Game catalogue](https://wipix.valiostudio.com/en/games/)
 
 | Latest release | Runtimes | Interface |
 | :---: | :---: | :---: |
-| **1.0.3 (127)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G feature phone |
+| **1.0.4 (128)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G feature phone |
 
 <p align="center">
   <img src="../../assets/screenshots/library-recent.png" width="32%" alt="Last played above four game cartridges">
@@ -22,7 +22,7 @@ WIPI-X runs WIPI and SKVM games for KTF, LGT and SKT phones, as well as Java gam
 
 | Channel | Version | Android and ABIs | Download |
 | --- | --- | --- | --- |
-| Google Play | 1.0.3 (127) | Android 8.0+ · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [Install or update](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
+| Google Play | 1.0.4 (128) | Android 8.0+ · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [Install or update](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
 
 You can install WIPI-X on Android phones, tablets and handhelds. To keep your saves, update through Google Play without uninstalling the app.
 
@@ -129,9 +129,9 @@ Open **Find game → Consonant Dial Find**. For 달빛, enter `67` for the initi
 
 ### Pause menu, speed and touch keypad
 
-- **Pause** to cycle **Display filter** and quick **Speed · 1×**, or open **Speed settings**. Choose **Screenshot** to save just the game screen as a lossless PNG, jump straight to **Photo album**, and select **Resume** at the bottom to return to play.
+- **Pause** is organized into three tabs (**Quick · Keypad · More**) with **Resume** pinned at the top. Switch quick **Speed · 1×**, **Game sound** mute (game audio coexists with music apps), **Screen scale** (Fit · Fill Vertical · Integer), and **Display filter** under **Quick**, and open **Screenshot** or **Photo album** under **More**.
 - **Portrait layouts** include Classic, Split, Large, Digits and Overlay. Open **Settings → Screen & keypad → Move & resize** to place and size individual keys. Portrait and landscape layouts are saved separately.
-- For **landscape play**, open the advanced display options in **Keypad settings** and set the game orientation to **Landscape**. Place the keys on either side of the game or over it. Adjust vibration strength and key opacity. Even at `0%` opacity, the keys still respond to touch.
+- In **landscape play**, fine-tune side keypad size from `50%` to `130%` directly in the **Keypad** tab or **Settings → Screen & keypad**, and use **Fill Vertical** for full vertical screen height without stretching. Place keys on either side or over the game, and adjust vibration and opacity; even at `0%` opacity, keys still respond to touch.
 
 ### Korean input and virtual network
 

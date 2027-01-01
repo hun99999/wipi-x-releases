@@ -4,6 +4,34 @@
 
 Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 1.0.4 — 오디오 공존·연타 페이싱 안정화, 키패드 축소·세로 꽉 채우기와 표준 API 대폭 확장
+
+### 한국어
+
+Google Play 정식 배포 · 1.0.4 (128) · 정식 제공 확인일 2027-01-01
+
+- **오디오 공존 및 게임 소리 음소거**: 강제 오디오 포커스 점유를 제거해 유튜브 뮤직 등 다른 음악 앱과 동시에 재생할 수 있으며, 일시정지 메뉴에서 게임 소리만 독립적으로 켜고 끌 수 있습니다(배속 음소거와 분리).
+- **연타 끊김 및 연타 종료 직후 빨리감기 개선**: LGT·KTF·JVM 전반의 오디오 틈 무중단 브리징과 입력 해제 시 부드러운 시계 복구로 연속 공격 구간의 끊김·언더런과 직후 급발진 현상을 해소했습니다.
+- **가로 키패드 50%–130% 세밀 축소·세로 꽉 채우기·메뉴 정돈**: 가로 양옆 키패드 크기 하한을 50%까지 넓혀 중앙 게임 화면을 더 크게 확보했고, 화면 배율 3종(화면에 맞춤 · 세로 꽉 채우기 · 정수 배율)을 상단 설정과 일시정지 메뉴로 승격했으며, 일시정지 3탭(빠른 조작 · 키패드 · 더보기)·설정 4카드·화면/키패드 3카드로 메뉴 구조를 깔끔하게 정돈했습니다.
+- **선제 차단 제거 및 표준 API 대폭 확장**: 암호화 DRM이 아닌 패키지의 선제 실행 차단을 없애고 개조 ZIP 호환성을 높였으며, 짜요짜요 타이쿤 3(KTF) 화면 클립 복원·리듬스타 행성치유 프리징 해소·테일즈위버 날짜/오디오/보스전·이터니티 인트로를 포함한 KTF·LGT·JVM(MIDP/WIPI-Java/MMAPI/Nokia UI) 표준 API 호환성을 대폭 보강했습니다.
+
+기존 저장 데이터를 유지하려면 앱을 삭제하지 않고 Google Play에서 업데이트하세요.
+
+[Google Play에서 업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
+### English
+
+Google Play production · 1.0.4 (128) · Availability confirmed 2027-01-01 KST
+
+- **Audio coexistence & in-game mute toggle**: Removed exclusive audio-focus capture so external music apps such as YouTube Music keep playing alongside games, and added an independent game-sound mute toggle in the Pause menu.
+- **Smoother rapid-attack audio & pacing**: Added seamless audio gap bridging and smooth post-input clock recovery across LGT, KTF, and JVM to eliminate rapid-attack audio stutter and post-burst catch-up speedups.
+- **50%–130% side keypad scaling, Fill Vertical & cleaner menus**: Lowered landscape side keypad scale down to 50% for a larger center display, promoted Fit / Fill Vertical / Integer scaling to top-level display settings and Pause, and reorganized Pause (3 tabs), Settings (4 cards), and Display/Keypad (3 cards).
+- **Zero preemptive launch blocks & broader standard APIs**: Opened non-DRM package launches, improved repacked ZIP compatibility, and expanded standard KTF, LGT, and JVM (MIDP/WIPI-Java/MMAPI/Nokia UI) API coverage including clip-reset and freeze fixes.
+
+To keep your saves, update through Google Play without uninstalling the app.
+
+[Update on Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
 ## WIPI-X 1.0.3 — 8종 화면 필터(LCD 셰이더)·2G 받은 쪽지함 개편과 호환성·성능 고도화
 
 ### 한국어

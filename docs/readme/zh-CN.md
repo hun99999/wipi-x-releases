@@ -6,11 +6,11 @@
 
 WIPI-X 可以运行韩国 KTF、LGT、SKT 功能手机上的 WIPI、SKVM 游戏和 Java 游戏（J2ME MIDP）。导入你有权使用的游戏文件，就能用触屏键盘或手柄离线游玩。应用不附带游戏。
 
-[**从 Google Play 安装**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.3 (127) 更新说明](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.3) · [官方网站](https://wipix.valiostudio.com/) · [兼容性说明](../../docs/COMPATIBILITY.md) · [游戏目录](https://wipix.valiostudio.com/en/games/)
+[**从 Google Play 安装**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.4 (128) 更新说明](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.4) · [官方网站](https://wipix.valiostudio.com/) · [兼容性说明](../../docs/COMPATIBILITY.md) · [游戏目录](https://wipix.valiostudio.com/en/games/)
 
 | 正式版与系统要求 | 运行环境 | 界面 |
 | :---: | :---: | :---: |
-| **1.0.3 (127)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 功能手机 |
+| **1.0.4 (128)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 功能手机 |
 
 <p align="center">
   <img src="../../assets/screenshots/library-recent.png" width="32%" alt="最近玩过的游戏和下方的四张游戏卡带">
@@ -22,7 +22,7 @@ WIPI-X 可以运行韩国 KTF、LGT、SKT 功能手机上的 WIPI、SKVM 游戏�
 
 | 发布渠道 | 版本 | Android 版本与支持的 ABI | 下载 |
 | --- | --- | --- | --- |
-| Google Play | 1.0.3 (127) | Android 8.0 及以上 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [安装或更新](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
+| Google Play | 1.0.4 (128) | Android 8.0 及以上 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [安装或更新](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
 
 在 Android 手机、平板电脑或掌机上通过 Google Play 安装。要保留已有存档，请直接从 Google Play 更新，不要先卸载应用。
 
@@ -129,9 +129,9 @@ WIPI-X 可以运行韩国 KTF、LGT、SKT 功能手机上的 WIPI、SKVM 游戏�
 
 ### 暂停菜单、倍速与触屏键盘
 
-- **暂停游戏**后，可直接切换 **Display filter** 与快捷 **Speed · 1×**，或打开 **Speed settings**。点 **Screenshot** 将不含键盘的游戏画面保存为无损 PNG 并直接打开 **Photo album**，点底部的 **Resume** 继续游戏。
+- **暂停菜单**分为 **Quick · Keypad · More** 三个标签页，顶部固定 **Resume** 返回游戏。可在 **Quick** 中直接切换 **Speed · 1×**、**Game sound** 静音（可与音乐应用同时播放）、画面比例（Fit · Fill Vertical · Integer）与 **Display filter**，在 **More** 中打开 **Screenshot** 与 **Photo album**。
 - **竖屏键盘**有 Classic、Split、Large、Digits、Overlay 五种布局。打开 **Settings → Screen & keypad → Move & resize** 调整单个按键的位置和大小。横竖屏布局分别保存。
-- **横屏游玩**时，在 **Keypad settings** 的高级显示设置中将游戏方向设为 **Landscape**。按键可放在游戏画面两侧，也能叠加在画面上。按键振动强度和不透明度均可调。即使不透明度设为 `0%`，触摸原来的位置仍可操作。
+- **横屏游玩**时，可在 **Keypad** 标签或 **Settings → Screen & keypad** 中将两侧键盘缩放微调至 `50%–130%`，并使用 **Fill Vertical** 铺满纵向画面。按键可放两侧或叠加在画面上，不透明度设为 `0%` 仍可触控操作。
 
 ### 韩文输入与虚拟通信
 
