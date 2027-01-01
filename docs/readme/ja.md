@@ -50,7 +50,7 @@ WIPI-X は、韓国の KTF・LGT・SKT 向けの WIPI・SKVM ゲームと Java �
 <p align="center">
   <img src="../../assets/screenshots/game-detail.png" width="32%" alt="バックアップ、アルバム、プレイ時間を開けるゲーム詳細">
   <img src="../../assets/screenshots/photo-album.png" width="32%" alt="アルバムで開いた夕焼けの空を飛ぶ場面">
-  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="一時停止メニュー下部の再開ボタン">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="クイック操作・キーパッド・その他の3タブ一時停止メニューと上部の再開ボタン">
 </p>
 
 タブレットでは左に最後に遊んだゲーム、右にゲーム一覧が表示されます。一時停止メニューは左右のキーの間に開きます。
@@ -124,7 +124,7 @@ WIPI-X は、韓国の KTF・LGT・SKT 向けの WIPI・SKVM ゲームと Java �
 <p align="center">
   <img src="../../assets/screenshots/lcd-filter-picker.png" width="32%" alt="8 種類の Display filter (LCD shader) プレビューと選択一覧">
   <img src="../../assets/screenshots/filter-backlit.png" width="32%" alt="Retro backlit LCD を適用した森の小道">
-  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="Display filter 切替、Photo album、クイック倍速、Resume を備えた一時停止メニュー">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="倍速・ゲーム音ミュート・画面倍率・画面フィルターをまとめた3タブ一時停止メニュー">
 </p>
 
 ### 一時停止、ゲーム速度とタッチキーパッド
@@ -143,7 +143,7 @@ WIPI-X は、韓国の KTF・LGT・SKT 向けの WIPI・SKVM ゲームと Java �
 **Settings → Key mapping** で共通設定の **All games** またはゲーム別の **Choose game** を選びます。**All keys** では非表示のキーや一時停止も含め、各キーに割り当てたコントローラーのボタンやキーボードのキーをリアルタイムで確認できます。
 
 <p align="center">
-  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="一時停止メニュー下部の再開ボタン">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="クイック操作・キーパッド・その他の3タブ一時停止メニューと上部の再開ボタン">
   <img src="../../assets/screenshots/virtual-network.png" width="32%" alt="今回の起動時だけ仮想通信を有効にする確認画面">
   <img src="../../assets/screenshots/all-keys-guide.png" width="32%" alt="全キー一覧で決定を選択し、A ボタン、十字キーの中央、Enter キーの割り当てを確認">
 </p>

@@ -50,7 +50,7 @@ WIPI-X 可以執行韓國 KTF、LGT、SKT 傳統手機上的 WIPI、SKVM 遊戲�
 <p align="center">
   <img src="../../assets/screenshots/game-detail.png" width="32%" alt="遊戲詳細資料中的存檔備份、相簿與遊玩時間">
   <img src="../../assets/screenshots/photo-album.png" width="32%" alt="相簿中在晚霞裡飛行的畫面">
-  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="暫停選單底部的繼續按鈕">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="快捷操作·鍵盤·更多三分頁暫停選單與頂部繼續按鈕">
 </p>
 
 平板電腦的左側會顯示最近玩過的遊戲，右側則是遊戲清單。暫停時，選單會出現在兩側按鍵之間。
@@ -124,7 +124,7 @@ WIPI-X 可以執行韓國 KTF、LGT、SKT 傳統手機上的 WIPI、SKVM 遊戲�
 <p align="center">
   <img src="../../assets/screenshots/lcd-filter-picker.png" width="32%" alt="8 種 Display filter (LCD shader) 即時預覽與選單">
   <img src="../../assets/screenshots/filter-backlit.png" width="32%" alt="套用復古背光 LCD 濾鏡的森林小徑">
-  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="包含濾鏡切換、相簿、快速倍速與繼續按鈕的暫停選單">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="整合倍速、遊戲靜音、畫面縮放與濾鏡的三分頁暫停選單">
 </p>
 
 ### 暫停選單、遊戲倍速與觸控鍵盤
@@ -143,7 +143,7 @@ WIPI-X 可以執行韓國 KTF、LGT、SKT 傳統手機上的 WIPI、SKVM 遊戲�
 開啟 **Settings → Key mapping**，選擇 **All games** 設定共用按鍵，或選擇 **Choose game** 為單一遊戲設定。**All keys** 會即時顯示各個手機按鍵所對應的控制器按鈕和鍵盤按鍵，包含隱藏鍵和暫停鍵。
 
 <p align="center">
-  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="暫停選單底部的繼續按鈕">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="快捷操作·鍵盤·更多三分頁暫停選單與頂部繼續按鈕">
   <img src="../../assets/screenshots/virtual-network.png" width="32%" alt="僅為本次執行開啟虛擬通訊的確認視窗">
   <img src="../../assets/screenshots/all-keys-guide.png" width="32%" alt="在所有按鍵清單中選取確認鍵，可見對應的 A 鍵、方向鍵中央和 Enter 鍵">
 </p>

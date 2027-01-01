@@ -50,7 +50,7 @@ WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실�
 <p align="center">
   <img src="assets/screenshots/game-detail.png" width="32%" alt="게임 정보에서 여는 저장 백업, 사진첩과 플레이 시간">
   <img src="assets/screenshots/photo-album.png" width="32%" alt="내가 찍은 사진첩에서 연 노을 속 비행 장면">
-  <img src="assets/screenshots/pause-unified.png" width="32%" alt="일시정지 메뉴 아래쪽의 계속하기 버튼">
+  <img src="assets/screenshots/pause-unified.png" width="32%" alt="빠른 조작·키패드·더보기 3탭 일시정지 메뉴와 상단 계속하기 버튼">
 </p>
 
 태블릿에서는 왼쪽에 최근 게임이, 오른쪽에 게임 목록이 보입니다. 게임을 멈추면 양옆 키 사이에 일시정지 메뉴가 열립니다.
@@ -124,7 +124,7 @@ WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실�
 <p align="center">
   <img src="assets/screenshots/lcd-filter-picker.png" width="32%" alt="8종 화면 필터 (LCD 셰이더) 미리보기와 선택 목록">
   <img src="assets/screenshots/filter-backlit.png" width="32%" alt="레트로 백라이트 LCD를 적용한 숲길">
-  <img src="assets/screenshots/pause-unified.png" width="32%" alt="화면 필터 순환, 사진첩, 빠른 배속과 계속하기가 있는 일시정지 메뉴">
+  <img src="assets/screenshots/pause-unified.png" width="32%" alt="배속, 게임 소리 음소거, 화면 배율, 화면 필터가 정리된 3탭 일시정지 메뉴">
 </p>
 
 ### 일시정지, 배속과 터치 키패드
@@ -143,7 +143,7 @@ WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실�
 **설정 → 키 매핑**에서 **전체 게임** 또는 **게임 선택**으로 적용 범위를 정하세요. **전체 키**에는 숨긴 키와 일시정지를 포함해 각 키에 연결된 패드 버튼과 키보드 키가 실시간으로 표시됩니다.
 
 <p align="center">
-  <img src="assets/screenshots/pause-unified.png" width="32%" alt="일시정지 메뉴 아래쪽의 계속하기 버튼">
+  <img src="assets/screenshots/pause-unified.png" width="32%" alt="빠른 조작·키패드·더보기 3탭 일시정지 메뉴와 상단 계속하기 버튼">
   <img src="assets/screenshots/virtual-network.png" width="32%" alt="이번 실행에만 가상 통신을 켜는 확인 창">
   <img src="assets/screenshots/all-keys-guide.png" width="32%" alt="전체 키 목록에서 A 버튼, 십자키 가운데, Enter가 연결된 확인 키를 선택한 모습">
 </p>

@@ -50,7 +50,7 @@ WIPI-X 可以运行韩国 KTF、LGT、SKT 功能手机上的 WIPI、SKVM 游戏�
 <p align="center">
   <img src="../../assets/screenshots/game-detail.png" width="32%" alt="游戏详情中的存档备份、相册与游玩时长">
   <img src="../../assets/screenshots/photo-album.png" width="32%" alt="相册里在晚霞中飞行的画面">
-  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="暂停菜单底部的继续按钮">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="快捷操作·键盘·更多三标签暂停菜单与顶部继续按钮">
 </p>
 
 在平板电脑上，左侧显示最近玩过的游戏，右侧显示游戏列表。暂停时，菜单会出现在两侧按键之间。
@@ -124,7 +124,7 @@ WIPI-X 可以运行韩国 KTF、LGT、SKT 功能手机上的 WIPI、SKVM 游戏�
 <p align="center">
   <img src="../../assets/screenshots/lcd-filter-picker.png" width="32%" alt="8 款 Display filter (LCD shader) 实时预览与选择列表">
   <img src="../../assets/screenshots/filter-backlit.png" width="32%" alt="应用复古背光 LCD 滤镜的森林小路">
-  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="带有滤镜切换、相册、快捷倍速与继续按钮的暂停菜单">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="整合倍速、游戏静音、画面缩放与滤镜的三标签暂停菜单">
 </p>
 
 ### 暂停菜单、倍速与触屏键盘
@@ -143,7 +143,7 @@ WIPI-X 可以运行韩国 KTF、LGT、SKT 功能手机上的 WIPI、SKVM 游戏�
 打开 **Settings → Key mapping**，选 **All games** 设置通用映射，或选 **Choose game** 单独设置某款游戏。**All keys** 会实时显示各个手机按键对应的手柄按钮和键盘按键，包括隐藏键和暂停键。
 
 <p align="center">
-  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="暂停菜单底部的继续按钮">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="快捷操作·键盘·更多三标签暂停菜单与顶部继续按钮">
   <img src="../../assets/screenshots/virtual-network.png" width="32%" alt="仅为本次运行开启虚拟通信的确认窗口">
   <img src="../../assets/screenshots/all-keys-guide.png" width="32%" alt="在全部按键列表中选中确认键，可见对应的 A 键、方向键中央和回车键">
 </p>
