@@ -50,7 +50,7 @@ WIPI-X recognizes repacked games, modified resources, double-wrapped ZIPs, Korea
 <p align="center">
   <img src="../../assets/screenshots/game-detail.png" width="32%" alt="Game details with links to backups, screenshots and play time">
   <img src="../../assets/screenshots/photo-album.png" width="32%" alt="A sunset flight in My screenshots">
-  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="Pause menu with Resume at the bottom">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="Three-tab pause menu (Quick, Keypad, More) with Resume at the top">
 </p>
 
 On tablets, the last game appears on the left and the library on the right. During play, the pause menu opens between the two sets of keys.
@@ -124,7 +124,7 @@ Open **Find game → Consonant Dial Find**. For 달빛, enter `67` for the initi
 <p align="center">
   <img src="../../assets/screenshots/lcd-filter-picker.png" width="32%" alt="Display filter (LCD shader) picker with live preview for all 8 modes">
   <img src="../../assets/screenshots/filter-backlit.png" width="32%" alt="Forest path with Retro backlit LCD">
-  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="Pause menu with Display filter cycling, Photo album, quick Speed and Resume">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="Three-tab pause menu with speed, game sound mute, screen scaling, and display filter">
 </p>
 
 ### Pause menu, speed and touch keypad
@@ -143,7 +143,7 @@ Open **Find game → Consonant Dial Find**. For 달빛, enter `67` for the initi
 Open **Settings → Key mapping** and select **All games** or **Choose game**. The live guide under **All keys** shows the controller buttons and keyboard keys assigned to each phone key, including hidden keys and Pause.
 
 <p align="center">
-  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="Pause menu with Resume at the bottom">
+  <img src="../../assets/screenshots/pause-unified.png" width="32%" alt="Three-tab pause menu (Quick, Keypad, More) with Resume at the top">
   <img src="../../assets/screenshots/virtual-network.png" width="32%" alt="Confirmation to turn on Virtual network for one session">
   <img src="../../assets/screenshots/all-keys-guide.png" width="32%" alt="All keys with OK selected, showing the A button, D-pad center and Enter keys">
 </p>
