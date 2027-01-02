@@ -6,11 +6,11 @@
 
 WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실행할 수 있습니다. 합법적으로 보유한 게임 파일을 추가하고 터치 키패드나 게임패드로 오프라인에서 플레이하세요. 앱에는 게임이 포함되지 않습니다.
 
-[**Google Play에서 설치**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.4 (128) 출시 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.4) · [공식 홈페이지](https://wipix.valiostudio.com/) · [호환성 안내](docs/COMPATIBILITY.md) · [게임 카탈로그](https://wipix.valiostudio.com/ko/games/)
+[**Google Play에서 설치**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.5 (129) 출시 노트](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.5) · [공식 홈페이지](https://wipix.valiostudio.com/) · [호환성 안내](docs/COMPATIBILITY.md) · [게임 카탈로그](https://wipix.valiostudio.com/ko/games/)
 
 | 정식판과 실행 환경 | 런타임 | 화면 |
 | :---: | :---: | :---: |
-| **1.0.4 (128)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 피처폰 |
+| **1.0.5 (129)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 피처폰 |
 
 <p align="center">
   <img src="assets/screenshots/library-recent.png" width="32%" alt="최근 게임 아래에 카트리지 네 개가 놓인 게임함">
@@ -22,7 +22,7 @@ WIPI-X로 KTF·LGT·SKT용 WIPI·SKVM 게임과 자바 게임(J2ME MIDP)을 실�
 
 | 배포처 | 버전 | Android 및 지원 ABI | 설치 |
 | --- | --- | --- | --- |
-| Google Play | 1.0.4 (128) | Android 8.0 이상 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [설치·업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
+| Google Play | 1.0.5 (129) | Android 8.0 이상 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [설치·업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
 
 스마트폰, 태블릿, 휴대용 게임기에서 사용할 수 있습니다. 저장 데이터를 유지하려면 앱을 삭제하지 말고 Google Play에서 바로 업데이트하세요.
 

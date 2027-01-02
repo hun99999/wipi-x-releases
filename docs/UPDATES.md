@@ -4,6 +4,34 @@
 
 Google Play에서 정식 제공을 확인한 뒤 새 버전의 변경사항을 공개합니다. 알파·베타 기록도 정식 출시 후 계속 보존합니다.
 
+## WIPI-X 1.0.5 — KTF·LGT·JVM 표준 호환성 대폭 확장, 3D·그래픽·오디오 성능 개선과 배속 음향 안정화
+
+### 한국어
+
+Google Play 정식 배포 · 1.0.5 (129) · 정식 제공 확인일 2027-01-02
+
+- **KTF·LGT·JVM·미디어 표준 API 대폭 확장**: KTF Clet·Jlet, LGT Clet·Jlet·Go 실행 경로, JVM·MIDP·MMAPI·M3G 및 미디어 디코더 전반의 미구현 표준 호출과 경계 동작(773건 구현·35건 보강)을 전수 정비해 더 많은 게임이 중후반까지 안정적으로 진행되도록 개선했습니다.
+- **배속 단음 끊김·입력 해제 급발진 해소**: 1.5배·2배속 재생 시 짧은 효과음이 끊기던 문제와 입력 해제 직후 게스트 시각이 한 번에 밀려나던 급발진 현상을 KTF·LGT·JVM 전 경로에서 해소하고, 동기 저장 중 JVM 오디오 버퍼 여유를 보강했습니다.
+- **소프트웨어 3D·투명 블릿·ARM 실행·오디오 탐색 최적화**: 소프트웨어 3D 선형/최근접 필터링과 투명 알파 블릿, ARM64 읽기 페이지 매핑, KTF WAVE 프레임 탐색 속도를 최적화해 프레임 안정성과 반응성을 높였습니다.
+- **구버전 저장·CP949 경로·진단 정밀화**: 1.0.0~1.0.4 기존 저장 호환성, CP949/UTF-8 한글 경로 대조, 개인정보 노출 없는 오류 진단 정보를 한층 정교하게 다듬었습니다.
+
+기존 저장 데이터를 유지하려면 앱을 삭제하지 않고 Google Play에서 업데이트하세요.
+
+[Google Play에서 업데이트](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
+### English
+
+Google Play production · 1.0.5 (129) · Availability confirmed 2027-01-02 KST
+
+- **Broader KTF, LGT, JVM & media standard API coverage**: Audited and implemented hundreds of missing standard calls and boundary behaviors across KTF Clet/Jlet, LGT Clet/Jlet/Go, JVM/MIDP/MMAPI/M3G, and media decoders for more reliable gameplay.
+- **Zero-dropout scaled audio & smoother post-input pacing**: Fixed short sound dropouts at 1.5x/2x speed and post-input catch-up bursts across all engines, and added extra JVM audio headroom during synchronous saves.
+- **Software 3D, alpha blitting, ARM & audio seeking speedups**: Optimized software 3D texturing, alpha blits, ARM64 read-page mapping, and direct KTF WAVE frame seeking.
+- **Legacy save, CP949 path & diagnostic polish**: Verified backward compatibility across 1.0.0–1.0.4 saves, tightened CP949/UTF-8 path matching, and refined privacy-safe diagnostics.
+
+To keep your saves, update through Google Play without uninstalling the app.
+
+[Update on Google Play](https://play.google.com/store/apps/details?id=com.valiostudio.wipix)
+
 ## WIPI-X 1.0.4 — 오디오 공존·연타 페이싱 안정화, 키패드 축소·세로 꽉 채우기와 표준 API 대폭 확장
 
 ### 한국어

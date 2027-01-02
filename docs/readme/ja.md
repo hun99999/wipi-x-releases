@@ -6,11 +6,11 @@
 
 WIPI-X は、韓国の KTF・LGT・SKT 向けの WIPI・SKVM ゲームと Java ゲーム（J2ME MIDP）に対応しています。利用権のあるゲームファイルを追加すれば、タッチキーパッドやコントローラーでオフラインプレイを楽しめます。アプリにゲームは付属しません。
 
-[**Google Play で入手**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.4 (128) リリースノート](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.4) · [公式サイト](https://wipix.valiostudio.com/) · [互換性](../../docs/COMPATIBILITY.md) · [ゲームカタログ](https://wipix.valiostudio.com/en/games/)
+[**Google Play で入手**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.5 (129) リリースノート](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.5) · [公式サイト](https://wipix.valiostudio.com/) · [互換性](../../docs/COMPATIBILITY.md) · [ゲームカタログ](https://wipix.valiostudio.com/en/games/)
 
 | 正式版と動作環境 | 対応形式 | 画面 |
 | :---: | :---: | :---: |
-| **1.0.4 (128)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 携帯電話 |
+| **1.0.5 (129)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 携帯電話 |
 
 <p align="center">
   <img src="../../assets/screenshots/library-recent.png" width="32%" alt="直前に遊んだゲームと 4 本のカートリッジ">
@@ -22,7 +22,7 @@ WIPI-X は、韓国の KTF・LGT・SKT 向けの WIPI・SKVM ゲームと Java �
 
 | 配布元 | バージョン | Android と対応 ABI | 入手先 |
 | --- | --- | --- | --- |
-| Google Play | 1.0.4 (128) | Android 8.0 以上 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [インストール・更新](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
+| Google Play | 1.0.5 (129) | Android 8.0 以上 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [インストール・更新](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
 
 スマートフォン、タブレット、Android 搭載の携帯ゲーム機に Google Play からインストールできます。セーブデータを引き継ぐには、アプリを削除せずにそのまま更新してください。
 

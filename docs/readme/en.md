@@ -6,11 +6,11 @@
 
 WIPI-X runs WIPI and SKVM games for KTF, LGT and SKT phones, as well as Java games for J2ME MIDP. Import your own legally obtained game files and play offline with a touch keypad or controller. No games are included.
 
-[**Install on Google Play**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.4 (128) release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.4) · [Official website](https://wipix.valiostudio.com/) · [Compatibility](../../docs/COMPATIBILITY.md) · [Game catalogue](https://wipix.valiostudio.com/en/games/)
+[**Install on Google Play**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.5 (129) release notes](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.5) · [Official website](https://wipix.valiostudio.com/) · [Compatibility](../../docs/COMPATIBILITY.md) · [Game catalogue](https://wipix.valiostudio.com/en/games/)
 
 | Latest release | Runtimes | Interface |
 | :---: | :---: | :---: |
-| **1.0.4 (128)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G feature phone |
+| **1.0.5 (129)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G feature phone |
 
 <p align="center">
   <img src="../../assets/screenshots/library-recent.png" width="32%" alt="Last played above four game cartridges">
@@ -22,7 +22,7 @@ WIPI-X runs WIPI and SKVM games for KTF, LGT and SKT phones, as well as Java gam
 
 | Channel | Version | Android and ABIs | Download |
 | --- | --- | --- | --- |
-| Google Play | 1.0.4 (128) | Android 8.0+ · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [Install or update](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
+| Google Play | 1.0.5 (129) | Android 8.0+ · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [Install or update](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
 
 You can install WIPI-X on Android phones, tablets and handhelds. To keep your saves, update through Google Play without uninstalling the app.
 

@@ -6,11 +6,11 @@
 
 WIPI-X 可以執行韓國 KTF、LGT、SKT 傳統手機上的 WIPI、SKVM 遊戲，以及 Java 遊戲（J2ME MIDP）。匯入你有權使用的遊戲檔案，就能用觸控鍵盤或控制器離線遊玩。應用程式未附遊戲。
 
-[**從 Google Play 安裝**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.4 (128) 更新說明](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.4) · [官方網站](https://wipix.valiostudio.com/) · [相容性說明](../../docs/COMPATIBILITY.md) · [遊戲目錄](https://wipix.valiostudio.com/en/games/)
+[**從 Google Play 安裝**](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) · [1.0.5 (129) 更新說明](https://github.com/hun99999/wipi-x-releases/releases/tag/v1.0.5) · [官方網站](https://wipix.valiostudio.com/) · [相容性說明](../../docs/COMPATIBILITY.md) · [遊戲目錄](https://wipix.valiostudio.com/en/games/)
 
 | 正式版與系統需求 | 執行環境 | 介面 |
 | :---: | :---: | :---: |
-| **1.0.4 (128)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 傳統手機 |
+| **1.0.5 (129)** · Android 8.0+<br>arm64-v8a · armeabi-v7a · x86_64 | WIPI Clet · Jlet<br>SKVM · J2ME | DS Lite · DSi<br>2G 傳統手機 |
 
 <p align="center">
   <img src="../../assets/screenshots/library-recent.png" width="32%" alt="最近玩過的遊戲和下方的四張遊戲卡匣">
@@ -22,7 +22,7 @@ WIPI-X 可以執行韓國 KTF、LGT、SKT 傳統手機上的 WIPI、SKVM 遊戲�
 
 | 發行管道 | 版本 | Android 版本與支援的 ABI | 下載 |
 | --- | --- | --- | --- |
-| Google Play | 1.0.4 (128) | Android 8.0 以上 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [安裝或更新](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
+| Google Play | 1.0.5 (129) | Android 8.0 以上 · `arm64-v8a` · `armeabi-v7a` · `x86_64` | [安裝或更新](https://play.google.com/store/apps/details?id=com.valiostudio.wipix) |
 
 可在 Android 手機、平板電腦或掌機上透過 Google Play 安裝。若要保留原有存檔，請保留已安裝的應用程式，直接透過 Google Play 更新。
 
